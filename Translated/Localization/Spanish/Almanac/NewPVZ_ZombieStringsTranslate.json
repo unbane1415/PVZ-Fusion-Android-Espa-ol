@@ -1,0 +1,81 @@
+{
+  "zombies": [
+    {
+      "path_id": 211252,
+      "orig_name": "铁桶僵尸",
+      "name": "Zombi Caracubo",
+      "orig_desc": "铁桶可以承受大量伤害。",
+      "description": "Su cubo de hierro resiste gran cantidad de daño."
+    },
+    {
+      "path_id": 211253,
+      "orig_name": "铁桶门僵尸",
+      "name": "Zombi Portero Caracubo",
+      "orig_desc": "铁门和铁桶可以承受大量伤害。",
+      "description": "Su puerta metálica y su cubo resisten gran cantidad de daño."
+    },
+    {
+      "path_id": 211254,
+      "orig_name": "路障僵尸",
+      "name": "Zombi Caracono",
+      "orig_desc": "路障可以承受少量伤害。",
+      "description": "Su cono resiste algo de daño adicional."
+    },
+    {
+      "path_id": 211255,
+      "orig_name": "旗帜僵尸",
+      "name": "Zombi Abanderado",
+      "orig_desc": "只在旗帜波登场，移速比普通僵尸快。",
+      "description": "Solo aparece en oleadas con bandera y camina más rápido que un zombi normal."
+    },
+    {
+      "path_id": 211256,
+      "orig_name": "铁路障僵尸",
+      "name": "Zombi Caracono de Hierro",
+      "orig_desc": "铁路障可以承受大量伤害。",
+      "description": "Su cono de hierro resiste gran cantidad de daño."
+    },
+    {
+      "path_id": 211257,
+      "orig_name": "读报僵尸",
+      "name": "Zombi Lector",
+      "orig_desc": "报纸可以承受少量伤害，报纸被打掉后，移动速度大幅增加。",
+      "description": "Su periódico absorbe algo de daño; al perderlo, su velocidad aumenta drásticamente."
+    },
+    {
+      "path_id": 211258,
+      "orig_name": "普通僵尸",
+      "name": "Zombi",
+      "orig_desc": "最普通的僵尸。",
+      "description": "El zombi más común de todos."
+    },
+    {
+      "path_id": 211259,
+      "orig_name": "撑杆跳僵尸",
+      "name": "Zombi Atleta",
+      "orig_desc": "可以跳过遇到的第一株植物，随后缓慢前行。",
+      "description": "Salta la primera planta que encuentra y luego avanza lentamente."
+    },
+    {
+      "path_id": 211260,
+      "orig_name": "铁桶撑杆僵尸",
+      "name": "Zombi Atleta Caracubo",
+      "orig_desc": "可以跳过遇到的第一株植物，随后缓慢前行。",
+      "description": "Salta la primera planta que encuentra y luego avanza lentamente."
+    },
+    {
+      "path_id": 211261,
+      "orig_name": "冠军撑杆僵尸",
+      "name": "Zombi Atleta Olímpico",
+      "orig_desc": "比普通撑杆跳得更远。",
+      "description": "Salta mucho más lejos que un Zombi Atleta normal."
+    },
+    {
+      "path_id": 211262,
+      "orig_name": "铁门僵尸",
+      "name": "Zombi Portero",
+      "orig_desc": "铁门可以承受大量伤害，但害怕溅射、穿透等伤害。",
+      "description": "Su puerta metálica absorbe mucho daño, pero es vulnerable al daño en área y perforante."
+    }
+  ]
+}

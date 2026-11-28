@@ -1,0 +1,207 @@
+{
+  "plants": [
+    {
+      "path_id": 211223,
+      "orig_name": "樱桃炸弹",
+      "name": "Petacereza",
+      "orig_desc": "种植后立即生效，对3x3范围内僵尸造成灰烬伤害",
+      "description": "Se activa al instante tras plantarse e inflige daño de ceniza a los zombis en un área de 3×3."
+    },
+    {
+      "path_id": 211224,
+      "orig_name": "樱桃大嘴花",
+      "name": "Carnívora Carmesí",
+      "orig_desc": "吃掉僵尸后，在前方一格释放樱桃爆炸效果",
+      "description": "Tras devorar a un zombi, libera una explosión de cereza en la casilla frontal."
+    },
+    {
+      "path_id": 211225,
+      "orig_name": "樱桃土豆雷",
+      "name": "Patatapum de Racimo",
+      "orig_desc": "种植后释放樱桃爆炸效果，随后在3x3范围内生成9个土豆雷",
+      "description": "Al plantarse provoca una explosión de cereza y luego genera 9 Patatapums en un área de 3×3."
+    },
+    {
+      "path_id": 211226,
+      "orig_name": "樱桃坚果",
+      "name": "Explotonuez",
+      "orig_desc": "每损失1000点生命值，释放樱桃爆炸效果",
+      "description": "Cada vez que pierde 1000 de vida, libera una explosión de cereza."
+    },
+    {
+      "path_id": 211227,
+      "orig_name": "樱桃射手",
+      "name": "Lanzacerezas",
+      "orig_desc": "子弹击中僵尸后会爆炸，伤害由范围内僵尸均摊\n登场后立即发射3发威力600的爆炸樱桃子弹",
+      "description": "Sus proyectiles explotan al impactar y reparten el daño en área.\nAl aparecer, dispara al instante 3 proyectiles explosivos de cereza de 600 de daño."
+    },
+    {
+      "path_id": 211228,
+      "orig_name": "大嘴花",
+      "name": "Planta Carnívora",
+      "orig_desc": "大嘴花可以吞下前方的僵尸",
+      "description": "Puede tragar enteros a los zombis que tiene delante."
+    },
+    {
+      "path_id": 211229,
+      "orig_name": "机枪射手",
+      "name": "Guisantralladora",
+      "orig_desc": "一轮射击可以发射4发豌豆",
+      "description": "Dispara 4 guisantes en cada ráfaga."
+    },
+    {
+      "path_id": 211230,
+      "orig_name": "坚果保龄球",
+      "name": "Nuez de Bolos",
+      "orig_desc": "经典的保龄球，命中僵尸后会换行。",
+      "description": "La clásica nuez de bolos; cambia de fila al golpear a un zombi."
+    },
+    {
+      "path_id": 211231,
+      "orig_name": "爆炸坚果",
+      "name": "Nuez Explosiva",
+      "orig_desc": "命中僵尸后释放樱桃爆炸。",
+      "description": "Libera una explosión de cereza al chocar contra un zombi."
+    },
+    {
+      "path_id": 211232,
+      "orig_name": "坚果大嘴",
+      "name": "Nuez Carnívora",
+      "orig_desc": "咀嚼期间每秒恢复50生命值",
+      "description": "Recupera 50 de vida por segundo mientras mastica."
+    },
+    {
+      "path_id": 211233,
+      "orig_name": "豌豆大嘴花",
+      "name": "Lanzacabezas",
+      "orig_desc": "可以远程啃咬僵尸，咀嚼期间会持续射击",
+      "description": "Muerde zombis a distancia y dispara guisantes continuamente mientras mastica."
+    },
+    {
+      "path_id": 211234,
+      "orig_name": "豌豆土豆雷",
+      "name": "Lanzapatatas",
+      "orig_desc": "僵尸距离越近射速越快",
+      "description": "Cuanto más cerca está el zombi, mayor es su velocidad de disparo."
+    },
+    {
+      "path_id": 211235,
+      "orig_name": "豌豆坚果",
+      "name": "Guisantenuez",
+      "orig_desc": "子弹击中僵尸后可停留在原地阻挡僵尸，子弹生命值300",
+      "description": "Al impactar, sus proyectiles permanecen en el lugar bloqueando zombis (300 de vida)."
+    },
+    {
+      "path_id": 211236,
+      "orig_name": "豌豆向日葵",
+      "name": "Lanzasoles",
+      "orig_desc": "发射的子弹命中僵尸后掉落1点阳光",
+      "description": "Cada proyectil que impacta a un zombi genera 1 de sol."
+    },
+    {
+      "path_id": 211237,
+      "orig_name": "豌豆射手",
+      "name": "Lanzaguisantes",
+      "orig_desc": "向前发射豌豆，攻击同一行的僵尸。",
+      "description": "Dispara guisantes hacia delante para atacar a los zombis de su fila."
+    },
+    {
+      "path_id": 211238,
+      "orig_name": "土豆大嘴花",
+      "name": "Tragarraíz",
+      "orig_desc": "种植时返还50阳光，吞咽后在前方1格处生成土豆雷",
+      "description": "Devuelve 50 de sol al plantarse y genera un Patatapum 1 casilla delante tras tragar."
+    },
+    {
+      "path_id": 211239,
+      "orig_name": "土豆地雷",
+      "name": "Patatapum",
+      "orig_desc": "种植后等待15秒后工作，可以炸死靠近的僵尸",
+      "description": "Tarda 15 s en armarse tras plantarse y explota al contacto con zombis cercanos."
+    },
+    {
+      "path_id": 211240,
+      "orig_name": "土豆坚果",
+      "name": "Patatanuez",
+      "orig_desc": "每损失1000生命值，在本格释放土豆爆炸",
+      "description": "Cada vez que pierde 1000 de vida, libera una explosión de Patatapum en su casilla."
+    },
+    {
+      "path_id": 211241,
+      "orig_name": "双发射手",
+      "name": "Repetidora",
+      "orig_desc": "一轮射击可以发射2发豌豆",
+      "description": "Dispara 2 guisantes en cada ráfaga."
+    },
+    {
+      "path_id": 211242,
+      "orig_name": "阳光炸弹",
+      "name": "Bomba Solar",
+      "orig_desc": "爆炸每伤到一只僵尸掉落25阳光，炸死则50阳光。单次最多掉落 600 阳光。",
+      "description": "Suelta 25 de sol por cada zombi dañado en la explosión, o 50 si muere (máx. 600 de sol)."
+    },
+    {
+      "path_id": 211243,
+      "orig_name": "阳光大嘴花",
+      "name": "Carnívora Solar",
+      "orig_desc": "咀嚼期间获得2倍阳光产量",
+      "description": "Duplica su producción de sol mientras mastica."
+    },
+    {
+      "path_id": 211244,
+      "orig_name": "阳光土豆雷",
+      "name": "Mina Solar",
+      "orig_desc": "爆炸后掉落100阳光",
+      "description": "Suelta 100 de sol tras explotar."
+    },
+    {
+      "path_id": 211245,
+      "orig_name": "阳光坚果",
+      "name": "Nuez Solar",
+      "orig_desc": "每损失500生命值，掉落25阳光",
+      "description": "Suelta 25 de sol cada vez que pierde 500 de vida."
+    },
+    {
+      "path_id": 211246,
+      "orig_name": "向日葵",
+      "name": "Girasol",
+      "orig_desc": "定期生产阳光，为种植和融合提供资源。",
+      "description": "Produce soles periódicamente para plantar y fusionar."
+    },
+    {
+      "path_id": 211247,
+      "orig_name": "超级大嘴花",
+      "name": "Cephazilla",
+      "orig_desc": "啃咬前方僵尸造成100伤害并回复100生命，随后吐出一枚造成40伤害的子弹。每40秒获得一次吞噬次数",
+      "description": "Muerde al zombi frontal infligiendo 100 de daño, recupera 100 de vida y escupe un proyectil de 40 de daño. Gana 1 carga de devoración cada 40 s."
+    },
+    {
+      "path_id": 211248,
+      "orig_name": "超级机枪射手",
+      "name": "Sargento Guisante",
+      "orig_desc": "一轮射击可以发射6发豌豆\n通关支线-机枪超进化后，每次射击有1%概率触发大招，立即发射大量豌豆",
+      "description": "Dispara 6 guisantes por ráfaga.\nTras completar Secundaria: Súper Evolución de Ametralladora, cada disparo tiene un 1% de probabilidad de activar su definitiva."
+    },
+    {
+      "path_id": 211249,
+      "orig_name": "高坚果",
+      "name": "Nuez Alta",
+      "orig_desc": "拥有更高的生命值，能够阻挡撑杆僵尸的跳跃。",
+      "description": "Posee mucha más vida y bloquea el salto de los Zombis Atleta."
+    },
+    {
+      "path_id": 211250,
+      "orig_name": "双子向日葵",
+      "name": "Birasol",
+      "orig_desc": "产量是普通向日葵的两倍",
+      "description": "Produce el doble de sol que un Girasol normal."
+    },
+    {
+      "path_id": 211251,
+      "orig_name": "坚果墙",
+      "name": "Nuez",
+      "orig_desc": "用较高的生命值拖住僵尸",
+      "description": "Retiene a los zombis gracias a su elevada vida."
+    }
+  ]
+}

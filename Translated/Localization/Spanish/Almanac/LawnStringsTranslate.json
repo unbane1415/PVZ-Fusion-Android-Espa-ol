@@ -5193,6 +5193,146 @@
       "introduce": "<color=#3D1400>Tiene un trastorno obsesivo-compulsivo severo: no tolera el desorden. En mitad de la refriega alinea con esmero cada proyectil a lo largo de sus líneas de inducción magnética. A menudo los zombis murmuran que nada es más caótico que su aspecto... hasta que desata su furia apisonadora.</color>",
       "info": "Atrae proyectiles aliados a su órbita cargándolos con energía cinética masiva y luego los precipita en masa sobre los zombis.\n\n<color=#3D1400>Modo de juego: </color><color=red>Modo Odisea</color>\n<color=#3D1400>Fórmula de fusión: </color><color=red>Nuez Apisonadora + Nuez Magnética</color>\n<color=#3D1400>Dureza: </color><color=red>4000</color>\n<color=#3D1400>Daño: </color><color=red>1800 (Aplastamiento)</color>\n<color=#3D1400>Alcance: </color><color=red>Área 5×5</color>\n<color=#3D1400>Características: </color><color=red>Atrae proyectiles en un radio de 1,5 casillas acumulando su daño. Al capturar 10 proyectiles, los descarga en aplastamientos consecutivos</color>",
       "cost": ""
+    },
+    {
+      "seedType": 314,
+      "name": "Totora Intrépida",
+      "introduce": "<color=#3D1400>Totora Intrépida acostumbra guardar un instante de silencio antes de abrir fuego. No es duda: está esperando a que el siguiente misil entre en posición de lanzamiento. Dos estelas de humo girando lentamente en el cielo suelen anunciar el bombardeo antes que la alarma.</color>",
+      "info": "Designa manualmente el punto de bombardeo y dispara continuamente misiles de crucero dobles.\n\n<color=#3D1400>Condición de uso: </color><color=red>Modo Misterioso</color>\n<color=#3D1400>Daño: </color><color=red>12000×2 / 6 s (Ceniza)</color>\n<color=#3D1400>Características: ① </color><color=red>Toca para elegir una posición y bombardearla continuamente con misiles; el área equivale a la de Petaseta (radio de 3,7 casillas)</color>\n<color=#3D1400>② </color><color=red>Los bonos de velocidad de ataque no aceleran su cadencia, sino que aumentan proporcionalmente el daño de los proyectiles</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1504,
+      "name": "Hipnopinchohierba",
+      "introduce": "<color=#3D1400>Últimamente, el consultorio radial de Hipnopinchohierba ha causado furor entre los zombis que van en coche al trabajo: tras escuchar su programa, dan media vuelta y conducen directo a casa. «En realidad solo les di aviso de vacaciones», comenta con calma.</color>",
+      "info": "Hipnotiza vehículos y los convierte en camiones desbocados.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Pinchohierba + Hipnoseta</color>\n<color=#3D1400>Daño: </color><color=red>40 / 1 s</color>\n<color=#3D1400>Características: </color><color=red>Hipnotiza a los vehículos que ataca; si tiene éxito, los acelera enormemente y elimina al instante<sup>[1]</sup> a los zombis en su camino con menos de 2400 de vida (60× ataque)</color>\n<color=#3D1400>[1]</color><color=red>: El objetivo no puede ser gigante, vehículo ni jefe</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1505,
+      "name": "Maceta Apisonadora",
+      "introduce": "<color=#3D1400>«Siempre hay alguien más fuerte ahí fuera». Esa es la lección que Maceta Apisonadora aprendió por experiencia propia. Antes era una apisonaflor arrogante que retaba a cualquiera sin perder jamás... hasta que se topó con una prensa hidráulica.</color>",
+      "info": "Un mullido pedestal para apisonafloras que permite a ciertas plantas en su interior invocar miniapisonafloras.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Maceta<sub>[Base]</sub> + Apisonaflor</color>\n<color=#3D1400>Dureza: </color><color=red>4000</color>\n<color=#3D1400>Características: </color><color=red>Si tiene encima una Calabaza Apisonadora, reduce en 1/3 su intervalo para invocar miniapisonafloras; si no, hereda el efecto de Calabaza Apisonadora</color>\n<color=#3D1400>Calabaza Apisonadora: ① </color><color=red>Las plantas de tipo Apisonaflor en esta casilla no buscan objetivos por sí mismas</color>\n<color=#3D1400>② </color><color=red>Cada 9 s hace que la planta específica de esta casilla genere una miniapisonaflor (velocidad ×3 si dentro hay una planta Odisea)</color>\n<color=#3D1400>Miniapisonaflor: ① </color><color=red>Busca objetivos en un radio de 1,5 casillas (priorizando la derecha) y desaparece tras caer 6 veces</color>\n<color=#3D1400>② </color><color=red>Según la planta generadora, causa distintos daños y efectos al caer:</color>\n<color=#A86A44>· Plantas Apisonaflor o Nuez Apisonadora: </color><color=red>Daño igual a 1/8 del de su generadora\n· Apisonacereza: en la 3.ª y 6.ª caída provoca una pequeña explosión de cereza (225 de daño)\n· Hipnoapisonaflor: tras dañar, hipnotiza a zombis con menos del 15% de vida\n· Apisonaestrella: al caer dispara 5 estrellas (60 de daño cada una)\n· Apisonanuclear: al caer provoca efecto de Petacereza; en la 6.ª caída libera además un anillo de 12 proyectiles nucleares</color>\n<color=#A86A44>· Melonpulta Apisonadora: </color><color=red>Daño igual al de su generadora y genera una sandía al caer</color>\n<color=#A86A44>· Lanzamaíz Apisonador: </color><color=red>Daño igual al de su generadora y tiene 25% de probabilidad de generar mantequilla al caer</color>\n<color=#A86A44>· Plantorcha Apisonadora: </color><color=red>Causa 225 de daño</color>\n<color=#A86A44>· Plantorcha Apisonadora Definitiva: </color><color=red>Al caer libera efecto de Jalapeño (1800 de daño en ambos)</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1506,
+      "name": "Petapinchohierba",
+      "introduce": "<color=#3D1400>Petapinchohierba es un escritor famoso entre las plantas fusionadas; sus novelas «Diez días de fusión» y «No soy el dios de la fusión» son muy populares porque siempre tapa los agujeros de la trama a tiempo.</color>",
+      "info": "Puede rellenar cráteres y aumentar su ataque. Sus ataques aplican Brasa o revientan vehículos.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Pinchohierba + Petaseta</color>\n<color=#3D1400>Daño: </color><color=red>30 / 1 s</color>\n<color=#3D1400>Características: ① </color><color=red>Sus ataques aplican el estado Brasa</color>\n<color=#3D1400>② </color><color=red>Al morir por reventar un neumático, libera un efecto de Petaseta con daño igual a 60× su ataque</color>\n<color=#3D1400>③ </color><color=red>Puede plantarse sobre un cráter<sup>[1]</sup> para rellenarlo y aumentar permanentemente su ataque (+10 inicial; cada relleno posterior reduce este bono en 1 hasta un mínimo de 1)</color>\n<color=#3D1400>[1]</color><color=red>: Si el cráter se genera en su propia casilla, sí será destruida por él</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1507,
+      "name": "Parapinchohierba",
+      "introduce": "<color=#3D1400>Parapinchohierba cree firmemente que la mejor defensa es un buen ataque; por eso suele interceptar los balones de los zombis... y luego pateárselos de vuelta.</color>",
+      "info": "Puede repeler proyectiles enemigos y dañar a los zombis que pasan sobre ella.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Pinchohierba + Paraplanta</color>\n<color=#3D1400>Daño: </color><color=red>20 / 1 s</color>\n<color=#3D1400>Características: </color><color=red>Repele los proyectiles y ataques aéreos en su área como una Paraplanta</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1508,
+      "name": "Pinchohierba Plateada",
+      "introduce": "<color=#3D1400>«La plata es un material excelente para ahuyentar zombis, eso me enseñó mi madre», dice Pinchohierba Plateada. «Claro que algunos dicen que el mercurio funciona mejor, pero la verdad es que no sé nadar».</color>",
+      "info": "Una Pinchohierba con mayor daño.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Pinchohierba + Margarita</color>\n<color=#3D1400>Daño: </color><color=red>30 / 1 s</color>\n<color=#3D1400>Características: </color><color=red>Puede gastar 1000 monedas para mejorar a Pinchohierba Dorada</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1509,
+      "name": "Pinchohierba Dorada",
+      "introduce": "<color=#3D1400>Pinchohierba Dorada se graduó en Ciencia de Materiales en la Universidad de Oroburgo. Muchos le preguntan cómo logra pinchar zombis con oro tan blando; he ahí la magia de los materiales: bajo el baño dorado en realidad hay piezas de LEGO.</color>",
+      "info": "Una Pinchohierba con mayor daño. Su habilidad definitiva atrae zombis y desata una lluvia de golpes.\n\n<color=#3D1400>Daño: </color><color=red>40 / 1 s</color>\n<color=#3D1400>Características: </color><color=red>Al mejorar desde Pinchohierba Plateada, libera una habilidad definitiva gratis</color>\n<color=#3D1400>Definitiva: </color><color=red>Cuesta 1000 monedas, enfriamiento de 3,5 s. Durante 3 s atrae a zombis no voladores hasta 2 casillas a la derecha hacia su casilla, con daño ×4 y velocidad de ataque +300%. Si revienta un neumático o la mueve el guante, termina la definitiva y se vuelve inmune a esa muerte por pinchazo</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1510,
+      "name": "Tripitidora Solar",
+      "introduce": "<color=#3D1400>Tripitidora Solar planea actuar en una gran película de ciencia ficción interpretando a las tres estrellas de un sistema trinario. Por eso practica cambiar su cadencia de disparo para simular las Eras Caóticas.</color>",
+      "info": "Dispara proyectiles en tres filas para producir soles; cuando escasea el sol aumenta mucho su eficacia.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Tripitidora + Girasol</color>\n<color=#3D1400>Daño: </color><color=red>10×3 / 1 s</color>\n<color=#3D1400>Características: ① </color><color=red>Cada proyectil que impacta tiene 1/3 de probabilidad de soltar 5 de sol</color>\n<color=#3D1400>② </color><color=red>Con menos de 500 de sol, obtiene +40% de velocidad de ataque</color>\n<color=#3D1400>③ </color><color=red>Con más de 500 de sol, obtiene +200% de poder de ataque</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1511,
+      "name": "Magnetoseta Trifásica",
+      "introduce": "<color=#3D1400>«La corriente trifásica es más eficiente; uso el magnetismo eléctrico para atraer hierro», explica Magnetoseta Trifásica. Agradece su éxito a los dos imanes laterales, que además le sirven de auriculares para escuchar música en batalla.</color>",
+      "info": "No solo digiere objetos metálicos, sino que sus dos imanes auxiliares los devuelven contraatacando.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Magnetoseta + Tripitidora</color>\n<color=#3D1400>Alcance de atracción: </color><color=red>Radio de 3 casillas</color>\n<color=#3D1400>Características: ① </color><color=red>Posee 1 imán principal y 2 imanes auxiliares</color>\n<color=#A86A44>Imán principal: </color><color=red>Tras atraer, entra en 15 s de enfriamiento de <u>digestión</u></color>\n<color=#A86A44>Imanes auxiliares: </color><color=red>Tras atraer un objeto metálico, lo lanzan al zombi más cercano a la derecha (10 s de enfriamiento). Si es armadura, inflige daño igual a la vida restante de la armadura; si no, inflige 720 de daño</color>\n<color=#3D1400>② </color><color=red>Cuenta como 3 plantas magnéticas al calcular el total</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1512,
+      "name": "Seta Triplidesesporada",
+      "introduce": "<color=#3D1400>Vaya adonde vaya, Seta Triplidesesporada siempre lleva ese sombrero repleto de comida lista para compartir con sus amigos. Por suerte, sus amigos también traen sombreros llenos para compartir.</color>",
+      "info": "Desata fuego triple en su propia fila y puede multiplicarse hacia las filas adyacentes.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Seta Desesporada<sub>[Base]</sub> + Tripitidora</color>\n<color=#3D1400>Daño: </color><color=red>20×3 / 1,5 s</color>\n<color=#3D1400>Rasgo: </color><color=red>Baja, apilable</color>\n<color=#3D1400>Características: </color><color=red>Cada 1 s tiene un 1% de probabilidad de reproducirse en la casilla superior o inferior</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1513,
+      "name": "Tripitidora Plateada",
+      "introduce": "<color=#3D1400>Tripitidora Plateada fue un excelente guardia de banco capaz de vigilar tres direcciones a la vez. Sin embargo, renunció porque prefiere ir de pesca y observar con calma tres flotadores plateados meciéndose en el agua.</color>",
+      "info": "Una Tripitidora con mayor daño.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Tripitidora + Margarita</color>\n<color=#3D1400>Daño: </color><color=red>30×3 / 1,5 s</color>\n<color=#3D1400>Características: </color><color=red>Puede gastar 1000 monedas para mejorar a Tripitidora Dorada</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1514,
+      "name": "Tripitidora Dorada",
+      "introduce": "<color=#3D1400>Tripitidora Dorada se mueve como pez en el agua en la bolsa: sigue tres acciones a la vez y opera con tres cuentas. Eso sí, tiene cuatro cajas fuertes: tres llenas de guisantes de oro y una cuarta solo para guardar las llaves.</color>",
+      "info": "Una Tripitidora con mayor daño. Su definitiva dispersa continuamente una ráfaga de guisantes.\n\n<color=#3D1400>Daño: </color><color=red>40×3 / 1,5 s</color>\n<color=#3D1400>Características: </color><color=red>Al mejorar desde Tripitidora Plateada, libera una definitiva especial gratis durante 5 s</color>\n<color=#3D1400>Definitiva: </color><color=red>Cuesta 500 monedas, enfriamiento de 5 s. En 1 s dispara 10 proyectiles en esta fila y dispersa 20 proyectiles en ±45°</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1515,
+      "name": "Tripipnoseta",
+      "introduce": "<color=#3D1400>Tripipnoseta es una maestra de las ilusiones experta en espejismos triples. ¿Ves tres cabezas? ¿Un zombi hipnotizado dividido en tres? ¿Por qué estás tan seguro de que tú mismo no estás atrapado en su ilusión?</color>",
+      "info": "Puede hipnotizar zombis hasta 3 veces y duplicar al zombi hipnotizado en las tres filas.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Hipnoseta + Tripitidora</color>\n<color=#3D1400>Características: </color><color=red>Al ser mordida, anula ese daño e hipnotiza al zombi; desaparece tras activarse 3 veces. Al hipnotizar, genera 2 copias del mismo zombi y las envía a las filas adyacentes</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1516,
+      "name": "Tripifrustrella",
+      "introduce": "<color=#3D1400>¿Quieres probar alta cocina de tres estrellas Michelin? Su menú estelar es famoso en todo el jardín, y quienes lo prueban solo dan un consejo: no comas de más o acabarás viendo estrellas.</color>",
+      "info": "Dispara proyectiles que esparcen estrellas en tres filas; dentro de Calabaza Frustrella puede desatar una lluvia estelar.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Tripitidora + Frustrella</color>\n<color=#3D1400>Daño: </color><color=red>20×3 / 3 s</color>\n<color=#3D1400>Características: ① </color><color=red>Los proyectiles básicos se dividen cada 0,5 s (0,2 s la primera vez) en 5 estrellas alrededor, hasta 5 veces</color>\n<color=#3D1400>② </color><color=red>Si está dentro de una Calabaza Frustrella, cada ataque tiene 5% de probabilidad de disparar 300 estrellas en ±45° hacia delante (100 de daño cada una, 5× ataque)</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1517,
+      "name": "Tripitidora Flotante",
+      "introduce": "<color=#3D1400>Siempre admiró al primer Lanzaguisantes con licencia de vuelo. Entrenó hidroponía aérea junto a él con Trebolador; aunque no sea la más veloz, en maniobrabilidad quizá solo la supere Guisantralladora Flotante.</color>",
+      "info": "Una Tripitidora que se desplaza libremente entre tierra y aire.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Tripitidora + Trebolador</color>\n<color=#3D1400>Daño: </color><color=red>20×3 / 1,5 s</color>\n<color=#3D1400>Rasgo: </color><color=red>Voladora</color>\n<color=#3D1400>Características: </color><color=red>Si no hay objetivos en su rango, se mueve en su columna hacia la fila del zombi más cercano (requiere espacio libre)</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1518,
+      "name": "Tripicarnívora",
+      "introduce": "<color=#3D1400>Sus tres fauces cazan y devoran en perfecta coordinación. Son tan voraces que todos se preguntan si, cuando escasee la comida, una cabeza intentará comerse a las otras dos.</color>",
+      "info": "Sus tres fauces devoran zombis en su área y juntas pueden tragar incluso a un Zombistein.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Planta Carnívora + Tripitidora</color>\n<color=#3D1400>Alcance: </color><color=red>3 casillas al frente en 3 filas</color>\n<color=#3D1400>Digestión: </color><color=red>30 s (independiente por boca)</color>\n<color=#3D1400>Características: ① </color><color=red>Las tres bocas pueden tragar zombis en su fila; las bocas superior e inferior también tragan en las filas adyacentes</color>\n<color=#3D1400>② </color><color=red>Cuando las tres bocas están libres, priorizan devorar zombis gigantes dentro del alcance, entrando todas en digestión</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1519,
+      "name": "Trimarseta",
+      "introduce": "<color=#3D1400>Cuentan las leyendas que en lo profundo del lago habitan tres monstruos de cuello largo cuyo extraño murmullo enloquece a quien lo oye. En realidad es solo una Marseta Triple con sus tres cabezas charlando sin parar por puro aburrimiento.</color>",
+      "info": "Dispara esporas de largo alcance en tres filas; al crecer desata torrentes de esporas.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Marseta<sub>[Base]</sub> + Tripitidora</color>\n<color=#3D1400>Daño: </color><color=red>20×3 / 1,5 s</color>\n<color=#3D1400>Crecimiento: </color><color=red>120 s</color>\n<color=#3D1400>Características: ① </color><color=red>Al crecer, realiza una ráfaga inmediata: dispara 50 esporas en su fila y 100 en ±45°</color>\n<color=#3D1400>② </color><color=red>Tras crecer, multiplica ×4 sus disparos normales y cada ataque tiene 5% de probabilidad de repetir la ráfaga</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 1520,
+      "name": "Luminipisonadora",
+      "introduce": "<color=#3D1400>«¡La luz sagrada me guía!», grita siempre Luminipisonar antes de caer exactamente sobre la cabeza de un zombi. Las demás plantas saben que esa luz emana de él mismo, pero él insiste en que es el favor del dios de las apisonadoras.</color>",
+      "info": "Una apisonaflor amante de la luz: cuanto mayor sea la iluminación, mayor su alcance, daño y probabilidad de permanecer.\n\n<color=#3D1400>Fórmula de fusión: </color><color=red>Apisonaflor + Planterna</color>\n<color=#3D1400>Daño: </color><color=red>1800 (Aplastamiento)</color>\n<color=#3D1400>Alcance: </color><color=red>0,5 izq. ~ 1 der.\nNivel 1 de luz: +2 casillas a cada lado\nNivel 2+: todo el tablero</color>\n<color=#3D1400>Características: ① </color><color=red>Al acertar, 2% de probabilidad de devolver su carta. Cada nivel de luz al saltar añade +600 de daño y +2% de devolución</color>\n<color=#3D1400>② </color><color=red>Si falla y la luz no es nivel 0, devuelve su carta con seguridad</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 5009,
+      "name": "Petanuez Titán",
+      "introduce": "<color=#3D1400>Petanuez Titán es una creación científica descontrolada que destruyó el laboratorio de fusión nuclear donde nació y avanza hacia su inevitable fin. Aun así, antes de desaparecer quiere grabar en su memoria cada hermoso paisaje del camino... más despacio, un poco más despacio...</color>",
+      "info": "Crece en tamaño y poder gracias a las brasas y destroza zombis a su paso a costa de autodaño.\n\n<color=#3D1400>Condición de uso: </color><color=red>Modo Viaje / Odisea</color>\n<color=#3D1400>Fórmula de fusión: </color><color=red>Petanuez ×2</color>\n<color=#3D1400>Dureza: </color><color=red>64000 (límite de daño 4000)</color>\n<color=#3D1400>Daño: </color><color=red>1800 / 0,02 s</color>\n<color=#3D1400>Velocidad estándar: </color><color=red>~1 casilla / 1 s</color>\n<color=#3D1400>Características: ① </color><color=red>Resiste el aplastamiento</color>\n<color=#3D1400>② </color><color=red>Inmune al daño explosivo no físico; absorbe explosiones de Petaseta zombi en área 3×3</color>\n<color=#3D1400>③ </color><color=red>Al aparecer, entra en estado rodante:\n· No bloquea a los zombis\n· Máximo una vez cada 0,01 s, al dañar a un nuevo zombi con Brasa gana 1 crecimiento (máx. 200), aumentando permanentemente +2% su tamaño y +15% su ataque\n· Al dañar, recibe daño equivalente al 5% de la vida perdida por el zombi (100% si es un jefe)\n· Si la recoge el guante, entra en enfriamiento</color>\n<color=#3D1400>④ </color><color=red>Al morir, libera una explosión de Petaseta (sin dejar cráter)</color>\n<color=#3D1400>Mejora 1: </color><color=red>Hipermasa: Duplica el daño y reduce a la mitad el daño recibido</color>\n<color=#3D1400>Mejora 2: </color><color=red>Espíritu de Brasa: Ahora requiere clic para empezar a rodar. Mientras está en el campo, invoca cada 25 s una Petanuez Titán rodante (-0,5 s por cada zombi enemigo con Brasa que muera en esta fila, mínimo 0,3 s). Desbloquea la variante Petapinchohierba Titán</color>",
+      "cost": ""
+    },
+    {
+      "seedType": 5010,
+      "name": "Petapinchohierba Titán",
+      "introduce": "<color=#3D1400>«Crecer es un entrenamiento que exige forjarse en la destrucción», proclama Petapinchohierba Titán, aunque todos saben que creció tanto solo porque acaba de tragarse entera una tarta extralarga.</color>",
+      "info": "Rellena cráteres automáticamente, crece en tamaño y poder y retiene nueces rodantes para atacar desde el campo.\n<color=blue>Variante de Petanuez Titán</color>\n\n<color=#3D1400>Condición de uso: </color><color=red>Mejora del Modo Viaje / Odisea</color>\n<color=#3D1400>Fórmula de conversión: </color><color=red>Nuez ←→ Pinchohierba</color>\n<color=#3D1400>Dureza: </color><color=red>64000 (límite de daño 4000)</color>\n<color=#3D1400>Daño: </color><color=red>320 / 1 s</color>\n<color=#3D1400>Rasgo: </color><color=red>Baja, plantable en suelo desnudo</color>\n<color=#3D1400>Características: ① </color><color=red>Sus ataques aplican estado Brasa</color>\n<color=#3D1400>② </color><color=red>Al reventar un neumático, libera efecto de Petaseta con daño igual a 60× su ataque</color>\n<color=#3D1400>③ </color><color=red>No es destruida por cráteres y los rellena al instante. Cada cráter rellenado o bloqueado por [Fusión Nuclear Controlada] otorga 1 crecimiento a la Petapinchohierba Titán menos desarrollada en el campo</color>\n<color=#3D1400>④ </color><color=red>Cada crecimiento otorga 8000 de escudo. Los primeros 200 crecimientos añaden +1 de espacio y +15% de ataque permanente</color>\n<color=#3D1400>⑤ </color><color=red>Comienza con 100 de espacio. Si el espacio restante basta, intercepta plantas nuez rodantes al contacto; toca para liberarlas</color>\n<color=red>Petanuez Titán y Nuez Gigante ocupan [100 + crecimiento]; las invocaciones de Nuez Solar y Emperador Ígneo ocupan 80 inicialmente y crecen con su tamaño</color>\n<color=#3D1400>⑥ </color><color=red>Mientras está retenida: sigue dañando al contacto, pero su ataque se divide permanentemente ÷10 (no acumulable). Petapinchohierba Titán no ataca por sí misma, sino que absorbe el daño por ella y aumenta su daño en [2% del ataque]</color>\n<color=#3D1400>Mejora 1: </color><color=red>Hipermasa: Duplica el daño y reduce a la mitad el daño recibido</color>\n<color=#3D1400>Mejora 2: </color><color=red>Espíritu de Brasa: Desbloquea la receta. Al morir un zombi con Brasa en esta fila, tiene 5% de probabilidad de ganar 1 crecimiento</color>",
+      "cost": ""
     }
   ]
 }

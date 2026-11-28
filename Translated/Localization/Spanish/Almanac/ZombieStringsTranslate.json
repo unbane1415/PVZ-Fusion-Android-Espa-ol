@@ -1427,6 +1427,30 @@
       "name": "Veyezombi Belisario Cereza",
       "introduce": "<color=#3D1400>Cansados de ser pulverizados una y otra vez por el Belisario Cereza aliado, los zombis decidieron criar a su propio dios de la guerra. Aunque el resultado del laboratorio resultó algo inestable, fue un éxito rotundo: ¡se come literalmente todo lo que encuentra a su paso! Espera... ¿quién dejó abierta su jaula?!</color>",
       "info": "Se fortalece y gana robustez continuamente conforme desgarra a las plantas en el frente.\n\n<color=#3D1400>Daño de mordisco: </color><color=red>50</color>\n<color=#3D1400>Daño de desgarro: </color><color=red>1000</color>\n<color=#3D1400>Dureza: </color><color=red>2200</color>"
+    },
+    {
+      "theZombieType": 400,
+      "name": "Zombistein Delfín",
+      "introduce": "<color=#3D1400>«¡Parece que el alumno superó al maestro!», exclama el Zombi Jinete de Delfín al ver que su delfín mascota ya mide casi el triple que él. Aunque se sentía algo desplazado, el bondadoso delfín ideó un plan para que su jinete siga siendo útil.</color>",
+      "info": "Ataca junto al Zombi Jinete de Delfín; al quedar malherido, el delfín cubre su retirada.\n\n<color=#3D1400>Dureza: </color><color=red>3000</color>\n<color=#3D1400>Rasgo: </color><color=red>Gigante</color>\n<color=#3D1400>Características: </color><color=red>Al bajar de la mitad de vida, lanza un Delfín Zombi (600 de dureza), da media vuelta ignorando las plantas y sale por la derecha para volver con otro Delfín Zombi y la vida al máximo. No se activa si sale hipnotizado</color>\n<color=#3D1400>Delfín Zombi: </color><color=red>No se mueve y es inmune al retroceso. Aplica estado Húmedo a las plantas en un radio de 1 casilla</color>"
+    },
+    {
+      "theZombieType": 401,
+      "name": "Delfín Zombi",
+      "introduce": "<color=#3D1400></color>",
+      "info": "Queda varado en tierra sin poder moverse, pero su humedad demuestra que sigue vivo.\n\n<color=#3D1400>Dureza: </color><color=red>600</color>\n<color=#3D1400>Velocidad: </color><color=red>Inmóvil</color>\n<color=#3D1400>Características: </color><color=red>Inmune al retroceso. Aplica estado Húmedo a las plantas en un radio de 1 casilla</color>"
+    },
+    {
+      "theZombieType": 136,
+      "name": "Zombi Atleta Caracubo",
+      "introduce": "<color=#3D1400>El Zombi Atleta Caracubo batió el récord mundial en los Juegos Zombis gracias a una pértiga más larga y resistente y un casco más profesional, logrando saltar incluso las Nueces Cáscara-rabias. Quizá en el futuro las nueces crezcan aún más alto, pero él seguirá buscando superar cada límite.</color>",
+      "info": "La pértiga larga de sus manos le permite saltar incluso muros altos.\n\n<color=#3D1400>Dureza: </color><color=red>720+1100<sup>[Tipo 1]</sup></color>\n<color=#3D1400>Velocidad: </color><color=red>Media; pasa a muy lenta tras saltar</color>\n<color=#3D1400>Características: </color><color=red>Salta la primera planta que encuentra (no es bloqueado por plantas altas) y luego pierde la pértiga</color>"
+    },
+    {
+      "theZombieType": 340,
+      "name": "Carroza Escénica",
+      "introduce": "<color=#3D1400>El Zombi Bailón invirtió las regalías de su mercancía en desarrollar vehículos autónomos de alta tecnología para su gira. Aunque sus fans dudan de un coche que ni come cerebros ni lleva conductor, al menos funciona de maravilla como altavoz portátil.</color>",
+      "info": "Carroza de espectáculo autónoma sin conductor.\n\n<color=#3D1400>Dureza: </color><color=red>300000</color>\n<color=#3D1400>Velocidad: </color><color=red>Media-alta</color>\n<color=#3D1400>Rasgo: </color><color=red>Aplastamiento</color>\n<color=#3D1400>Características: </color><color=red>Inmune al retroceso, frío, congelación, inmovilización y cambio de fila. No activa podadoras ni provoca derrota. Con más de 1/3 de vida, al recibir un pinchazo recibe daño equivalente a 1/3 de su dureza</color>"
     }
   ]
 }

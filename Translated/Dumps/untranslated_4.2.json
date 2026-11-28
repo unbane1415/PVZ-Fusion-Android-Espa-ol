@@ -1,0 +1,6902 @@
+[
+  {
+    "index": 45,
+    "chinese": "<b>怎么用</b>"
+  },
+  {
+    "index": 47,
+    "chinese": "但"
+  },
+  {
+    "index": 50,
+    "chinese": "尚未拥有这个词条"
+  },
+  {
+    "index": 51,
+    "chinese": "当前武器词条上限：\n{0}/{1}"
+  },
+  {
+    "index": 53,
+    "chinese": "点击上方“节点说明”查看端口与连接例子。"
+  },
+  {
+    "index": 55,
+    "chinese": "该词条已拥有{0}个"
+  },
+  {
+    "index": 56,
+    "chinese": "难度积分：{0}"
+  },
+  {
+    "index": 57,
+    "chinese": "--- 测试"
+  },
+  {
+    "index": 59,
+    "chinese": "<color=green>价格：{0}</color>"
+  },
+  {
+    "index": 61,
+    "chinese": "<color=red>价格：{0}</color>"
+  },
+  {
+    "index": 62,
+    "chinese": "<color=red>需要完成前置关卡：{0}</color>"
+  },
+  {
+    "index": 63,
+    "chinese": "<color=yellow>奖励："
+  },
+  {
+    "index": 64,
+    "chinese": "<size=65%>命中 {0} 次"
+  },
+  {
+    "index": 65,
+    "chinese": "<size=85%>本局获得：{0}诸神币"
+  },
+  {
+    "index": 66,
+    "chinese": "=== 存档槽位 ==="
+  },
+  {
+    "index": 67,
+    "chinese": "=== 所有羁绊统计 ==="
+  },
+  {
+    "index": 68,
+    "chinese": "=== 扫雷求解器测试结束 ==="
+  },
+  {
+    "index": 69,
+    "chinese": "=== 激活的羁绊 ==="
+  },
+  {
+    "index": 70,
+    "chinese": "=== 示例10：导出 {0} 融合树可视化 ==="
+  },
+  {
+    "index": 71,
+    "chinese": "=== 示例2：查询融合配方 ==="
+  },
+  {
+    "index": 72,
+    "chinese": "=== 示例3：查询父节点 ==="
+  },
+  {
+    "index": 73,
+    "chinese": "=== 示例4：尝试融合 ==="
+  },
+  {
+    "index": 74,
+    "chinese": "=== 示例5：打印融合树 ==="
+  },
+  {
+    "index": 75,
+    "chinese": "=== 示例6：查询融合路径 ==="
+  },
+  {
+    "index": 76,
+    "chinese": "=== 示例7：查找从 {0} 到 {1} 的最佳路径 ==="
+  },
+  {
+    "index": 77,
+    "chinese": "=== 示例8：批量查询融合能力 ==="
+  },
+  {
+    "index": 78,
+    "chinese": "=== 示例9：查找 {0} 最有价值的融合目标 ==="
+  },
+  {
+    "index": 95,
+    "chinese": "✅ 验证:"
+  },
+  {
+    "index": 97,
+    "chinese": "不死：{0}秒"
+  },
+  {
+    "index": 98,
+    "chinese": "中心3x3的数字："
+  },
+  {
+    "index": 99,
+    "chinese": "中心3x4区域的数字："
+  },
+  {
+    "index": 100,
+    "chinese": "从(1,1)开始测试求解..."
+  },
+  {
+    "index": 101,
+    "chinese": "从(1,2)开始测试求解..."
+  },
+  {
+    "index": 102,
+    "chinese": "从(2,2)开始测试求解..."
+  },
+  {
+    "index": 103,
+    "chinese": "但也开到了一些僵尸"
+  },
+  {
+    "index": 109,
+    "chinese": "冷却：{0}秒"
+  },
+  {
+    "index": 110,
+    "chinese": "剩余{0}"
+  },
+  {
+    "index": 111,
+    "chinese": "参考价值：{0}"
+  },
+  {
+    "index": 112,
+    "chinese": "同时解锁首条进化路线："
+  },
+  {
+    "index": 115,
+    "chinese": "已持有{0}个"
+  },
+  {
+    "index": 116,
+    "chinese": "当前分数：{0}"
+  },
+  {
+    "index": 118,
+    "chinese": "当前版本："
+  },
+  {
+    "index": 120,
+    "chinese": "成长值：{0}"
+  },
+  {
+    "index": 122,
+    "chinese": "敌方护甲：{0:F0}"
+  },
+  {
+    "index": 124,
+    "chinese": "植物品质：{0}"
+  },
+  {
+    "index": 125,
+    "chinese": "概率计算:"
+  },
+  {
+    "index": 126,
+    "chinese": "每轮额外固定发射1颗这种瓜，也加入随机发射池\n一局最多{0}种特种瓜，当前{1}种；开放该瓜的专属强化和质变"
+  },
+  {
+    "index": 131,
+    "chinese": "版本："
+  },
+  {
+    "index": 132,
+    "chinese": "生效范围：\n{0}x{1}"
+  },
+  {
+    "index": 133,
+    "chinese": "生效间隔：\n3秒"
+  },
+  {
+    "index": 134,
+    "chinese": "生长阶段：{0}"
+  },
+  {
+    "index": 136,
+    "chinese": "等级：{0}"
+  },
+  {
+    "index": 137,
+    "chinese": "耐久：{0}/{1}"
+  },
+  {
+    "index": 138,
+    "chinese": "获得植物："
+  },
+  {
+    "index": 139,
+    "chinese": "融合能力最强的10个植物:"
+  },
+  {
+    "index": 142,
+    "chinese": "请检查设备权限是否开启"
+  },
+  {
+    "index": 143,
+    "chinese": "豌豆射手可以融合出机枪射手吗？"
+  },
+  {
+    "index": 144,
+    "chinese": "豌豆射手总共可融合出 {0} 种植物（包括间接融合）"
+  },
+  {
+    "index": 145,
+    "chinese": "路径:"
+  },
+  {
+    "index": 146,
+    "chinese": "还需{0}"
+  },
+  {
+    "index": 147,
+    "chinese": "追踪："
+  },
+  {
+    "index": 148,
+    "chinese": "阳光消耗：{0}"
+  },
+  {
+    "index": 151,
+    "chinese": "🎲 测试3：蒙特卡洛模拟"
+  },
+  {
+    "index": 152,
+    "chinese": "📈 测试2：概率分布"
+  },
+  {
+    "index": 153,
+    "chinese": "📊 测试1：品质权重计算"
+  },
+  {
+    "index": 154,
+    "chinese": "📋 完整概率表格"
+  },
+  {
+    "index": 155,
+    "chinese": "🔍 验证 Lucky = 1.0"
+  },
+  {
+    "index": 222,
+    "chinese": "- 词条: {0}, 次数: {1}"
+  },
+  {
+    "index": 226,
+    "chinese": "// Hold音符结束时间"
+  },
+  {
+    "index": 229,
+    "chinese": "[{0}] {1} - {2}费"
+  },
+  {
+    "index": 234,
+    "chinese": "{0}费植物: {1}个"
+  },
+  {
+    "index": 236,
+    "chinese": "·  加入黑名单"
+  },
+  {
+    "index": 237,
+    "chinese": "·  已解锁"
+  },
+  {
+    "index": 238,
+    "chinese": "·  未解锁"
+  },
+  {
+    "index": 239,
+    "chinese": "·  移出黑名单"
+  },
+  {
+    "index": 240,
+    "chinese": "基础植物数量: {0}"
+  },
+  {
+    "index": 241,
+    "chinese": "总权重: {0:F1}"
+  },
+  {
+    "index": 242,
+    "chinese": "总权重: {0}"
+  },
+  {
+    "index": 243,
+    "chinese": "总计:     {0:F1}% (应该=100%)"
+  },
+  {
+    "index": 244,
+    "chinese": "总计: {0} 次"
+  },
+  {
+    "index": 245,
+    "chinese": "普通:   50 × (1 + {0}) = {1}"
+  },
+  {
+    "index": 246,
+    "chinese": "普通:   {0:F1} (50 × {1:F1})"
+  },
+  {
+    "index": 247,
+    "chinese": "普通: {0} 次 ({1:F1}%)"
+  },
+  {
+    "index": 248,
+    "chinese": "普通概率: {0:F1}%"
+  },
+  {
+    "index": 249,
+    "chinese": "普通概率: {0} / {1} × 100 = {2:F1}%"
+  },
+  {
+    "index": 250,
+    "chinese": "最多子植物的植物: {0} ({1}个)"
+  },
+  {
+    "index": 251,
+    "chinese": "最大树深度: {0}"
+  },
+  {
+    "index": 252,
+    "chinese": "校验:   总权重应该 = 100 + 150 × {0:F1} = {1:F1}"
+  },
+  {
+    "index": 253,
+    "chinese": "植物类型总数: {0}"
+  },
+  {
+    "index": 254,
+    "chinese": "结论: 金色权重和概率都是钻石的3倍 ✅"
+  },
+  {
+    "index": 255,
+    "chinese": "融合配方总数: {0}"
+  },
+  {
+    "index": 256,
+    "chinese": "豌豆射手 + {0} = {1}"
+  },
+  {
+    "index": 257,
+    "chinese": "路径 {0}: {1}"
+  },
+  {
+    "index": 258,
+    "chinese": "金色:   15 × (1 + {0}) = {1}"
+  },
+  {
+    "index": 259,
+    "chinese": "金色:   {0:F1} (15 × {1:F1})"
+  },
+  {
+    "index": 260,
+    "chinese": "金色: {0} 次 ({1:F1}%)"
+  },
+  {
+    "index": 261,
+    "chinese": "金色权重 / 钻石权重 = {0} / {1} = {2:F1}"
+  },
+  {
+    "index": 262,
+    "chinese": "金色概率 / 钻石概率 = {0:F1}% / {1:F1}% = {2:F1}"
+  },
+  {
+    "index": 263,
+    "chinese": "金色概率: {0:F1}%"
+  },
+  {
+    "index": 264,
+    "chinese": "金色概率: {0} / {1} × 100 = {2:F1}%"
+  },
+  {
+    "index": 265,
+    "chinese": "钻石:   5 × (1 + {0}) = {1}"
+  },
+  {
+    "index": 266,
+    "chinese": "钻石:   {0:F1} (5 × {1:F1})"
+  },
+  {
+    "index": 267,
+    "chinese": "钻石: {0} 次 ({1:F1}%)"
+  },
+  {
+    "index": 268,
+    "chinese": "钻石概率: {0:F1}%"
+  },
+  {
+    "index": 269,
+    "chinese": "钻石概率: {0} / {1} × 100 = {2:F1}%"
+  },
+  {
+    "index": 270,
+    "chinese": "银色:   30 × (1 + {0}) = {1}"
+  },
+  {
+    "index": 271,
+    "chinese": "银色:   {0:F1} (30 × {1:F1})"
+  },
+  {
+    "index": 272,
+    "chinese": "银色: {0} 次 ({1:F1}%)"
+  },
+  {
+    "index": 273,
+    "chinese": "银色概率: {0:F1}%"
+  },
+  {
+    "index": 274,
+    "chinese": "银色概率: {0} / {1} × 100 = {2:F1}%"
+  },
+  {
+    "index": 284,
+    "chinese": "(找不到映射)"
+  },
+  {
+    "index": 481,
+    "chinese": "| 开始: {0:F3}s ({1}.{2}拍)"
+  },
+  {
+    "index": 482,
+    "chinese": "| 持续: {0:F3}s"
+  },
+  {
+    "index": 483,
+    "chinese": "| 时间: {0:F3}s ({1}.{2}拍)"
+  },
+  {
+    "index": 484,
+    "chinese": "| 结束: {0:F3}s ({1}.{2}拍)"
+  },
+  {
+    "index": 487,
+    "chinese": "· 50诸神币"
+  },
+  {
+    "index": 489,
+    "chinese": "· 专家植物"
+  },
+  {
+    "index": 490,
+    "chinese": "· 先解锁基础植物"
+  },
+  {
+    "index": 491,
+    "chinese": "· 免费"
+  },
+  {
+    "index": 492,
+    "chinese": "· 击杀 {0}"
+  },
+  {
+    "index": 493,
+    "chinese": "· 已解锁"
+  },
+  {
+    "index": 494,
+    "chinese": "· 已购买"
+  },
+  {
+    "index": 495,
+    "chinese": "· 当前"
+  },
+  {
+    "index": 496,
+    "chinese": "· 未购买 · {0}诸神币"
+  },
+  {
+    "index": 497,
+    "chinese": "· 被动"
+  },
+  {
+    "index": 499,
+    "chinese": "与"
+  },
+  {
+    "index": 500,
+    "chinese": "个词条 · 前三级免费"
+  },
+  {
+    "index": 502,
+    "chinese": "作弊模式已开启"
+  },
+  {
+    "index": 503,
+    "chinese": "关卡首胜会额外获得10张抽奖券，重复刷单个关卡也能产出抽奖券"
+  },
+  {
+    "index": 505,
+    "chinese": "右键放罐（I）"
+  },
+  {
+    "index": 506,
+    "chinese": "含重复分类："
+  },
+  {
+    "index": 507,
+    "chinese": "失败:"
+  },
+  {
+    "index": 508,
+    "chinese": "找不到任何 Dirt"
+  },
+  {
+    "index": 509,
+    "chinese": "旋转"
+  },
+  {
+    "index": 510,
+    "chinese": "无效："
+  },
+  {
+    "index": 511,
+    "chinese": "时发生错误:"
+  },
+  {
+    "index": 512,
+    "chinese": "未实现 GetPortValue，返回默认值"
+  },
+  {
+    "index": 515,
+    "chinese": "的"
+  },
+  {
+    "index": 516,
+    "chinese": "的anim组件为空"
+  },
+  {
+    "index": 517,
+    "chinese": "的位置层无效"
+  },
+  {
+    "index": 518,
+    "chinese": "的根节点缺少 PlantEntity 组件。"
+  },
+  {
+    "index": 519,
+    "chinese": "的根节点缺少 ZombieEntity 组件。"
+  },
+  {
+    "index": 520,
+    "chinese": "移动"
+  },
+  {
+    "index": 522,
+    "chinese": "级"
+  },
+  {
+    "index": 523,
+    "chinese": "缺少 [ZombieKind(...)] 种类标注"
+  },
+  {
+    "index": 524,
+    "chinese": "缺少数值或预制体。"
+  },
+  {
+    "index": 525,
+    "chinese": "缺少数据或僵尸类型无效"
+  },
+  {
+    "index": 526,
+    "chinese": "缺少数据或植物类型无效"
+  },
+  {
+    "index": 527,
+    "chinese": "落下"
+  },
+  {
+    "index": 528,
+    "chinese": "软降"
+  },
+  {
+    "index": 529,
+    "chinese": "随机卡槽（O）"
+  },
+  {
+    "index": 530,
+    "chinese": "非直线连接，跳过"
+  },
+  {
+    "index": 615,
+    "chinese": "#{0}  {1} · {2} · {3} {4}\n装备 {5}/3 · 当前选中 {6}"
+  },
+  {
+    "index": 919,
+    "chinese": ") 的瓦片数组不是 16 张"
+  },
+  {
+    "index": 932,
+    "chinese": ")，回退纯"
+  },
+  {
+    "index": 945,
+    "chinese": "+ 列表"
+  },
+  {
+    "index": 946,
+    "chinese": "+ 字符串"
+  },
+  {
+    "index": 947,
+    "chinese": "+ 小数"
+  },
+  {
+    "index": 948,
+    "chinese": "+ 布尔"
+  },
+  {
+    "index": 1128,
+    "chinese": "...叮？系统重启成功？发现异常！\n【/Kill @e[type=zombie]】\n已消灭入侵病毒！系统已为您发放补偿，请查看屏幕左下角的按钮"
+  },
+  {
+    "index": 1176,
+    "chinese": "// 歌曲:"
+  },
+  {
+    "index": 1209,
+    "chinese": "0.0秒"
+  },
+  {
+    "index": 1245,
+    "chinese": "0为假，其他有限数为真。"
+  },
+  {
+    "index": 1418,
+    "chinese": "1原金币=100积分；原经验作为升级抵扣；费用对应卡品质，2星再升1档，3星再升2档。"
+  },
+  {
+    "index": 1419,
+    "chinese": "1原金币=100积分；原经验作为升级抵扣；费用对应卡品质，2星再升1档，3星再升2档。原配置位面列表为空，含义未证实；本作显式开放第1～3大关。"
+  },
+  {
+    "index": 1421,
+    "chinese": "1次轮回，最终面临僵王的挑战\n通关获得75诸神币"
+  },
+  {
+    "index": 1500,
+    "chinese": "2次轮回，最终面临黄金僵王的挑战\n通关获得100诸神币"
+  },
+  {
+    "index": 1517,
+    "chinese": "3x3范围内有植物受到伤害时，将伤害转移至自身（结算为生命流失，强制扣血，不受减伤、护盾的影响）"
+  },
+  {
+    "index": 1519,
+    "chinese": "3×3内不高于{0}的植物恢复{1:P0}最大生命\n共用冷却{2:0}秒，不能复活"
+  },
+  {
+    "index": 1701,
+    "chinese": "<b>填写数值</b>\n节点本身的文本框和下拉框可以直接编辑。未连接的基础输入，可选中节点后点“填写输入值”。连线值优先；清除填写值后沿用节点原设置。"
+  },
+  {
+    "index": 1702,
+    "chinese": "<b>容易弄错的地方</b>"
+  },
+  {
+    "index": 1704,
+    "chinese": "<b>怎么使用</b>"
+  },
+  {
+    "index": 1705,
+    "chinese": "<b>照着连接</b>"
+  },
+  {
+    "index": 1706,
+    "chinese": "<b>用来做什么</b>"
+  },
+  {
+    "index": 1707,
+    "chinese": "<b>试玩验证</b>\n保存并生成关卡后再进入关卡。先只测试这一条规则，确认触发时机、执行次数与目标，再连接其他规则。"
+  },
+  {
+    "index": 1714,
+    "chinese": "<color=#3D1400>出怪等级：</color><color=red>{0}</color>"
+  },
+  {
+    "index": 1715,
+    "chinese": "<color=#7FFFD4>祝福-争强好胜</color>：究极樱桃射手每次攻击，额外从屏幕左方发射若干樱桃子弹，攻击力等同于其他植物已造成伤害的0.0001%"
+  },
+  {
+    "index": 1716,
+    "chinese": "<color=#7FFFD4>祝福-千锤百炼</color>：磁力坚果每次攻击时，额外发射一颗已吸引子弹中数量最多的类型的子弹"
+  },
+  {
+    "index": 1717,
+    "chinese": "<color=#7FFFD4>祝福-壹肆叁柒</color>：究极杨桃大帝发射的多功能子弹额外获得1437点基础伤害"
+  },
+  {
+    "index": 1718,
+    "chinese": "<color=#7FFFD4>祝福-见者有份</color>：究极火菜炮每有一个目标，发射的子弹伤害增加1%"
+  },
+  {
+    "index": 1736,
+    "chinese": "<color=#FFD700>诅咒-争强好胜</color>：究极樱桃射手的子弹伤害减半，累计造成3亿伤害后反转诅咒\n<color=#7FFFD4>反转效果</color>：究极樱桃射手每次攻击，额外从屏幕左方发射若干樱桃子弹，攻击力等同于其他植物已造成伤害的0.0001%"
+  },
+  {
+    "index": 1737,
+    "chinese": "<color=#FFD700>诅咒-千锤百炼</color>：磁力坚果不再发射子弹，累计吸引5000发子弹后反转诅咒\n<color=#7FFFD4>反转效果</color>：磁力坚果每次攻击时，额外发射一颗已吸引子弹中数量最多的类型的子弹"
+  },
+  {
+    "index": 1738,
+    "chinese": "<color=#FFD700>诅咒-壹肆叁柒</color>：究极杨桃大帝的攻击间隔翻倍，在攻击1437次后反转诅咒，每轮攻击计入5次\n<color=#7FFFD4>反转效果</color>：究极杨桃大帝发射的多功能子弹额外获得1437点基础伤害"
+  },
+  {
+    "index": 1739,
+    "chinese": "<color=#FFD700>诅咒-见者有份</color>：究极火菜炮每有一个目标，发射的子弹伤害降低1%，最低降低为原来的30%，累计通过此方式降低50000%后反转诅咒\n<color=#7FFFD4>反转效果</color>：究极火菜炮每有一个目标，发射的子弹伤害增加1%"
+  },
+  {
+    "index": 1911,
+    "chinese": "<nobr>解锁<color=red>究极流光射手</color></nobr>\n流光中继射手+超时空豌豆射手\n<nobr>解锁<color=red>究极影蚀射手   </color></nobr>\n路灯花←→大蒜"
+  },
+  {
+    "index": 1957,
+    "chinese": "=== 存档系统信息 ==="
+  },
+  {
+    "index": 1958,
+    "chinese": "=== 扫雷求解器测试开始 ==="
+  },
+  {
+    "index": 1961,
+    "chinese": "=== 测试局面：211, 101, 311 ==="
+  },
+  {
+    "index": 1962,
+    "chinese": "=== 测试局面：2111, 1001, 1123 ==="
+  },
+  {
+    "index": 1964,
+    "chinese": "=== 羁绊系统信息 ==="
+  },
+  {
+    "index": 2072,
+    "chinese": "ASCII码"
+  },
+  {
+    "index": 2073,
+    "chinese": "ASCII码转字符"
+  },
+  {
+    "index": 2634,
+    "chinese": "Board启动异常"
+  },
+  {
+    "index": 3636,
+    "chinese": "DPS：{0:F2}万"
+  },
+  {
+    "index": 3637,
+    "chinese": "DPS：{0:F2}亿"
+  },
+  {
+    "index": 4273,
+    "chinese": "Esc 返回游戏"
+  },
+  {
+    "index": 4408,
+    "chinese": "F8 水果词条控制台"
+  },
+  {
+    "index": 4409,
+    "chinese": "F8 词条控制台"
+  },
+  {
+    "index": 4410,
+    "chinese": "F8随时开关\n打开时暂停战斗\n修改自动保存\n持续选项仅本次运行\n命令↑↓查历史"
+  },
+  {
+    "index": 4910,
+    "chinese": "HP：{0:0}/{1:0}\n一类：{2:0}/{3:0}"
+  },
+  {
+    "index": 4911,
+    "chinese": "HP：{0:0}/{1:0}\n一类：{2:0}/{3:0}\n二类：{4:0}/{5:0}"
+  },
+  {
+    "index": 4912,
+    "chinese": "HP：{0:0}/{1:0}\n二类：{2:0}/{3:0}"
+  },
+  {
+    "index": 6500,
+    "chinese": "NewPVZ 存档的冒险数据无效："
+  },
+  {
+    "index": 6501,
+    "chinese": "NewPVZ.血量显示.刷新"
+  },
+  {
+    "index": 6688,
+    "chinese": "OOTD-金"
+  },
+  {
+    "index": 10224,
+    "chinese": "UI/TravelRogue/究极模仿者"
+  },
+  {
+    "index": 10912,
+    "chinese": "While循环"
+  },
+  {
+    "index": 10913,
+    "chinese": "While循环超过执行限制，请检查条件是否能变为假"
+  },
+  {
+    "index": 11195,
+    "chinese": "[1]轨道炮："
+  },
+  {
+    "index": 11207,
+    "chinese": "[AddPlantCardNode] 种植回调：植物对象为空，节点ID:"
+  },
+  {
+    "index": 11219,
+    "chinese": "[AutoChessLevel] 自走棋系统启动失败:"
+  },
+  {
+    "index": 11221,
+    "chinese": "[AutoChessSaveSystem] 创建存档文件夹:"
+  },
+  {
+    "index": 11222,
+    "chinese": "[AutoChessSaveSystem] 删除存档失败:"
+  },
+  {
+    "index": 11224,
+    "chinese": "[AutoChessSaveSystem] 删除自动存档失败:"
+  },
+  {
+    "index": 11230,
+    "chinese": "[AutoChessSaveSystem] 自动存档加载成功:"
+  },
+  {
+    "index": 11231,
+    "chinese": "[AutoChessSaveSystem] 自动存档失败:"
+  },
+  {
+    "index": 11233,
+    "chinese": "[AutoChessSaveSystem] 自动存档成功:"
+  },
+  {
+    "index": 11243,
+    "chinese": "[BoolVariableNode] 变量Asset未设置，返回false，节点ID:"
+  },
+  {
+    "index": 11251,
+    "chinese": "[CreateParticleNode] ParticleManager实例不存在，节点ID:"
+  },
+  {
+    "index": 11256,
+    "chinese": "[DamagePlantNode] 植物对象为空，无法造成伤害，节点ID:"
+  },
+  {
+    "index": 11257,
+    "chinese": "[DamageZombieNode] 僵尸对象为空，无法造成伤害，节点ID:"
+  },
+  {
+    "index": 11261,
+    "chinese": "[DiePlantNode] 植物对象为 null，无法执行死亡，节点ID:"
+  },
+  {
+    "index": 11262,
+    "chinese": "[DiePlantNode] 植物已经在死亡过程中，节点ID:"
+  },
+  {
+    "index": 11263,
+    "chinese": "[DivideNode] 除数为零！返回0，节点ID:"
+  },
+  {
+    "index": 11282,
+    "chinese": "[EventNodeCanvasInputHandler] 创建的节点不是VariableNode类型:"
+  },
+  {
+    "index": 11285,
+    "chinese": "[EventNodeCanvasInputHandler] 未知的Asset类型:"
+  },
+  {
+    "index": 11289,
+    "chinese": "[EventNodeManager] OnMouseClick事件收到的数据不是MouseClickData对象，而是:"
+  },
+  {
+    "index": 11290,
+    "chinese": "[EventNodeManager] OnPlantClick事件收到的数据不是Plant对象，而是:"
+  },
+  {
+    "index": 11291,
+    "chinese": "[EventNodeManager] OnPlantCreate事件收到的数据不是Plant对象，而是:"
+  },
+  {
+    "index": 11292,
+    "chinese": "[EventNodeManager] OnPlantDeath事件收到的数据不是Plant对象，而是:"
+  },
+  {
+    "index": 11293,
+    "chinese": "[EventNodeManager] OnZombieDeath事件收到的数据不是Zombie对象，而是:"
+  },
+  {
+    "index": 11294,
+    "chinese": "[EventNodeManager] OnZombieSpawn事件收到的数据不是Zombie对象，而是:"
+  },
+  {
+    "index": 11297,
+    "chinese": "[FloatVariableNode] 变量Asset未设置，返回0，节点ID:"
+  },
+  {
+    "index": 11298,
+    "chinese": "[ForEachPlantNode] 植物列表为空或null，节点ID:"
+  },
+  {
+    "index": 11299,
+    "chinese": "[ForEachPlantTypeNode] 植物类型列表为空或null，节点ID:"
+  },
+  {
+    "index": 11301,
+    "chinese": "[GetAllPlantsNode] Board不存在，节点ID:"
+  },
+  {
+    "index": 11302,
+    "chinese": "[GetBoolVariableValueNode] 变量节点未连接或获取失败，返回默认值，节点ID:"
+  },
+  {
+    "index": 11303,
+    "chinese": "[GetFloatVariableValueNode] 变量节点未连接或获取失败，返回默认值，节点ID:"
+  },
+  {
+    "index": 11304,
+    "chinese": "[GetIntVariableValueNode] 变量节点未连接或获取失败，返回默认值，节点ID:"
+  },
+  {
+    "index": 11305,
+    "chinese": "[GetPlantsInCellNode] 棋盘不存在，节点ID:"
+  },
+  {
+    "index": 11306,
+    "chinese": "[GetRandomPlantTypeNode] 列表为空，返回默认值 Nothing，节点ID:"
+  },
+  {
+    "index": 11308,
+    "chinese": "[GivePlantShieldNode] 植物对象为空，无法增加护盾，节点ID:"
+  },
+  {
+    "index": 11309,
+    "chinese": "[HealPlantNode] 植物对象为空，无法回血，节点ID:"
+  },
+  {
+    "index": 11310,
+    "chinese": "[IntDivideNode] 除数为零！返回0，节点ID:"
+  },
+  {
+    "index": 11311,
+    "chinese": "[IntModuloNode] 除数为零！返回0，节点ID:"
+  },
+  {
+    "index": 11313,
+    "chinese": "[IntVariableNode] 变量Asset未设置，返回0，节点ID:"
+  },
+  {
+    "index": 11320,
+    "chinese": "[ModifyPlantAttackNode] 植物对象为空，无法修改攻击力，节点ID:"
+  },
+  {
+    "index": 11321,
+    "chinese": "[ModifyPlantHealthNode] 植物对象为空，无法修改血量，节点ID:"
+  },
+  {
+    "index": 11322,
+    "chinese": "[ModifyZombieHealthNode] 僵尸对象为空，无法修改血量，节点ID:"
+  },
+  {
+    "index": 11324,
+    "chinese": "[MovePlantNode] 植物对象为 null，无法移动，节点ID:"
+  },
+  {
+    "index": 11325,
+    "chinese": "[MoveZombieNode] 僵尸对象为 null，无法移动，节点ID:"
+  },
+  {
+    "index": 11328,
+    "chinese": "[NodeInfoPanel] 未找到节点类型信息:"
+  },
+  {
+    "index": 11334,
+    "chinese": "[OnBoardStartNode] Board.Instance 为 null，无法触发关卡开始事件，节点ID:"
+  },
+  {
+    "index": 11335,
+    "chinese": "[OnGameStartNode] Board.Instance 为 null，无法触发关卡开始事件，节点ID:"
+  },
+  {
+    "index": 11336,
+    "chinese": "[OnKeyPressNode] targetKey 为 None，无法触发按键事件，节点ID:"
+  },
+  {
+    "index": 11337,
+    "chinese": "[OnMouseClickNode] clickData 为 null，无法触发鼠标点击事件，节点ID:"
+  },
+  {
+    "index": 11338,
+    "chinese": "[OnPlantClickNode] clickedPlant 为 null，无法触发植物点击事件，节点ID:"
+  },
+  {
+    "index": 11339,
+    "chinese": "[OnPlantCreateNode] currentPlant 为 null，无法触发植物种植事件，节点ID:"
+  },
+  {
+    "index": 11340,
+    "chinese": "[OnPlantDeathCompleteNode] currentPlant 为 null，无法触发植物死亡完成事件，节点ID:"
+  },
+  {
+    "index": 11341,
+    "chinese": "[OnPlantDieNode] currentPlant 为 null，无法触发植物死亡事件，节点ID:"
+  },
+  {
+    "index": 11342,
+    "chinese": "[OnZombieDieNode] currentZombie 为 null，无法触发僵尸死亡事件，节点ID:"
+  },
+  {
+    "index": 11343,
+    "chinese": "[OnZombieSpawnNode] currentZombie 为 null，无法触发僵尸生成事件，节点ID:"
+  },
+  {
+    "index": 11349,
+    "chinese": "[PlantSplitNode] 植物对象为空，返回默认值，节点ID:"
+  },
+  {
+    "index": 11350,
+    "chinese": "[PlayZombieAnimNode] 僵尸"
+  },
+  {
+    "index": 11351,
+    "chinese": "[PlayZombieAnimNode] 僵尸对象为空，无法播放动画，节点ID:"
+  },
+  {
+    "index": 11358,
+    "chinese": "[RemovePlantTypeNode] 输入列表为 null，节点ID:"
+  },
+  {
+    "index": 11360,
+    "chinese": "[RuntimeEventNodeEditor] 克隆节点失败:"
+  },
+  {
+    "index": 11363,
+    "chinese": "[RuntimeEventNodeEditor] 无法重建连接:"
+  },
+  {
+    "index": 11365,
+    "chinese": "[RuntimeEventNodeEditor] 粘贴节点失败:"
+  },
+  {
+    "index": 11373,
+    "chinese": "[SetBoolVariableValueNode] 变量节点未连接，节点ID:"
+  },
+  {
+    "index": 11374,
+    "chinese": "[SetFloatVariableValueNode] 变量节点未连接，节点ID:"
+  },
+  {
+    "index": 11375,
+    "chinese": "[SetIntVariableValueNode] 变量节点未连接，节点ID:"
+  },
+  {
+    "index": 11376,
+    "chinese": "[SetZombieMindControlledNode] 僵尸对象为空，无法魅惑，节点ID:"
+  },
+  {
+    "index": 11377,
+    "chinese": "[ShopManager] 商店刷新完成"
+  },
+  {
+    "index": 11394,
+    "chinese": "[SynergyManager] 添加植物:"
+  },
+  {
+    "index": 11395,
+    "chinese": "[SynergyManager] 羁绊失效:"
+  },
+  {
+    "index": 11406,
+    "chinese": "[WaveEventNode] Board.Instance 为 null，无法触发波次事件，节点ID:"
+  },
+  {
+    "index": 11407,
+    "chinese": "[ZombieSplitNode] 僵尸对象为空，返回默认值，节点ID:"
+  },
+  {
+    "index": 11425,
+    "chinese": "[{0}级] {1} ({2}个): {3}"
+  },
+  {
+    "index": 11427,
+    "chinese": "[在线关卡] 成功加载关卡:"
+  },
+  {
+    "index": 11428,
+    "chinese": "[在线关卡] 正在下载关卡:"
+  },
+  {
+    "index": 11485,
+    "chinese": "] 端口"
+  },
+  {
+    "index": 12314,
+    "chinese": "add 名称 [次数]｜remove 名称 [次数]｜set 名称 等级｜list [关键字]｜cooldown｜reset。名称支持中文或英文枚举，新增品质由上方按钮选择。"
+  },
+  {
+    "index": 12588,
+    "chinese": "boss刷怪池："
+  },
+  {
+    "index": 12665,
+    "chinese": "card add 植物 品质 数量 / card quality 卡牌ID 品质 / card clone 卡牌ID 数量 / card remove 卡牌ID"
+  },
+  {
+    "index": 12670,
+    "chinese": "card支持add / quality / clone / remove"
+  },
+  {
+    "index": 13284,
+    "chinese": "equipment 编号 数量 究极0或1"
+  },
+  {
+    "index": 13650,
+    "chinese": "hex 编号或名称"
+  },
+  {
+    "index": 13983,
+    "chinese": "item 编号 数量"
+  },
+  {
+    "index": 14023,
+    "chinese": "json数据解析异常 rawMessage:"
+  },
+  {
+    "index": 14533,
+    "chinese": "offers 植物 品质"
+  },
+  {
+    "index": 14725,
+    "chinese": "plant 卡牌ID 行 列"
+  },
+  {
+    "index": 15079,
+    "chinese": "shoot为空"
+  },
+  {
+    "index": 15183,
+    "chinese": "spawn 僵尸 行 数量，行从1开始"
+  },
+  {
+    "index": 16085,
+    "chinese": "{0:+0.##;-0.##;0}积分"
+  },
+  {
+    "index": 16088,
+    "chinese": "{0:0.##} 秒"
+  },
+  {
+    "index": 16090,
+    "chinese": "{0:0.#}万"
+  },
+  {
+    "index": 16091,
+    "chinese": "{0:0.#}亿"
+  },
+  {
+    "index": 16097,
+    "chinese": "{0:0}秒"
+  },
+  {
+    "index": 16098,
+    "chinese": "{0:1}秒"
+  },
+  {
+    "index": 16105,
+    "chinese": "{0:F1}秒"
+  },
+  {
+    "index": 16130,
+    "chinese": "{0}  |  {1}  |  积分 {2:0}  阳光 {3}  生命 {4}/{5}"
+  },
+  {
+    "index": 16173,
+    "chinese": "{0} {1} · 第{2}路第{3}格"
+  },
+  {
+    "index": 16175,
+    "chinese": "{0} {1}行{2}列"
+  },
+  {
+    "index": 16182,
+    "chinese": "{0} 个变量"
+  },
+  {
+    "index": 16189,
+    "chinese": "{0} 的关卡数据无效，使用内置配置。{1}"
+  },
+  {
+    "index": 16190,
+    "chinese": "{0} 的装备（{1}/3）"
+  },
+  {
+    "index": 16192,
+    "chinese": "{0} 第{1}大关 {2}"
+  },
+  {
+    "index": 16238,
+    "chinese": "{0}: {1}个"
+  },
+  {
+    "index": 16267,
+    "chinese": "{0}{1} / {2} 已解锁"
+  },
+  {
+    "index": 16274,
+    "chinese": "{0}对应的音频资产没有可用的AudioClip"
+  },
+  {
+    "index": 16277,
+    "chinese": "{0}的剧情文本为空"
+  },
+  {
+    "index": 16281,
+    "chinese": "{0}秒"
+  },
+  {
+    "index": 16282,
+    "chinese": "{0}积分"
+  },
+  {
+    "index": 16288,
+    "chinese": "{0}获得{1}{2}\n当前增幅：{3:F0}%\n{4}"
+  },
+  {
+    "index": 16290,
+    "chinese": "{0}费: {1:F0}%"
+  },
+  {
+    "index": 16293,
+    "chinese": "{0}阳光"
+  },
+  {
+    "index": 16294,
+    "chinese": "{0}阳光/{1:0.##}秒"
+  },
+  {
+    "index": 16295,
+    "chinese": "{0}阶"
+  },
+  {
+    "index": 16296,
+    "chinese": "{0}阶：<color=red>{1}%</color>"
+  },
+  {
+    "index": 16298,
+    "chinese": "{0}需要{1}，范围{2}～{3}；原值未变。"
+  },
+  {
+    "index": 16299,
+    "chinese": "{0}（{1}份）"
+  },
+  {
+    "index": 16300,
+    "chinese": "{0}，生命 {1}/{2}，难度 {3}"
+  },
+  {
+    "index": 16302,
+    "chinese": "{0}：{1}次"
+  },
+  {
+    "index": 16462,
+    "chinese": "✅ 成功加载:"
+  },
+  {
+    "index": 16471,
+    "chinese": "❌ 无法加载音频文件（尝试了所有格式）:"
+  },
+  {
+    "index": 16489,
+    "chinese": "。请重新生成图鉴数据。"
+  },
+  {
+    "index": 16535,
+    "chinese": "一次性消耗品 · 不可升级"
+  },
+  {
+    "index": 16538,
+    "chinese": "一次触发直接给共享变量加、减、乘、除或取余。"
+  },
+  {
+    "index": 16542,
+    "chinese": "一类防具组件"
+  },
+  {
+    "index": 16543,
+    "chinese": "一般物品对象。旧多选菜单也使用此类型传选项列表，搭配时请看下方例子，不要混接。"
+  },
+  {
+    "index": 16546,
+    "chinese": "一键测试礼包"
+  },
+  {
+    "index": 16552,
+    "chinese": "三位一体：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机数量增加至3个，激光无人机生成间隔减半\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机增加至3个"
+  },
+  {
+    "index": 16553,
+    "chinese": "三叉戟保护"
+  },
+  {
+    "index": 16554,
+    "chinese": "三叉戟保护：僵尸方的三叉戟伤害降低至50"
+  },
+  {
+    "index": 16555,
+    "chinese": "三叉戟的伤害降低至50"
+  },
+  {
+    "index": 16557,
+    "chinese": "三尺之寒：僵尸解除冻结时受到10%韧性的伤害；每累计被叠加20点冻结值，受到0.1%韧性的伤害"
+  },
+  {
+    "index": 16566,
+    "chinese": "三维坐标"
+  },
+  {
+    "index": 16569,
+    "chinese": "三重蒜毒"
+  },
+  {
+    "index": 16575,
+    "chinese": "上传用户关卡时发生错误:"
+  },
+  {
+    "index": 16579,
+    "chinese": "下一个"
+  },
+  {
+    "index": 16586,
+    "chinese": "下一轮"
+  },
+  {
+    "index": 16589,
+    "chinese": "下波 {0:0}秒"
+  },
+  {
+    "index": 16590,
+    "chinese": "下载关卡"
+  },
+  {
+    "index": 16591,
+    "chinese": "下载关卡失败:"
+  },
+  {
+    "index": 16598,
+    "chinese": "不可碾压"
+  },
+  {
+    "index": 16604,
+    "chinese": "不朽-业火：点击任意位置时，在点击位置释放业火爆炸，这个技能有10秒的冷却，如果击杀了僵尸则将冷却降为1秒"
+  },
+  {
+    "index": 16611,
+    "chinese": "不破不立：杀死你的全部植物，并将全场植物的独立伤害增度和速度增幅减半，在20波后重复这一操作，但改为增幅翻倍"
+  },
+  {
+    "index": 16622,
+    "chinese": "与出战卡一致，无需同步"
+  },
+  {
+    "index": 16629,
+    "chinese": "专属强化：冰瓜"
+  },
+  {
+    "index": 16630,
+    "chinese": "专属强化：毁灭瓜"
+  },
+  {
+    "index": 16631,
+    "chinese": "专属强化：火瓜"
+  },
+  {
+    "index": 16632,
+    "chinese": "专属强化：蒜瓜"
+  },
+  {
+    "index": 16633,
+    "chinese": "专属强化：金瓜"
+  },
+  {
+    "index": 16634,
+    "chinese": "专属强化：铁瓜"
+  },
+  {
+    "index": 16635,
+    "chinese": "专属强化：魅惑瓜"
+  },
+  {
+    "index": 16636,
+    "chinese": "专用选项列表类型，点击时保留本次事件上下文"
+  },
+  {
+    "index": 16640,
+    "chinese": "业火-燃尽此生：业火可对植物造成伤害，击杀植物后再全场释放火爆辣椒效果并刷新冷却，伤害基于该植物拿的总词条数而提高"
+  },
+  {
+    "index": 16655,
+    "chinese": "两极分化：若你的幸运低于75，则将其提升至75\n非保底时，你的白银、黄金词条降级为木头品质，但钻石词条升级为棱彩品质"
+  },
+  {
+    "index": 16665,
+    "chinese": "中途退出不会保存关卡进度"
+  },
+  {
+    "index": 16681,
+    "chinese": "事件创作工具"
+  },
+  {
+    "index": 16682,
+    "chinese": "事件子弹达到每帧128次或同时1024枚的上限"
+  },
+  {
+    "index": 16683,
+    "chinese": "事件对象"
+  },
+  {
+    "index": 16684,
+    "chinese": "事件工具窗口"
+  },
+  {
+    "index": 16685,
+    "chinese": "事件规则工具  ·"
+  },
+  {
+    "index": 16690,
+    "chinese": "二类防具组件"
+  },
+  {
+    "index": 16697,
+    "chinese": "五个商品已替换，可测试真实购买与三合一"
+  },
+  {
+    "index": 16698,
+    "chinese": "交换后小队生命值归零"
+  },
+  {
+    "index": 16700,
+    "chinese": "交易-孤注一掷：你将拥有250幸运、5次刷新和3倍幸运上限，但无法再抽取幸运与合理投资词条\n·抽取词条时，获得25幸运后再获得[当前幸运20%，最高100]点\n·刷新时，消耗50幸运\n·选择木头、白银、黄金/随机、钻石/棱彩/诅咒品质的词条时，扣除20、40、60、100幸运"
+  },
+  {
+    "index": 16702,
+    "chinese": "产光"
+  },
+  {
+    "index": 16713,
+    "chinese": "仅已获得"
+  },
+  {
+    "index": 16720,
+    "chinese": "从仓库删除"
+  },
+  {
+    "index": 16738,
+    "chinese": "仓库暂无记录，本局将记录起手植物"
+  },
+  {
+    "index": 16756,
+    "chinese": "以暴制暴：\n◆<nobr><color=red>究极忧郁菇</color></nobr>：受到毁灭爆炸效果时获得持续10秒的10%速度加成，上限300%\n◆<nobr><color=red>究极路灯花</color></nobr>：伤害x3"
+  },
+  {
+    "index": 16760,
+    "chinese": "价格：{0}"
+  },
+  {
+    "index": 16761,
+    "chinese": "价格：{0}积分"
+  },
+  {
+    "index": 16781,
+    "chinese": "伤害增幅：{0:F0}%"
+  },
+  {
+    "index": 16783,
+    "chinese": "伤害组件"
+  },
+  {
+    "index": 16786,
+    "chinese": "伤害范围"
+  },
+  {
+    "index": 16789,
+    "chinese": "位置"
+  },
+  {
+    "index": 16793,
+    "chinese": "余烬之灵：\n<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>\n◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒\n◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长"
+  },
+  {
+    "index": 16847,
+    "chinese": "你真的要重新开始吗"
+  },
+  {
+    "index": 16867,
+    "chinese": "使植物获得防碾压的效果"
+  },
+  {
+    "index": 16879,
+    "chinese": "依次输出列表中的每只存活僵尸，遍历结束后触发完成。"
+  },
+  {
+    "index": 16881,
+    "chinese": "保存 NewPVZ 存档失败："
+  },
+  {
+    "index": 16882,
+    "chinese": "保存关卡失败，原存档已保留："
+  },
+  {
+    "index": 16883,
+    "chinese": "保存失败，原存档已保留"
+  },
+  {
+    "index": 16884,
+    "chinese": "保存失败，原文件保留："
+  },
+  {
+    "index": 16890,
+    "chinese": "保存花园存档失败"
+  },
+  {
+    "index": 16892,
+    "chinese": "保存进度"
+  },
+  {
+    "index": 16902,
+    "chinese": "保持当前出怪"
+  },
+  {
+    "index": 16913,
+    "chinese": "修复"
+  },
+  {
+    "index": 16914,
+    "chinese": "修改仍存活的事件子弹大小、速度、伤害或方向。"
+  },
+  {
+    "index": 16917,
+    "chinese": "修改后不能重做原来的分支"
+  },
+  {
+    "index": 16918,
+    "chinese": "修改子弹数值"
+  },
+  {
+    "index": 16919,
+    "chinese": "修改当前卡槽中同种僵尸卡的总冷却和剩余冷却。"
+  },
+  {
+    "index": 16921,
+    "chinese": "修改持有卡牌不会回写已经种下的植物快照。复制卡不复制装备；移除卡牌按来源退回全部装备，不发出售积分。"
+  },
+  {
+    "index": 16922,
+    "chinese": "修改数量"
+  },
+  {
+    "index": 16923,
+    "chinese": "修改本局铲子、手套、锤子或小推车的冷却。"
+  },
+  {
+    "index": 16925,
+    "chinese": "修改植物攻击间隔"
+  },
+  {
+    "index": 16930,
+    "chinese": "倍率"
+  },
+  {
+    "index": 16931,
+    "chinese": "倍速范围0～10，0为暂停"
+  },
+  {
+    "index": 16936,
+    "chinese": "值无效：枚举可填成员名，布尔使用true/false，浮点使用小数点"
+  },
+  {
+    "index": 16937,
+    "chinese": "假"
+  },
+  {
+    "index": 16940,
+    "chinese": "停止记录"
+  },
+  {
+    "index": 16942,
+    "chinese": "傲慢：当你的植物在僵尸上方时，额外造成30%伤害；在下方时则少造成30%伤害\n方位以屏幕上下判定"
+  },
+  {
+    "index": 16948,
+    "chinese": "僵尸分类资源"
+  },
+  {
+    "index": 16949,
+    "chinese": "僵尸分类资源 {0} 的水中形态无效或反向映射重复：{1}"
+  },
+  {
+    "index": 16950,
+    "chinese": "僵尸分类资源 {0} 的类型无效或重复：{1}"
+  },
+  {
+    "index": 16959,
+    "chinese": "僵尸对象"
+  },
+  {
+    "index": 16964,
+    "chinese": "僵尸数值资源"
+  },
+  {
+    "index": 16965,
+    "chinese": "僵尸数值资源存在重复类型 {0}，请检查 {1}"
+  },
+  {
+    "index": 16967,
+    "chinese": "僵尸枚举"
+  },
+  {
+    "index": 16968,
+    "chinese": "僵尸枚举 {0} 的数字 ID 重复：{1}"
+  },
+  {
+    "index": 16969,
+    "chinese": "僵尸枚举 {0} 的种类无效：{1}；None 仅用于 Nothing"
+  },
+  {
+    "index": 16973,
+    "chinese": "僵尸死亡触发红温爆炸时，在死亡位置额外发射1发火瓜"
+  },
+  {
+    "index": 16979,
+    "chinese": "僵尸种类"
+  },
+  {
+    "index": 16980,
+    "chinese": "僵尸种类列表"
+  },
+  {
+    "index": 16984,
+    "chinese": "僵尸类型列表插入"
+  },
+  {
+    "index": 16985,
+    "chinese": "僵尸类型列表替换"
+  },
+  {
+    "index": 16986,
+    "chinese": "僵尸类型列表查找"
+  },
+  {
+    "index": 16987,
+    "chinese": "僵尸类型列表获取项"
+  },
+  {
+    "index": 16988,
+    "chinese": "僵尸类型列表追加"
+  },
+  {
+    "index": 16991,
+    "chinese": "僵尸类型转字符串"
+  },
+  {
+    "index": 16992,
+    "chinese": "僵尸血量达到阈值时"
+  },
+  {
+    "index": 16994,
+    "chinese": "僵尸解除冻结时受到10%韧性的伤害，每累计叠加20点冻结值受到0.1%韧性的伤害，对免疫减速的僵尸额外造成10%当前生命值的伤害"
+  },
+  {
+    "index": 16997,
+    "chinese": "僵尸转对象"
+  },
+  {
+    "index": 16999,
+    "chinese": "僵尸进家失败"
+  },
+  {
+    "index": 17002,
+    "chinese": "僵尸阵营"
+  },
+  {
+    "index": 17003,
+    "chinese": "僵尸预制体"
+  },
+  {
+    "index": 17015,
+    "chinese": "元素类型"
+  },
+  {
+    "index": 17016,
+    "chinese": "充能电池"
+  },
+  {
+    "index": 17017,
+    "chinese": "充能电池Ⅱ"
+  },
+  {
+    "index": 17020,
+    "chinese": "先删除列表全部元素，再修改元素类型；已有内容不会被自动丢弃。"
+  },
+  {
+    "index": 17024,
+    "chinese": "先探索"
+  },
+  {
+    "index": 17030,
+    "chinese": "光明之剑"
+  },
+  {
+    "index": 17031,
+    "chinese": "光明手枪"
+  },
+  {
+    "index": 17034,
+    "chinese": "光棱-一枪穿雲：光棱改为无限穿透，且折射可重复命中同一目标"
+  },
+  {
+    "index": 17036,
+    "chinese": "光照等级：{0}"
+  },
+  {
+    "index": 17041,
+    "chinese": "免费刷新 {0}次 · {1}秒"
+  },
+  {
+    "index": 17042,
+    "chinese": "免费刷新×{0}"
+  },
+  {
+    "index": 17055,
+    "chinese": "全体植物获得{0:F0}%伤害增幅\n当前增幅：{1:F0}%\n{2}"
+  },
+  {
+    "index": 17072,
+    "chinese": "全部开启"
+  },
+  {
+    "index": 17079,
+    "chinese": "共 {0} 种僵尸"
+  },
+  {
+    "index": 17081,
+    "chinese": "共{0}项 · 第{1}/{2}页"
+  },
+  {
+    "index": 17082,
+    "chinese": "共{0}项，显示前10项。修复后重新检查。"
+  },
+  {
+    "index": 17083,
+    "chinese": "共享列表"
+  },
+  {
+    "index": 17087,
+    "chinese": "关卡{0}缺少关卡数据"
+  },
+  {
+    "index": 17093,
+    "chinese": "关卡删除失败:"
+  },
+  {
+    "index": 17095,
+    "chinese": "关卡制作指南"
+  },
+  {
+    "index": 17096,
+    "chinese": "关卡制作指南入口"
+  },
+  {
+    "index": 17099,
+    "chinese": "关卡名称为空或包含无效文件名字符"
+  },
+  {
+    "index": 17100,
+    "chinese": "关卡名称应为一行非空文字。"
+  },
+  {
+    "index": 17101,
+    "chinese": "关卡地形（临时）"
+  },
+  {
+    "index": 17112,
+    "chinese": "关卡数据为空。"
+  },
+  {
+    "index": 17114,
+    "chinese": "关卡数据版本不匹配。"
+  },
+  {
+    "index": 17125,
+    "chinese": "关闭  F8 / Esc"
+  },
+  {
+    "index": 17126,
+    "chinese": "关闭 F8 / Esc"
+  },
+  {
+    "index": 17131,
+    "chinese": "内容"
+  },
+  {
+    "index": 17132,
+    "chinese": "内容面板"
+  },
+  {
+    "index": 17152,
+    "chinese": "冰瓜专属"
+  },
+  {
+    "index": 17153,
+    "chinese": "冰瓜必定冻结范围内僵尸，冻结时长×2（8秒）"
+  },
+  {
+    "index": 17154,
+    "chinese": "冰瓜施加的冻结值提高30\n当前冻结值{0}"
+  },
+  {
+    "index": 17162,
+    "chinese": "冷却就绪"
+  },
+  {
+    "index": 17164,
+    "chinese": "冷却时间-{0:P0}"
+  },
+  {
+    "index": 17165,
+    "chinese": "冷却时间额外降低50%，与面板乘算"
+  },
+  {
+    "index": 17166,
+    "chinese": "冷却时间额外降低75%，与面板乘算"
+  },
+  {
+    "index": 17167,
+    "chinese": "冷却秒数"
+  },
+  {
+    "index": 17169,
+    "chinese": "冷却：{0:F1}秒"
+  },
+  {
+    "index": 17175,
+    "chinese": "冻结场上敌方僵尸{0:0}秒\n共用冷却{1:0}秒，期间新出现的僵尸不受影响"
+  },
+  {
+    "index": 17177,
+    "chinese": "准备读取存档失败："
+  },
+  {
+    "index": 17179,
+    "chinese": "减伤+{0:P0}"
+  },
+  {
+    "index": 17180,
+    "chinese": "减少 / 增加"
+  },
+  {
+    "index": 17186,
+    "chinese": "凛风刺骨：\n◆<nobr><color=red>究极大喷菇</color></nobr>：烟雾孢子的伤害频率x3\n◆<nobr><color=red>究极仙人掌</color></nobr>：子弹命中后造成的伤害x3\n◆雪爪僵尸伤害x3"
+  },
+  {
+    "index": 17202,
+    "chinese": "出售选中"
+  },
+  {
+    "index": 17205,
+    "chinese": "出怪倍率超出范围。"
+  },
+  {
+    "index": 17207,
+    "chinese": "出战"
+  },
+  {
+    "index": 17208,
+    "chinese": "出战 ·"
+  },
+  {
+    "index": 17209,
+    "chinese": "出战卡"
+  },
+  {
+    "index": 17211,
+    "chinese": "出战卡："
+  },
+  {
+    "index": 17216,
+    "chinese": "击杀并发奖励"
+  },
+  {
+    "index": 17221,
+    "chinese": "击败随机的大帅、将军或渊海后通关"
+  },
+  {
+    "index": 17232,
+    "chinese": "分数 {0}\n消除行 {1}\n等级 {2}"
+  },
+  {
+    "index": 17235,
+    "chinese": "分裂小西瓜-"
+  },
+  {
+    "index": 17237,
+    "chinese": "分裂瓜"
+  },
+  {
+    "index": 17240,
+    "chinese": "切割轨迹额外保留{0:F1}秒，期间仍可切瓜\n当前保留{1:F1}秒，已选{2}/5次"
+  },
+  {
+    "index": 17241,
+    "chinese": "切口亮线"
+  },
+  {
+    "index": 17242,
+    "chinese": "切口辉光"
+  },
+  {
+    "index": 17243,
+    "chinese": "切图间隔至少1秒"
+  },
+  {
+    "index": 17244,
+    "chinese": "切开时对范围内僵尸施加50冻结值"
+  },
+  {
+    "index": 17245,
+    "chinese": "切开时对范围内僵尸施加红温效果"
+  },
+  {
+    "index": 17246,
+    "chinese": "切开时有10%概率触发15发金瓜雨"
+  },
+  {
+    "index": 17247,
+    "chinese": "切开时立即令范围内僵尸中毒，每层蒜毒额外增加10%伤害"
+  },
+  {
+    "index": 17248,
+    "chinese": "切开时触发1次50%伤害的毁灭爆炸，直接命中的僵尸附带余烬"
+  },
+  {
+    "index": 17249,
+    "chinese": "切开时造成普通西瓜2倍的伤害"
+  },
+  {
+    "index": 17250,
+    "chinese": "切开的半瓜"
+  },
+  {
+    "index": 17251,
+    "chinese": "切开西瓜时，沿切割方向额外发射{0}颗小瓜\n小瓜继承瓜种，伤害为原瓜的1/3，可以切开但不再分裂\n每次选择增加2颗，当前{1}颗；漏掉小瓜不计Miss"
+  },
+  {
+    "index": 17252,
+    "chinese": "切换关卡阶段；新执行模式会取消上个阶段的等待与周期"
+  },
+  {
+    "index": 17254,
+    "chinese": "切换地图"
+  },
+  {
+    "index": 17261,
+    "chinese": "切换背景音乐"
+  },
+  {
+    "index": 17262,
+    "chinese": "切换阶段"
+  },
+  {
+    "index": 17263,
+    "chinese": "切换默认玩家失败，已取消删除：{0}"
+  },
+  {
+    "index": 17264,
+    "chinese": "切瓜奖励"
+  },
+  {
+    "index": 17265,
+    "chinese": "切瓜汁液圆点"
+  },
+  {
+    "index": 17266,
+    "chinese": "切瓜连击"
+  },
+  {
+    "index": 17267,
+    "chinese": "切瓜音源"
+  },
+  {
+    "index": 17274,
+    "chinese": "列表为空，点击上方“添加一项”填写默认值。"
+  },
+  {
+    "index": 17275,
+    "chinese": "列表元素{0}"
+  },
+  {
+    "index": 17276,
+    "chinese": "列表初值 ·"
+  },
+  {
+    "index": 17277,
+    "chinese": "列表删除项"
+  },
+  {
+    "index": 17278,
+    "chinese": "列表已达到512项上限。"
+  },
+  {
+    "index": 17281,
+    "chinese": "列（小数）"
+  },
+  {
+    "index": 17291,
+    "chinese": "创建场景对象"
+  },
+  {
+    "index": 17299,
+    "chinese": "创建完成"
+  },
+  {
+    "index": 17310,
+    "chinese": "创建由当前关卡事件图管理的空对象，可选植物图标作装饰。"
+  },
+  {
+    "index": 17313,
+    "chinese": "初始值 · 字符串"
+  },
+  {
+    "index": 17314,
+    "chinese": "初始解锁"
+  },
+  {
+    "index": 17315,
+    "chinese": "初始阳光超出范围。"
+  },
+  {
+    "index": 17317,
+    "chinese": "删除信息卡牌"
+  },
+  {
+    "index": 17318,
+    "chinese": "删除僵尸卡牌"
+  },
+  {
+    "index": 17320,
+    "chinese": "删除全部信息卡，或输入对象对应的一张信息卡。"
+  },
+  {
+    "index": 17322,
+    "chinese": "删除关卡时发生错误:"
+  },
+  {
+    "index": 17325,
+    "chinese": "删除场景对象"
+  },
+  {
+    "index": 17326,
+    "chinese": "删除存档出现错误：{0}\n路径：{1}\n暂存路径：{2}"
+  },
+  {
+    "index": 17327,
+    "chinese": "删除存档失败，请重新选择有效存档"
+  },
+  {
+    "index": 17329,
+    "chinese": "删除当前事件图创建的场景标记。"
+  },
+  {
+    "index": 17330,
+    "chinese": "删除当前卡槽里指定类型的所有僵尸卡牌。"
+  },
+  {
+    "index": 17331,
+    "chinese": "删除指定格子的墓碑、弹坑、梯子或冰块。"
+  },
+  {
+    "index": 17332,
+    "chinese": "删除指定索引的一项，后续元素自动前移。"
+  },
+  {
+    "index": 17333,
+    "chinese": "删除数量"
+  },
+  {
+    "index": 17334,
+    "chinese": "删除文件失败:"
+  },
+  {
+    "index": 17335,
+    "chinese": "删除格子障碍"
+  },
+  {
+    "index": 17338,
+    "chinese": "删除生存模式存档失败："
+  },
+  {
+    "index": 17339,
+    "chinese": "删除用户关卡异常:"
+  },
+  {
+    "index": 17341,
+    "chinese": "删除记录"
+  },
+  {
+    "index": 17342,
+    "chinese": "判断两个道具种类是否相同。"
+  },
+  {
+    "index": 17347,
+    "chinese": "刷怪波已超出预设list上限"
+  },
+  {
+    "index": 17348,
+    "chinese": "刷怪：行 / 数量（最多50）"
+  },
+  {
+    "index": 17349,
+    "chinese": "刷新 {0}积分"
+  },
+  {
+    "index": 17361,
+    "chinese": "刷新（1次）"
+  },
+  {
+    "index": 17363,
+    "chinese": "前三级免费 ·"
+  },
+  {
+    "index": 17372,
+    "chinese": "剩余秒数"
+  },
+  {
+    "index": 17373,
+    "chinese": "剩余积分：{0:0}"
+  },
+  {
+    "index": 17378,
+    "chinese": "力大砖飞：植物方的爆炸樱桃伤害增加2倍"
+  },
+  {
+    "index": 17392,
+    "chinese": "加载关卡类型"
+  },
+  {
+    "index": 17393,
+    "chinese": "加载在线关卡列表时发生错误:"
+  },
+  {
+    "index": 17394,
+    "chinese": "加载失败:"
+  },
+  {
+    "index": 17397,
+    "chinese": "加载统一存档失败:"
+  },
+  {
+    "index": 17398,
+    "chinese": "加载自动存档失败:"
+  },
+  {
+    "index": 17402,
+    "chinese": "动画组件"
+  },
+  {
+    "index": 17405,
+    "chinese": "包含"
+  },
+  {
+    "index": 17407,
+    "chinese": "匹配到{0}项，请用完整名称或编号"
+  },
+  {
+    "index": 17427,
+    "chinese": "十选一"
+  },
+  {
+    "index": 17428,
+    "chinese": "升为{0} · {1}阳光"
+  },
+  {
+    "index": 17432,
+    "chinese": "升级为{0} · {1}阳光"
+  },
+  {
+    "index": 17444,
+    "chinese": "升至目标等级"
+  },
+  {
+    "index": 17445,
+    "chinese": "协战"
+  },
+  {
+    "index": 17446,
+    "chinese": "协战植物整株半透明"
+  },
+  {
+    "index": 17456,
+    "chinese": "卡牌 #{0} 操作完成；已种植物快照不回写"
+  },
+  {
+    "index": 17459,
+    "chinese": "卡牌免等待："
+  },
+  {
+    "index": 17460,
+    "chinese": "卡牌冷却时间降低{0:P0}"
+  },
+  {
+    "index": 17462,
+    "chinese": "卡牌对象"
+  },
+  {
+    "index": 17463,
+    "chinese": "卡牌未装备或当前不能卸下"
+  },
+  {
+    "index": 17465,
+    "chinese": "卡牌立即就绪"
+  },
+  {
+    "index": 17466,
+    "chinese": "卡牌阳光消耗降低{0:P0}"
+  },
+  {
+    "index": 17480,
+    "chinese": "双人成行"
+  },
+  {
+    "index": 17485,
+    "chinese": "发射植物或僵尸子弹"
+  },
+  {
+    "index": 17490,
+    "chinese": "发放"
+  },
+  {
+    "index": 17491,
+    "chinese": "发放卡牌"
+  },
+  {
+    "index": 17492,
+    "chinese": "发放品质"
+  },
+  {
+    "index": 17493,
+    "chinese": "发放数量"
+  },
+  {
+    "index": 17494,
+    "chinese": "发放数量可设1～100；同种同品自动三合一，超过卡位进入溢出栏。"
+  },
+  {
+    "index": 17495,
+    "chinese": "发放礼盒"
+  },
+  {
+    "index": 17497,
+    "chinese": "发生错误"
+  },
+  {
+    "index": 17499,
+    "chinese": "取消合并"
+  },
+  {
+    "index": 17501,
+    "chinese": "受伤掉阳光组件"
+  },
+  {
+    "index": 17502,
+    "chinese": "受伤爆炸组件"
+  },
+  {
+    "index": 17504,
+    "chinese": "受到伤害降低{0:P0}"
+  },
+  {
+    "index": 17507,
+    "chinese": "变量创建网格"
+  },
+  {
+    "index": 17508,
+    "chinese": "变量引用"
+  },
+  {
+    "index": 17509,
+    "chinese": "变量引用未绑定，请重新从属性面板拖入"
+  },
+  {
+    "index": 17512,
+    "chinese": "只在开局商店使用"
+  },
+  {
+    "index": 17514,
+    "chinese": "只执行一次"
+  },
+  {
+    "index": 17518,
+    "chinese": "只能和其他"
+  },
+  {
+    "index": 17523,
+    "chinese": "召唤权重"
+  },
+  {
+    "index": 17525,
+    "chinese": "召唤等级"
+  },
+  {
+    "index": 17526,
+    "chinese": "叮！新手礼包已就位！获得天赋：词条大爆发！\n抽取词条时，有1%概率触发词条大爆发，将本次抽取的词条全部升级为最高品质"
+  },
+  {
+    "index": 17527,
+    "chinese": "叮！系统突破成功！获得天赋：小超质变！\n有僵尸到达小推车位置时，系统会帮你往地上砸一个《力量会给予希望》，冷却90秒"
+  },
+  {
+    "index": 17531,
+    "chinese": "可以按F1隐藏菜单，照着植物画"
+  },
+  {
+    "index": 17537,
+    "chinese": "可同步"
+  },
+  {
+    "index": 17538,
+    "chinese": "可带小数的数值，例如0.5、5。整数口需要先经“整数转浮点数”；具体单位见用法和注意事项。"
+  },
+  {
+    "index": 17541,
+    "chinese": "可直接点按钮，也可输入命令。改动会保存到当前游戏存档槽。"
+  },
+  {
+    "index": 17543,
+    "chinese": "可选植物不足4种"
+  },
+  {
+    "index": 17544,
+    "chinese": "可选究极植物不足4种"
+  },
+  {
+    "index": 17545,
+    "chinese": "可选装备不足{0}件"
+  },
+  {
+    "index": 17548,
+    "chinese": "右侧来瓜"
+  },
+  {
+    "index": 17551,
+    "chinese": "合并两个专用选项列表"
+  },
+  {
+    "index": 17555,
+    "chinese": "合并奖励选项"
+  },
+  {
+    "index": 17558,
+    "chinese": "合成"
+  },
+  {
+    "index": 17568,
+    "chinese": "同一个僵尸只生成1次魅惑僵尸，基础继承原僵尸30%生命，领袖和Boss除外"
+  },
+  {
+    "index": 17570,
+    "chinese": "同一个黑洞只能启动一次。"
+  },
+  {
+    "index": 17575,
+    "chinese": "同步状态：暂无对应出战卡"
+  },
+  {
+    "index": 17576,
+    "chinese": "同步类型："
+  },
+  {
+    "index": 17578,
+    "chinese": "名称不存在或不唯一，请使用完整名称或英文枚举"
+  },
+  {
+    "index": 17580,
+    "chinese": "名称可用中文、英文枚举或数字ID；模糊匹配须唯一。数量默认1。行列从1开始。\nsun 数值 | points 数值 | health 当前 [上限] | streak 数值 | refreshes 次数 | xp 经验 | level 目标等级 | speed 0～10\ncard add 植物 [品质1～6] [数量] | card quality 卡牌ID 品质 | card clone 卡牌ID [数量] | card remove 卡牌ID\nequipment 装备 [数量] [究极0或1] | item 道具 [数量] | equipment equip 卡牌ID 库存序号 | equipment unequip 卡牌ID\nequipment remove 序号 | item remove 序号 | equipment ultimate 序号 | equipment combine 序号1 序号2\nhex 海克斯 | gift 品质1～4 [数量] | offers 植物 [品质] | reroll | lock 0或1\nstart | shop | next | jump 轮次 | win | fail | wave | spawn 僵尸 [行] [数量] | plant 卡牌ID 行 列\nclear zombies（无掉落）| clear kills（触发击杀奖励）| clear plants | heal | cooldown | mowers | giftlimit\npreset（测试礼包）| save | copy（复制Run JSON）| status | help\n示例：card add Peashooter 5 1；equipment 战术小刀 3 1；spawn NormalZombie 2 5。每次只执行一条。"
+  },
+  {
+    "index": 17581,
+    "chinese": "名称或编号"
+  },
+  {
+    "index": 17583,
+    "chinese": "向卡槽添加一张豌豆射手"
+  },
+  {
+    "index": 17587,
+    "chinese": "向当前卡槽添加僵尸卡牌，可指定价格和冷却。"
+  },
+  {
+    "index": 17595,
+    "chinese": "吞咬爆炸组件"
+  },
+  {
+    "index": 17609,
+    "chinese": "命中！"
+  },
+  {
+    "index": 17610,
+    "chinese": "命令 / 记录"
+  },
+  {
+    "index": 17611,
+    "chinese": "命令格式不正确，输入help查看用法"
+  },
+  {
+    "index": 17612,
+    "chinese": "命令，例如 points 100000；输入 help 查看全部格式"
+  },
+  {
+    "index": 17613,
+    "chinese": "命令，例如：add 坚果护体 / set Power 10 / remove 回弹 1"
+  },
+  {
+    "index": 17614,
+    "chinese": "命名僵尸"
+  },
+  {
+    "index": 17615,
+    "chinese": "命名植物"
+  },
+  {
+    "index": 17617,
+    "chinese": "命运无常：每次抽取词条时，随机获得-27～23幸运"
+  },
+  {
+    "index": 17620,
+    "chinese": "咀嚼回血组件"
+  },
+  {
+    "index": 17629,
+    "chinese": "品质"
+  },
+  {
+    "index": 17632,
+    "chinese": "品质卡牌中选择1张\n消耗品，选取成功后消耗1个"
+  },
+  {
+    "index": 17633,
+    "chinese": "品质："
+  },
+  {
+    "index": 17636,
+    "chinese": "啃咬组件"
+  },
+  {
+    "index": 17638,
+    "chinese": "商品已更新，请重新选择"
+  },
+  {
+    "index": 17640,
+    "chinese": "商店 / 关卡"
+  },
+  {
+    "index": 17646,
+    "chinese": "商店已满级"
+  },
+  {
+    "index": 17650,
+    "chinese": "嗜血镰刀"
+  },
+  {
+    "index": 17652,
+    "chinese": "四选一"
+  },
+  {
+    "index": 17654,
+    "chinese": "回弹"
+  },
+  {
+    "index": 17662,
+    "chinese": "回满生命"
+  },
+  {
+    "index": 17671,
+    "chinese": "图、阶段或周期已结束"
+  },
+  {
+    "index": 17672,
+    "chinese": "图中有无法恢复的节点，请保留原关卡文件，不要覆盖保存"
+  },
+  {
+    "index": 17673,
+    "chinese": "图标植物"
+  },
+  {
+    "index": 17674,
+    "chinese": "图检查（点击问题定位节点）"
+  },
+  {
+    "index": 17675,
+    "chinese": "土豆大嘴花组件"
+  },
+  {
+    "index": 17677,
+    "chinese": "土豆雷组件"
+  },
+  {
+    "index": 17694,
+    "chinese": "在同地形地图之间切换昼夜背景，保留棋盘实体与冰道。"
+  },
+  {
+    "index": 17698,
+    "chinese": "在战场左键点击存活僵尸时触发。"
+  },
+  {
+    "index": 17702,
+    "chinese": "在指定格子或鼠标位置向给定方向发射子弹。"
+  },
+  {
+    "index": 17718,
+    "chinese": "在第1列获得一整列西瓜坚果\n每切碎1颗西瓜，全体护体坚果恢复10点生命\n死亡后等待10秒，在死亡格原地复活"
+  },
+  {
+    "index": 17729,
+    "chinese": "在鼠标处"
+  },
+  {
+    "index": 17731,
+    "chinese": "地图资源未加载"
+  },
+  {
+    "index": 17732,
+    "chinese": "地形行数与棋盘不一致。"
+  },
+  {
+    "index": 17741,
+    "chinese": "场上植物数量: {0}"
+  },
+  {
+    "index": 17742,
+    "chinese": "场上植物特殊效果发生时"
+  },
+  {
+    "index": 17749,
+    "chinese": "坐标"
+  },
+  {
+    "index": 17752,
+    "chinese": "坚果\n俄罗斯方块"
+  },
+  {
+    "index": 17753,
+    "chinese": "坚果俄罗斯方块"
+  },
+  {
+    "index": 17754,
+    "chinese": "坚果保龄球组件"
+  },
+  {
+    "index": 17768,
+    "chinese": "基地受伤，剩余 {0} 点耐久"
+  },
+  {
+    "index": 17769,
+    "chinese": "基地耐久耗尽"
+  },
+  {
+    "index": 17774,
+    "chinese": "基础植物 ·"
+  },
+  {
+    "index": 17776,
+    "chinese": "基础装备没有究极状态，请选择进阶装备"
+  },
+  {
+    "index": 17786,
+    "chinese": "填写输入值"
+  },
+  {
+    "index": 17787,
+    "chinese": "填写输入值：不用添加常量节点；已经连线的输入由上游提供"
+  },
+  {
+    "index": 17789,
+    "chinese": "增加"
+  },
+  {
+    "index": 17793,
+    "chinese": "备份现有统一存档:"
+  },
+  {
+    "index": 17797,
+    "chinese": "复制"
+  },
+  {
+    "index": 17798,
+    "chinese": "复制Run快照"
+  },
+  {
+    "index": 17801,
+    "chinese": "复制列表内容"
+  },
+  {
+    "index": 17803,
+    "chinese": "复制卡："
+  },
+  {
+    "index": 17804,
+    "chinese": "复制执行记录"
+  },
+  {
+    "index": 17805,
+    "chinese": "复制状态JSON"
+  },
+  {
+    "index": 17812,
+    "chinese": "多功能盾牌"
+  },
+  {
+    "index": 17815,
+    "chinese": "多选菜单需要选项列表，不能使用鼠标物品等普通GameObject"
+  },
+  {
+    "index": 17820,
+    "chinese": "大刀"
+  },
+  {
+    "index": 17828,
+    "chinese": "大嘴花组件"
+  },
+  {
+    "index": 17833,
+    "chinese": "大小"
+  },
+  {
+    "index": 17834,
+    "chinese": "大小倍率"
+  },
+  {
+    "index": 17865,
+    "chinese": "天降西瓜"
+  },
+  {
+    "index": 17866,
+    "chinese": "太阳能电池"
+  },
+  {
+    "index": 17876,
+    "chinese": "奖励选择"
+  },
+  {
+    "index": 17877,
+    "chinese": "奖励选项列表"
+  },
+  {
+    "index": 17888,
+    "chinese": "嫉妒：当僵尸血量高于50%时，额外造成30%伤害，否则少造成30%伤害"
+  },
+  {
+    "index": 17890,
+    "chinese": "子弹"
+  },
+  {
+    "index": 17891,
+    "chinese": "子弹参数越界或类型未加载"
+  },
+  {
+    "index": 17894,
+    "chinese": "子弹对象"
+  },
+  {
+    "index": 17895,
+    "chinese": "子弹对象池未创建：{0}"
+  },
+  {
+    "index": 17896,
+    "chinese": "子弹弹射数量+1"
+  },
+  {
+    "index": 17897,
+    "chinese": "子弹操作"
+  },
+  {
+    "index": 17899,
+    "chinese": "子弹种类"
+  },
+  {
+    "index": 17900,
+    "chinese": "子弹类型"
+  },
+  {
+    "index": 17904,
+    "chinese": "字符串列表插入"
+  },
+  {
+    "index": 17905,
+    "chinese": "字符串列表替换"
+  },
+  {
+    "index": 17906,
+    "chinese": "字符串列表查找"
+  },
+  {
+    "index": 17907,
+    "chinese": "字符串列表获取项"
+  },
+  {
+    "index": 17908,
+    "chinese": "字符串列表追加"
+  },
+  {
+    "index": 17909,
+    "chinese": "字符串变量"
+  },
+  {
+    "index": 17911,
+    "chinese": "字符串转僵尸类型"
+  },
+  {
+    "index": 17912,
+    "chinese": "字符串转对象"
+  },
+  {
+    "index": 17913,
+    "chinese": "字符串转小数"
+  },
+  {
+    "index": 17914,
+    "chinese": "字符串转整数"
+  },
+  {
+    "index": 17915,
+    "chinese": "字符串转植物类型"
+  },
+  {
+    "index": 17916,
+    "chinese": "字符串长度不能超过4096"
+  },
+  {
+    "index": 17917,
+    "chinese": "字符转ASCII码"
+  },
+  {
+    "index": 17920,
+    "chinese": "存在"
+  },
+  {
+    "index": 17921,
+    "chinese": "存在同步触发环，请通过等待或周期安排下一次执行"
+  },
+  {
+    "index": 17922,
+    "chinese": "存在数值依赖环"
+  },
+  {
+    "index": 17926,
+    "chinese": "存档"
+  },
+  {
+    "index": 17929,
+    "chinese": "存档为空。"
+  },
+  {
+    "index": 17930,
+    "chinese": "存档名称不能为空或包含路径字符"
+  },
+  {
+    "index": 17932,
+    "chinese": "存档失败:"
+  },
+  {
+    "index": 17933,
+    "chinese": "存档已移除，但清理暂存文件失败：{0}\n{1}"
+  },
+  {
+    "index": 17934,
+    "chinese": "存档已移除，但部分文件仍被占用"
+  },
+  {
+    "index": 17935,
+    "chinese": "存档已重命名为"
+  },
+  {
+    "index": 17937,
+    "chinese": "存档文件夹:"
+  },
+  {
+    "index": 17938,
+    "chinese": "存档未保存，请检查文件后重试"
+  },
+  {
+    "index": 17951,
+    "chinese": "守护目标"
+  },
+  {
+    "index": 17952,
+    "chinese": "安装{0:0.0}s"
+  },
+  {
+    "index": 17957,
+    "chinese": "完成绘画"
+  },
+  {
+    "index": 17959,
+    "chinese": "完整数值 ·"
+  },
+  {
+    "index": 17970,
+    "chinese": "宝藏-双倍幸运：立即使你当前幸运与幸运值上限翻倍\n若为负数则取绝对值后翻倍，如-50幸运时：-50→100"
+  },
+  {
+    "index": 17972,
+    "chinese": "实际数字："
+  },
+  {
+    "index": 17990,
+    "chinese": "对数运算"
+  },
+  {
+    "index": 17991,
+    "chinese": "对有限小数计算幂或指定底数的对数。"
+  },
+  {
+    "index": 17994,
+    "chinese": "对象"
+  },
+  {
+    "index": 17997,
+    "chinese": "对象列表插入"
+  },
+  {
+    "index": 17998,
+    "chinese": "对象列表替换"
+  },
+  {
+    "index": 17999,
+    "chinese": "对象列表查找"
+  },
+  {
+    "index": 18000,
+    "chinese": "对象列表获取项"
+  },
+  {
+    "index": 18001,
+    "chinese": "对象列表追加"
+  },
+  {
+    "index": 18002,
+    "chinese": "对象操作"
+  },
+  {
+    "index": 18003,
+    "chinese": "对象绑定"
+  },
+  {
+    "index": 18004,
+    "chinese": "对象转僵尸"
+  },
+  {
+    "index": 18005,
+    "chinese": "对象转字符串"
+  },
+  {
+    "index": 18006,
+    "chinese": "对象转植物"
+  },
+  {
+    "index": 18008,
+    "chinese": "射击组件"
+  },
+  {
+    "index": 18014,
+    "chinese": "射速：<color={0}>{1:F2}</color><color={2}>(+{3:F0}%)</color>"
+  },
+  {
+    "index": 18015,
+    "chinese": "射速：{0:F2}(+{1:F0}%)"
+  },
+  {
+    "index": 18016,
+    "chinese": "将0～127的ASCII码转换为一个字符。"
+  },
+  {
+    "index": 18018,
+    "chinese": "将三个小数组合为世界坐标。"
+  },
+  {
+    "index": 18023,
+    "chinese": "将僵尸类型值插入到共享列表中。"
+  },
+  {
+    "index": 18024,
+    "chinese": "将僵尸类型值替换到共享列表中。"
+  },
+  {
+    "index": 18025,
+    "chinese": "将僵尸类型值追加到共享列表中。"
+  },
+  {
+    "index": 18026,
+    "chinese": "将僵尸转换为场景对象引用。"
+  },
+  {
+    "index": 18030,
+    "chinese": "将字符串值插入到共享列表中。"
+  },
+  {
+    "index": 18031,
+    "chinese": "将字符串值替换到共享列表中。"
+  },
+  {
+    "index": 18032,
+    "chinese": "将字符串值追加到共享列表中。"
+  },
+  {
+    "index": 18033,
+    "chinese": "将对象值插入到共享列表中。"
+  },
+  {
+    "index": 18034,
+    "chinese": "将对象值替换到共享列表中。"
+  },
+  {
+    "index": 18035,
+    "chinese": "将对象值追加到共享列表中。"
+  },
+  {
+    "index": 18036,
+    "chinese": "将小数值插入到共享列表中。"
+  },
+  {
+    "index": 18037,
+    "chinese": "将小数值替换到共享列表中。"
+  },
+  {
+    "index": 18038,
+    "chinese": "将小数值追加到共享列表中。"
+  },
+  {
+    "index": 18040,
+    "chinese": "将布尔值插入到共享列表中。"
+  },
+  {
+    "index": 18041,
+    "chinese": "将布尔值替换到共享列表中。"
+  },
+  {
+    "index": 18042,
+    "chinese": "将布尔值追加到共享列表中。"
+  },
+  {
+    "index": 18044,
+    "chinese": "将数值或枚举转换为可读文字。"
+  },
+  {
+    "index": 18049,
+    "chinese": "将植物类型值插入到共享列表中。"
+  },
+  {
+    "index": 18050,
+    "chinese": "将植物类型值替换到共享列表中。"
+  },
+  {
+    "index": 18051,
+    "chinese": "将植物类型值追加到共享列表中。"
+  },
+  {
+    "index": 18052,
+    "chinese": "将植物转换为场景对象引用。"
+  },
+  {
+    "index": 18055,
+    "chinese": "小丑派对：僵尸血量低于5%时受击则立即自爆（对领袖和BOOS无效）"
+  },
+  {
+    "index": 18072,
+    "chinese": "小数列表插入"
+  },
+  {
+    "index": 18073,
+    "chinese": "小数列表替换"
+  },
+  {
+    "index": 18074,
+    "chinese": "小数列表查找"
+  },
+  {
+    "index": 18075,
+    "chinese": "小数列表获取项"
+  },
+  {
+    "index": 18076,
+    "chinese": "小数列表追加"
+  },
+  {
+    "index": 18077,
+    "chinese": "小数变量"
+  },
+  {
+    "index": 18078,
+    "chinese": "小数变量运算"
+  },
+  {
+    "index": 18079,
+    "chinese": "小数转布尔"
+  },
+  {
+    "index": 18080,
+    "chinese": "小数运算溢出，原值保留"
+  },
+  {
+    "index": 18088,
+    "chinese": "小队与场上植物已恢复生命"
+  },
+  {
+    "index": 18089,
+    "chinese": "小队生命 / 上限"
+  },
+  {
+    "index": 18090,
+    "chinese": "小队生命 {0}/{1}"
+  },
+  {
+    "index": 18091,
+    "chinese": "小队生命已耗尽"
+  },
+  {
+    "index": 18093,
+    "chinese": "小鬼当家：非Boos僵尸的生命值和体型降低30%，但速度提高200%"
+  },
+  {
+    "index": 18099,
+    "chinese": "尚未进入战场"
+  },
+  {
+    "index": 18114,
+    "chinese": "屏幕上侧"
+  },
+  {
+    "index": 18115,
+    "chinese": "屏幕右侧"
+  },
+  {
+    "index": 18116,
+    "chinese": "屏幕左侧"
+  },
+  {
+    "index": 18119,
+    "chinese": "属性倒计时：{0:F1}秒"
+  },
+  {
+    "index": 18120,
+    "chinese": "属性倒计速率：{0:F0}%"
+  },
+  {
+    "index": 18121,
+    "chinese": "属性计数：{0}"
+  },
+  {
+    "index": 18126,
+    "chinese": "工具栏怎么用"
+  },
+  {
+    "index": 18128,
+    "chinese": "左侧来瓜"
+  },
+  {
+    "index": 18132,
+    "chinese": "巨型西瓜"
+  },
+  {
+    "index": 18137,
+    "chinese": "已从开局商店进入1-1"
+  },
+  {
+    "index": 18140,
+    "chinese": "已免费重抽商店，触发真实刷新效果"
+  },
+  {
+    "index": 18143,
+    "chinese": "已击杀所有敌人，正常触发击杀与掉落"
+  },
+  {
+    "index": 18148,
+    "chinese": "已刷新"
+  },
+  {
+    "index": 18150,
+    "chinese": "已发放{0}{1}×{2}，参与真实三合一"
+  },
+  {
+    "index": 18151,
+    "chinese": "已合成"
+  },
+  {
+    "index": 18155,
+    "chinese": "已增加{0}经验（每点抵100积分升级费用）"
+  },
+  {
+    "index": 18156,
+    "chinese": "已复制当前Run快照JSON"
+  },
+  {
+    "index": 18160,
+    "chinese": "已恢复编辑记录 {0}/{1}"
+  },
+  {
+    "index": 18164,
+    "chinese": "已显示"
+  },
+  {
+    "index": 18165,
+    "chinese": "已更新：{0} = {1}（当前关卡）"
+  },
+  {
+    "index": 18171,
+    "chinese": "已清空全部卡牌冷却"
+  },
+  {
+    "index": 18172,
+    "chinese": "已清除场上植物，卡牌保留"
+  },
+  {
+    "index": 18173,
+    "chinese": "已清除所有敌人，不触发奖励关掉落"
+  },
+  {
+    "index": 18175,
+    "chinese": "已生成{0}个{1}礼盒，内容按真实奖励表固定"
+  },
+  {
+    "index": 18177,
+    "chinese": "已生效"
+  },
+  {
+    "index": 18178,
+    "chinese": "已直接发放{0}{1}×{2}"
+  },
+  {
+    "index": 18180,
+    "chinese": "已离场 ·"
+  },
+  {
+    "index": 18181,
+    "chinese": "已种植"
+  },
+  {
+    "index": 18182,
+    "chinese": "已种装备"
+  },
+  {
+    "index": 18183,
+    "chinese": "已移除"
+  },
+  {
+    "index": 18184,
+    "chinese": "已移除指定库存物品"
+  },
+  {
+    "index": 18187,
+    "chinese": "已经是最早记录"
+  },
+  {
+    "index": 18191,
+    "chinese": "已结束当前波次等待，按原出怪器推进"
+  },
+  {
+    "index": 18192,
+    "chinese": "已获得"
+  },
+  {
+    "index": 18193,
+    "chinese": "已获得 {0} / {1}"
+  },
+  {
+    "index": 18197,
+    "chinese": "已获得该海克斯，避免重复发放一次性奖励"
+  },
+  {
+    "index": 18200,
+    "chinese": "已解锁 · 当前"
+  },
+  {
+    "index": 18202,
+    "chinese": "已解除锁定"
+  },
+  {
+    "index": 18203,
+    "chinese": "已触发"
+  },
+  {
+    "index": 18206,
+    "chinese": "已走本轮失败流程，发放基础积分和利息，不扣额外生命"
+  },
+  {
+    "index": 18207,
+    "chinese": "已走真实胜利结算流程"
+  },
+  {
+    "index": 18208,
+    "chinese": "已跳转到"
+  },
+  {
+    "index": 18209,
+    "chinese": "已转化为"
+  },
+  {
+    "index": 18216,
+    "chinese": "已连接：由上游提供"
+  },
+  {
+    "index": 18220,
+    "chinese": "已通过真实装备合成入口合成"
+  },
+  {
+    "index": 18223,
+    "chinese": "已重置全部推车与本轮推车统计基线"
+  },
+  {
+    "index": 18224,
+    "chinese": "已重置当前奖励关礼盒掉落额度"
+  },
+  {
+    "index": 18226,
+    "chinese": "已隐藏"
+  },
+  {
+    "index": 18227,
+    "chinese": "已领取"
+  },
+  {
+    "index": 18231,
+    "chinese": "布尔列表插入"
+  },
+  {
+    "index": 18232,
+    "chinese": "布尔列表替换"
+  },
+  {
+    "index": 18233,
+    "chinese": "布尔列表查找"
+  },
+  {
+    "index": 18234,
+    "chinese": "布尔列表获取项"
+  },
+  {
+    "index": 18235,
+    "chinese": "布尔列表追加"
+  },
+  {
+    "index": 18261,
+    "chinese": "幸运一击伤害：{0:F0}%"
+  },
+  {
+    "index": 18262,
+    "chinese": "幸运一击率：{0:F0}%"
+  },
+  {
+    "index": 18265,
+    "chinese": "幸运提高{0}，上限250\n提高好品质和稀有词条出现率，当前幸运{1:F0}"
+  },
+  {
+    "index": 18268,
+    "chinese": "幸运贷款：获得75幸运，但从第50波开始，每波丢失1点幸运"
+  },
+  {
+    "index": 18274,
+    "chinese": "应用"
+  },
+  {
+    "index": 18275,
+    "chinese": "底数"
+  },
+  {
+    "index": 18276,
+    "chinese": "廉价审美：木头，白银词条加成变为原来的110%，黄金，钻石词条加成变为原来的70%"
+  },
+  {
+    "index": 18279,
+    "chinese": "延迟刀"
+  },
+  {
+    "index": 18281,
+    "chinese": "开"
+  },
+  {
+    "index": 18289,
+    "chinese": "开启记录"
+  },
+  {
+    "index": 18291,
+    "chinese": "开始过场发生错误,"
+  },
+  {
+    "index": 18311,
+    "chinese": "强化等级：{0}/{1}"
+  },
+  {
+    "index": 18312,
+    "chinese": "强化等级：{0}/{1}（已满级）"
+  },
+  {
+    "index": 18314,
+    "chinese": "强化：低语"
+  },
+  {
+    "index": 18324,
+    "chinese": "强化：吸引"
+  },
+  {
+    "index": 18345,
+    "chinese": "强化：炸弹专家"
+  },
+  {
+    "index": 18375,
+    "chinese": "当前 Board 的粒子池尚未初始化或已经释放。"
+  },
+  {
+    "index": 18377,
+    "chinese": "当前僵尸"
+  },
+  {
+    "index": 18384,
+    "chinese": "当前填写："
+  },
+  {
+    "index": 18396,
+    "chinese": "当前庭院支持 1–{0} 列、1–{1} 行。"
+  },
+  {
+    "index": 18398,
+    "chinese": "当前护盾量：{0}"
+  },
+  {
+    "index": 18399,
+    "chinese": "当前攻击力：{0}"
+  },
+  {
+    "index": 18400,
+    "chinese": "当前数据："
+  },
+  {
+    "index": 18403,
+    "chinese": "当前最大生命值：{0}"
+  },
+  {
+    "index": 18405,
+    "chinese": "当前未连接触发信号。"
+  },
+  {
+    "index": 18406,
+    "chinese": "当前未连接；未单独填写输入值。"
+  },
+  {
+    "index": 18410,
+    "chinese": "当前次数"
+  },
+  {
+    "index": 18412,
+    "chinese": "当前没有可控制的水果忍者对局"
+  },
+  {
+    "index": 18414,
+    "chinese": "当前波数：{0}/{1}"
+  },
+  {
+    "index": 18415,
+    "chinese": "当前游戏时长: {0}秒"
+  },
+  {
+    "index": 18426,
+    "chinese": "当前连接："
+  },
+  {
+    "index": 18427,
+    "chinese": "当前：保留触发时的数据。\n例如：先点第2行，等待时又点第4行，第一条规则结束等待后仍读取第2行。\n切换玩法阶段会停止上一阶段的等待和周期。变量仍读取当前值，植物或僵尸仍可能在等待期间死亡。"
+  },
+  {
+    "index": 18428,
+    "chinese": "当前：沿用旧关卡方式，等待结束后读取最近发生的事件。\n例如：先点第2行，等待时又点第4行，第一条规则结束等待后也读取第4行。\n改为保留触发数据后，第一条规则仍读取第2行；切换玩法阶段会停止上一阶段的等待和周期。修改后请试玩。"
+  },
+  {
+    "index": 18441,
+    "chinese": "待入库"
+  },
+  {
+    "index": 18451,
+    "chinese": "循环直到条件成立"
+  },
+  {
+    "index": 18455,
+    "chinese": "快速开局"
+  },
+  {
+    "index": 18473,
+    "chinese": "总秒数"
+  },
+  {
+    "index": 18476,
+    "chinese": "恃强凌弱：根据场上植物数量改变僵尸受到的伤害：\n0株：50%；1株：60%\n2株：70%；3株：80%\n4株：90%；5株：100%\n6株及以上：105%"
+  },
+  {
+    "index": 18477,
+    "chinese": "恢复"
+  },
+  {
+    "index": 18478,
+    "chinese": "恢复 NewPVZ 存档失败：{0}\n{1}"
+  },
+  {
+    "index": 18479,
+    "chinese": "恢复原玩家状态失败，已暂停自动保存：{0}"
+  },
+  {
+    "index": 18480,
+    "chinese": "恢复失败，文件保留："
+  },
+  {
+    "index": 18482,
+    "chinese": "恢复玩家存档失败：{0}\n{1}"
+  },
+  {
+    "index": 18492,
+    "chinese": "悬停植物或装备图标查看详情；每份原始素材单独保留。"
+  },
+  {
+    "index": 18494,
+    "chinese": "想要什么自己填"
+  },
+  {
+    "index": 18496,
+    "chinese": "慎行"
+  },
+  {
+    "index": 18497,
+    "chinese": "慎行-此路不通：每一波僵尸刷新时，僵尸只会刷新在第3路\n非boss类僵尸出现在第3路以外会被瞬间抹除"
+  },
+  {
+    "index": 18507,
+    "chinese": "成品植物不支持直接升阶"
+  },
+  {
+    "index": 18508,
+    "chinese": "成群结队：僵尸出现时，有概率额外出现一次（领袖和Boos除外），概率随关卡波次提高"
+  },
+  {
+    "index": 18516,
+    "chinese": "我方小队每穿戴一件不同的装备，获得3%生命提高，6%前/后台强度。"
+  },
+  {
+    "index": 18536,
+    "chinese": "我的模板 {0}/{1} 页"
+  },
+  {
+    "index": 18537,
+    "chinese": "我的规则"
+  },
+  {
+    "index": 18545,
+    "chinese": "战场"
+  },
+  {
+    "index": 18546,
+    "chinese": "战场操作要求正式战斗。种植使用目标卡牌的品质与装备快照；僵尸走原生生成入口并应用旅行生命倍率。"
+  },
+  {
+    "index": 18550,
+    "chinese": "战斗中只支持同地形昼夜地图互换；改变水陆、坡度或行数请在关卡地图设置中完成"
+  },
+  {
+    "index": 18551,
+    "chinese": "战斗中每10秒，攻击力加成增加8%\n加算，本场战斗结束后重置"
+  },
+  {
+    "index": 18552,
+    "chinese": "战斗中每10秒，攻速加成增加5%\n最高提高200%攻速加成"
+  },
+  {
+    "index": 18553,
+    "chinese": "战斗中每5秒，攻击力加成增加16%\n加算，本场战斗结束后重置"
+  },
+  {
+    "index": 18554,
+    "chinese": "战斗中每5秒，攻速加成增加5%\n最高提高400%攻速加成"
+  },
+  {
+    "index": 18555,
+    "chinese": "战斗倍速"
+  },
+  {
+    "index": 18556,
+    "chinese": "战斗倍速已设为{0:0.##}（菜单仍暂停）"
+  },
+  {
+    "index": 18558,
+    "chinese": "战斗失败时，受到的小队生命值伤害提高5点，但能维持原来的连胜数。获得6金币。"
+  },
+  {
+    "index": 18560,
+    "chinese": "战术小刀"
+  },
+  {
+    "index": 18561,
+    "chinese": "战术小刀Ⅱ"
+  },
+  {
+    "index": 18562,
+    "chinese": "战术小刀祝福"
+  },
+  {
+    "index": 18563,
+    "chinese": "战术手炮"
+  },
+  {
+    "index": 18564,
+    "chinese": "战术手炮Ⅱ"
+  },
+  {
+    "index": 18565,
+    "chinese": "战术手炮祝福"
+  },
+  {
+    "index": 18566,
+    "chinese": "战术护盾"
+  },
+  {
+    "index": 18567,
+    "chinese": "战术护盾Ⅱ"
+  },
+  {
+    "index": 18568,
+    "chinese": "战术护盾祝福"
+  },
+  {
+    "index": 18571,
+    "chinese": "战术："
+  },
+  {
+    "index": 18572,
+    "chinese": "战术：坚果护体"
+  },
+  {
+    "index": 18573,
+    "chinese": "战术：精准打击"
+  },
+  {
+    "index": 18574,
+    "chinese": "战术：轨道炮打击"
+  },
+  {
+    "index": 18575,
+    "chinese": "战神护盾"
+  },
+  {
+    "index": 18576,
+    "chinese": "战胜后领取积分奖励"
+  },
+  {
+    "index": 18586,
+    "chinese": "所有西瓜的体积、伤害范围、切割判定和破碎特效同步增大\n每次增加基础大小的{0:F0}%，最多{1}次达到{2:0.##}倍\n当前{3:0.##}倍，已选{4}/{5}次"
+  },
+  {
+    "index": 18588,
+    "chinese": "所有词条已清空"
+  },
+  {
+    "index": 18589,
+    "chinese": "所选存档已不存在，请重新选择"
+  },
+  {
+    "index": 18592,
+    "chinese": "手动刀判定范围增加{0}%\n已选{1}/5次"
+  },
+  {
+    "index": 18593,
+    "chinese": "手动波次编号重复或超出范围。"
+  },
+  {
+    "index": 18596,
+    "chinese": "手持左侧植物，种到右侧植物上"
+  },
+  {
+    "index": 18600,
+    "chinese": "手炮发烧友"
+  },
+  {
+    "index": 18602,
+    "chinese": "打开文件夹失败:"
+  },
+  {
+    "index": 18603,
+    "chinese": "打捞种子库"
+  },
+  {
+    "index": 18604,
+    "chinese": "打捞种子库+"
+  },
+  {
+    "index": 18608,
+    "chinese": "扔叉之前不能至第十列左侧"
+  },
+  {
+    "index": 18611,
+    "chinese": "执行"
+  },
+  {
+    "index": 18612,
+    "chinese": "执行信号"
+  },
+  {
+    "index": 18613,
+    "chinese": "执行超过限制，请检查触发环、循环次数或重复事件"
+  },
+  {
+    "index": 18615,
+    "chinese": "扩充当前阵容"
+  },
+  {
+    "index": 18619,
+    "chinese": "找不到："
+  },
+  {
+    "index": 18622,
+    "chinese": "把僵尸以名称绑定到本局，例如首领；重复名称替换绑定"
+  },
+  {
+    "index": 18623,
+    "chinese": "把全部节点移回屏幕内，找回拖远的节点。"
+  },
+  {
+    "index": 18624,
+    "chinese": "把植物以名称绑定到本局，例如守护目标；重复名称替换绑定"
+  },
+  {
+    "index": 18627,
+    "chinese": "投掷西瓜"
+  },
+  {
+    "index": 18630,
+    "chinese": "抛入水果，每轮发射数量额外+1\n每颗水果从所有已解锁方向中独立随机发射，可连续同向"
+  },
+  {
+    "index": 18632,
+    "chinese": "护体 {0}/{1}  ·"
+  },
+  {
+    "index": 18634,
+    "chinese": "护甲"
+  },
+  {
+    "index": 18640,
+    "chinese": "护盾量：{0}"
+  },
+  {
+    "index": 18644,
+    "chinese": "护航-系统：检测到主角光环，是否开启系统？"
+  },
+  {
+    "index": 18645,
+    "chinese": "护航-系统：检测到系统被僵王博士入侵了，立即将你的幸运设置为-250"
+  },
+  {
+    "index": 18646,
+    "chinese": "护航-系统：检测系统经验值已达上限，是否突破系统等级？"
+  },
+  {
+    "index": 18647,
+    "chinese": "护航-系统：检测系统经验值已达上限，是否系统等级突破？"
+  },
+  {
+    "index": 18648,
+    "chinese": "抽取次数：\n{0}/{1}"
+  },
+  {
+    "index": 18660,
+    "chinese": "拖到卡牌上，获得一张同种植物的"
+  },
+  {
+    "index": 18661,
+    "chinese": "拖到植物使用，持续{0:0.#}秒"
+  },
+  {
+    "index": 18675,
+    "chinese": "持续回血每帧补满存活植物，不阻挡秒杀；开关不会写入存档。测试倍速只影响本次运行。"
+  },
+  {
+    "index": 18678,
+    "chinese": "持续阳光："
+  },
+  {
+    "index": 18681,
+    "chinese": "指数"
+  },
+  {
+    "index": 18682,
+    "chinese": "指数运算"
+  },
+  {
+    "index": 18690,
+    "chinese": "按从0开始的行列查询主植物、支撑或飞行层，越界返回空列表"
+  },
+  {
+    "index": 18691,
+    "chinese": "按位置层获取植物"
+  },
+  {
+    "index": 18692,
+    "chinese": "按住鼠标左键切西瓜，右键切换持续挥刀\n在僵尸身旁切开西瓜造成伤害"
+  },
+  {
+    "index": 18693,
+    "chinese": "按名称读取本局绑定的僵尸；对象销毁后存在输出为假"
+  },
+  {
+    "index": 18694,
+    "chinese": "按名称读取本局绑定的植物；对象销毁后存在输出为假"
+  },
+  {
+    "index": 18695,
+    "chinese": "按指定间隔检查条件，成立时继续后续流程。"
+  },
+  {
+    "index": 18696,
+    "chinese": "按数字1呼叫一颗巨型核弹西瓜，从天而降砸向地图中央\n落地触发核爆，对全屏敌方僵尸造成100万伤害\n获得时立即可用，冷却50秒"
+  },
+  {
+    "index": 18700,
+    "chinese": "按照植物原有沉默规则暂停行动。"
+  },
+  {
+    "index": 18706,
+    "chinese": "损伤贴图组件"
+  },
+  {
+    "index": 18716,
+    "chinese": "探索解锁 ·"
+  },
+  {
+    "index": 18722,
+    "chinese": "接事件或动作的执行出口。收到信号后才执行。"
+  },
+  {
+    "index": 18723,
+    "chinese": "控制本局僵尸进家是否触发原有失败判定。"
+  },
+  {
+    "index": 18724,
+    "chinese": "控制面板"
+  },
+  {
+    "index": 18725,
+    "chinese": "推进下一波"
+  },
+  {
+    "index": 18729,
+    "chinese": "提交5个究极投手可以获得1个星辉投手"
+  },
+  {
+    "index": 18734,
+    "chinese": "提示"
+  },
+  {
+    "index": 18735,
+    "chinese": "插入："
+  },
+  {
+    "index": 18737,
+    "chinese": "搜索中文 / 英文 / 编号"
+  },
+  {
+    "index": 18738,
+    "chinese": "搜索中文名称或英文枚举"
+  },
+  {
+    "index": 18745,
+    "chinese": "摧甲重击"
+  },
+  {
+    "index": 18747,
+    "chinese": "撑杆跳组件"
+  },
+  {
+    "index": 18752,
+    "chinese": "播放所选游戏内音乐。"
+  },
+  {
+    "index": 18755,
+    "chinese": "操作列表"
+  },
+  {
+    "index": 18756,
+    "chinese": "操作数"
+  },
+  {
+    "index": 18757,
+    "chinese": "支援-光棱：机械飞船光棱的折射次数+1"
+  },
+  {
+    "index": 18758,
+    "chinese": "支援-光棱：机械飞船光棱的折射次数+2"
+  },
+  {
+    "index": 18764,
+    "chinese": "支援-裂空：迷你鱼型裂空机甲齐射所需攻击次数-1"
+  },
+  {
+    "index": 18766,
+    "chinese": "支援手炮"
+  },
+  {
+    "index": 18767,
+    "chinese": "支线-手套解锁"
+  },
+  {
+    "index": 18768,
+    "chinese": "支线-机枪升级"
+  },
+  {
+    "index": 18769,
+    "chinese": "支线-机枪超进化"
+  },
+  {
+    "index": 18770,
+    "chinese": "支线-肥料解锁"
+  },
+  {
+    "index": 18771,
+    "chinese": "支线-超级大嘴花"
+  },
+  {
+    "index": 18772,
+    "chinese": "支线-阳光升级"
+  },
+  {
+    "index": 18773,
+    "chinese": "收到OnPlantMix时输出融合后的植物"
+  },
+  {
+    "index": 18775,
+    "chinese": "改为"
+  },
+  {
+    "index": 18776,
+    "chinese": "改为保留触发数据"
+  },
+  {
+    "index": 18777,
+    "chinese": "改为读取最新事件（旧版）"
+  },
+  {
+    "index": 18778,
+    "chinese": "攻击"
+  },
+  {
+    "index": 18779,
+    "chinese": "攻击 {0}  ·  {1:F2}秒 / {2}瓜  ·  幸运 {3:F0}  ·  刷新 {4}"
+  },
+  {
+    "index": 18780,
+    "chinese": "攻击+{0:P0}"
+  },
+  {
+    "index": 18787,
+    "chinese": "攻击力增加{0:P0}"
+  },
+  {
+    "index": 18789,
+    "chinese": "攻击力：<color={0}>{1}</color><color={2}>(+{3:F0}%)</color>"
+  },
+  {
+    "index": 18792,
+    "chinese": "攻击力：{0}(+{1:F0}%)"
+  },
+  {
+    "index": 18801,
+    "chinese": "攻击间隔（秒）"
+  },
+  {
+    "index": 18803,
+    "chinese": "攻击间隔：{0}秒"
+  },
+  {
+    "index": 18806,
+    "chinese": "攻速+{0:P0}"
+  },
+  {
+    "index": 18807,
+    "chinese": "攻速加成：{0:F0}%"
+  },
+  {
+    "index": 18808,
+    "chinese": "攻速增加{0:P0}"
+  },
+  {
+    "index": 18809,
+    "chinese": "放在同一列"
+  },
+  {
+    "index": 18811,
+    "chinese": "放置虚影"
+  },
+  {
+    "index": 18817,
+    "chinese": "数值依赖存在循环："
+  },
+  {
+    "index": 18826,
+    "chinese": "整数列表插入"
+  },
+  {
+    "index": 18827,
+    "chinese": "整数列表替换"
+  },
+  {
+    "index": 18828,
+    "chinese": "整数列表查找"
+  },
+  {
+    "index": 18829,
+    "chinese": "整数列表获取项"
+  },
+  {
+    "index": 18830,
+    "chinese": "整数列表追加"
+  },
+  {
+    "index": 18833,
+    "chinese": "整数变量"
+  },
+  {
+    "index": 18834,
+    "chinese": "整数变量运算"
+  },
+  {
+    "index": 18836,
+    "chinese": "整数转字符串"
+  },
+  {
+    "index": 18837,
+    "chinese": "整数转布尔"
+  },
+  {
+    "index": 18839,
+    "chinese": "整数运算溢出，原值保留"
+  },
+  {
+    "index": 18841,
+    "chinese": "整数，例如1、25。可连接整数常量、计数器或整数运算结果。"
+  },
+  {
+    "index": 18843,
+    "chinese": "文件不存在:"
+  },
+  {
+    "index": 18845,
+    "chinese": "文件中level键值重复"
+  },
+  {
+    "index": 18846,
+    "chinese": "文件内关卡编号 {0} 与 {1} 不一致。"
+  },
+  {
+    "index": 18847,
+    "chinese": "文件内容为空或格式错误"
+  },
+  {
+    "index": 18848,
+    "chinese": "文件加载错误"
+  },
+  {
+    "index": 18849,
+    "chinese": "文件夹不存在，正在创建:"
+  },
+  {
+    "index": 18850,
+    "chinese": "文件夹已打开:"
+  },
+  {
+    "index": 18853,
+    "chinese": "文字"
+  },
+  {
+    "index": 18855,
+    "chinese": "文本，可接字符串节点或在未连接时填写输入值。"
+  },
+  {
+    "index": 18864,
+    "chinese": "新增品质："
+  },
+  {
+    "index": 18865,
+    "chinese": "新增品质：普通"
+  },
+  {
+    "index": 18866,
+    "chinese": "新执行模式保留事件实体或鼠标的行列，等待后仍读取触发当时位置"
+  },
+  {
+    "index": 18892,
+    "chinese": "旅行进化"
+  },
+  {
+    "index": 18893,
+    "chinese": "旅行进化 · 测试控制台"
+  },
+  {
+    "index": 18907,
+    "chinese": "无匹配节点"
+  },
+  {
+    "index": 18915,
+    "chinese": "无法创建目标地图"
+  },
+  {
+    "index": 18916,
+    "chinese": "无法创建节点类型:"
+  },
+  {
+    "index": 18922,
+    "chinese": "无法备份当前玩家状态，已取消删除：{0}"
+  },
+  {
+    "index": 18923,
+    "chinese": "无法恢复植物 {0}，格子为 ({1}, {2})。"
+  },
+  {
+    "index": 18931,
+    "chinese": "无法解析植物类型:"
+  },
+  {
+    "index": 18932,
+    "chinese": "无法设置：请先解锁对应瓜种，或检查词条上限"
+  },
+  {
+    "index": 18934,
+    "chinese": "无法读取关卡 JSON："
+  },
+  {
+    "index": 18935,
+    "chinese": "无法读取诸神战斗记录："
+  },
+  {
+    "index": 18940,
+    "chinese": "无装备"
+  },
+  {
+    "index": 18945,
+    "chinese": "旧关卡保持原设置即可。这里决定等待后读取哪次事件的数据。"
+  },
+  {
+    "index": 18946,
+    "chinese": "旧关卡兼容设置"
+  },
+  {
+    "index": 18947,
+    "chinese": "旧粒子 ID8 的 PotaoParticle 资源缺失，未设置替代资源。"
+  },
+  {
+    "index": 19056,
+    "chinese": "是否合成？"
+  },
+  {
+    "index": 19067,
+    "chinese": "显示全部"
+  },
+  {
+    "index": 19069,
+    "chinese": "显示奖励选择"
+  },
+  {
+    "index": 19071,
+    "chinese": "显示植物目录"
+  },
+  {
+    "index": 19077,
+    "chinese": "普通出怪流程SpawnOver之后，全场敌人清空时，每波触发一次；不适用于未发布SpawnOver的自定义出怪器"
+  },
+  {
+    "index": 19083,
+    "chinese": "暂不可同步"
+  },
+  {
+    "index": 19085,
+    "chinese": "暂停 {0:0}%"
+  },
+  {
+    "index": 19086,
+    "chinese": "暂停或恢复波次倒计时"
+  },
+  {
+    "index": 19087,
+    "chinese": "暂停自动进入下一波，已生成的僵尸仍继续行动。"
+  },
+  {
+    "index": 19090,
+    "chinese": "暂无可刷新项"
+  },
+  {
+    "index": 19091,
+    "chinese": "暂无可复制的自动存档"
+  },
+  {
+    "index": 19093,
+    "chinese": "暂无对应出战卡"
+  },
+  {
+    "index": 19094,
+    "chinese": "暂无描述信息\n\n<b>节点ID:</b>"
+  },
+  {
+    "index": 19096,
+    "chinese": "暂无素材记录"
+  },
+  {
+    "index": 19104,
+    "chinese": "更多工具"
+  },
+  {
+    "index": 19105,
+    "chinese": "更多工具：需要排查问题或恢复编辑内容时再使用"
+  },
+  {
+    "index": 19108,
+    "chinese": "曾经的你会帮助你作战"
+  },
+  {
+    "index": 19110,
+    "chinese": "最后一击：{0}"
+  },
+  {
+    "index": 19111,
+    "chinese": "最多检查次数"
+  },
+  {
+    "index": 19114,
+    "chinese": "最大槽位数: {0}"
+  },
+  {
+    "index": 19116,
+    "chinese": "最大秒数"
+  },
+  {
+    "index": 19121,
+    "chinese": "最终面临大帅的挑战\n通关获得50诸神币"
+  },
+  {
+    "index": 19122,
+    "chinese": "最近自动保存"
+  },
+  {
+    "index": 19125,
+    "chinese": "有位置"
+  },
+  {
+    "index": 19133,
+    "chinese": "有概率发射超大号保龄球炸弹，造成毁天灭地的伤害，多选提高概率"
+  },
+  {
+    "index": 19134,
+    "chinese": "期望收益：{0:0.##}%总伤害加成"
+  },
+  {
+    "index": 19144,
+    "chinese": "未执行："
+  },
+  {
+    "index": 19145,
+    "chinese": "未执行：当前不在旅行进化模式"
+  },
+  {
+    "index": 19146,
+    "chinese": "未执行：换轮过渡或结算中，请稍后再试"
+  },
+  {
+    "index": 19147,
+    "chinese": "未执行：请先处理溢出卡牌或待选择内容"
+  },
+  {
+    "index": 19150,
+    "chinese": "未找到僵尸数值资源，请检查 Resources/Data/Zombies"
+  },
+  {
+    "index": 19151,
+    "chinese": "未找到僵尸数值资源，请检查 Second/Data/EntityData/ZombieData"
+  },
+  {
+    "index": 19152,
+    "chinese": "未找到坚果保龄球红线贴图：Image/Wallnut_bowlingstripe。"
+  },
+  {
+    "index": 19153,
+    "chinese": "未找到小推车预制体。"
+  },
+  {
+    "index": 19154,
+    "chinese": "未找到植物数值资源，请检查 Resources/Data/Plants"
+  },
+  {
+    "index": 19155,
+    "chinese": "未找到植物数值资源，请检查 Second/Data/EntityData/PlantData"
+  },
+  {
+    "index": 19157,
+    "chinese": "未找到植物融合配方。"
+  },
+  {
+    "index": 19158,
+    "chinese": "未找到节点ID:"
+  },
+  {
+    "index": 19160,
+    "chinese": "未找到通关奖杯预制体。"
+  },
+  {
+    "index": 19161,
+    "chinese": "未找到音乐数据资源，请检查 Second/Data/MusicData"
+  },
+  {
+    "index": 19162,
+    "chinese": "未找到音频数据资源，请检查 Resources/Data/SoundData"
+  },
+  {
+    "index": 19164,
+    "chinese": "未登记的僵尸类型"
+  },
+  {
+    "index": 19165,
+    "chinese": "未登记的关卡编号"
+  },
+  {
+    "index": 19166,
+    "chinese": "未登记的旧粒子编号"
+  },
+  {
+    "index": 19168,
+    "chinese": "未知命令，输入help查看格式"
+  },
+  {
+    "index": 19170,
+    "chinese": "未知的节点类型:"
+  },
+  {
+    "index": 19190,
+    "chinese": "本波敌人清空时"
+  },
+  {
+    "index": 19191,
+    "chinese": "本类型植物造成伤害时，直接获得1点阳光"
+  },
+  {
+    "index": 19192,
+    "chinese": "本类型植物造成伤害时，直接获得2点阳光"
+  },
+  {
+    "index": 19202,
+    "chinese": "本轮失败"
+  },
+  {
+    "index": 19216,
+    "chinese": "材料顺序可互换"
+  },
+  {
+    "index": 19220,
+    "chinese": "条件为真时重复执行连接的节点，每次循环前重新检查条件"
+  },
+  {
+    "index": 19222,
+    "chinese": "条目"
+  },
+  {
+    "index": 19239,
+    "chinese": "查看全图"
+  },
+  {
+    "index": 19242,
+    "chinese": "查看发放目录"
+  },
+  {
+    "index": 19245,
+    "chinese": "查看执行记录"
+  },
+  {
+    "index": 19246,
+    "chinese": "查看相关融合（{0}）"
+  },
+  {
+    "index": 19247,
+    "chinese": "查看草坪发生错误,"
+  },
+  {
+    "index": 19251,
+    "chinese": "核弹下落中"
+  },
+  {
+    "index": 19255,
+    "chinese": "核能电池"
+  },
+  {
+    "index": 19258,
+    "chinese": "格子宽度必须为正数。"
+  },
+  {
+    "index": 19259,
+    "chinese": "格子高度必须为正数。"
+  },
+  {
+    "index": 19267,
+    "chinese": "棋盘坐标从0开始：第一行/第一列填0，第二行/第二列填1。"
+  },
+  {
+    "index": 19273,
+    "chinese": "植物信息"
+  },
+  {
+    "index": 19274,
+    "chinese": "植物分类资源"
+  },
+  {
+    "index": 19275,
+    "chinese": "植物分类资源 {0} 的类型无效或重复：{1}"
+  },
+  {
+    "index": 19277,
+    "chinese": "植物升级与外挂"
+  },
+  {
+    "index": 19280,
+    "chinese": "植物对象"
+  },
+  {
+    "index": 19282,
+    "chinese": "植物持续回血："
+  },
+  {
+    "index": 19284,
+    "chinese": "植物数值资源"
+  },
+  {
+    "index": 19285,
+    "chinese": "植物数值资源存在重复类型 {0}，请检查 {1}"
+  },
+  {
+    "index": 19294,
+    "chinese": "植物种类"
+  },
+  {
+    "index": 19295,
+    "chinese": "植物种类列表"
+  },
+  {
+    "index": 19302,
+    "chinese": "植物类型列表插入"
+  },
+  {
+    "index": 19303,
+    "chinese": "植物类型列表替换"
+  },
+  {
+    "index": 19304,
+    "chinese": "植物类型列表查找"
+  },
+  {
+    "index": 19305,
+    "chinese": "植物类型列表获取项"
+  },
+  {
+    "index": 19306,
+    "chinese": "植物类型列表追加"
+  },
+  {
+    "index": 19310,
+    "chinese": "植物类型转字符串"
+  },
+  {
+    "index": 19312,
+    "chinese": "植物融合完成时"
+  },
+  {
+    "index": 19317,
+    "chinese": "植物转对象"
+  },
+  {
+    "index": 19322,
+    "chinese": "植物预制体"
+  },
+  {
+    "index": 19325,
+    "chinese": "概率预览"
+  },
+  {
+    "index": 19326,
+    "chinese": "概览 / 资源"
+  },
+  {
+    "index": 19328,
+    "chinese": "槽位{0}: [空]"
+  },
+  {
+    "index": 19329,
+    "chinese": "槽位{0}: {1} - 回合{2} Lv.{3} ({4})"
+  },
+  {
+    "index": 19335,
+    "chinese": "模板包含无法恢复的节点"
+  },
+  {
+    "index": 19336,
+    "chinese": "模板名称为空或含有无效文件名字符"
+  },
+  {
+    "index": 19337,
+    "chinese": "模板已保存，变量会在每次插入时独立复制"
+  },
+  {
+    "index": 19338,
+    "chinese": "模板检查未通过："
+  },
+  {
+    "index": 19339,
+    "chinese": "模板读取失败，原文件保留："
+  },
+  {
+    "index": 19340,
+    "chinese": "樱击长空：\n◆<nobr><color=red>究极樱桃射手</color></nobr>：攻击力+200%\n◆<nobr><color=red>究极浮空樱桃射手</color></nobr>：共享以上效果"
+  },
+  {
+    "index": 19347,
+    "chinese": "次数必须是整数"
+  },
+  {
+    "index": 19352,
+    "chinese": "歌曲:"
+  },
+  {
+    "index": 19353,
+    "chinese": "正在下载关卡:"
+  },
+  {
+    "index": 19358,
+    "chinese": "正当防卫：僵尸受到伤害时，原地生成一个僵尸方的诅咒子弹，伤害为自身攻击力的15%，最低100，0.02秒内最多触发10次"
+  },
+  {
+    "index": 19373,
+    "chinese": "死亡时失败"
+  },
+  {
+    "index": 19380,
+    "chinese": "毁灭爆炸次数增加1次\n当前{0}次，相邻两次间隔0.2秒，均在首次爆炸区域内生效"
+  },
+  {
+    "index": 19381,
+    "chinese": "毁灭爆炸范围升级为全屏；直接切割命中的僵尸仍附带余烬"
+  },
+  {
+    "index": 19382,
+    "chinese": "毁灭瓜专属"
+  },
+  {
+    "index": 19385,
+    "chinese": "毁灭菇整体淡出"
+  },
+  {
+    "index": 19389,
+    "chinese": "毁灭魅惑菇 + 毁灭菇\n使用金盏花、魅惑菇进行亚种切换\n<color=red>亚种在非旅行模式不推荐使用</color>"
+  },
+  {
+    "index": 19405,
+    "chinese": "每7次刷新，商店会刷出5张费用相同的角色，费用为你备战席最左侧角色的费用。"
+  },
+  {
+    "index": 19432,
+    "chinese": "每层蒜毒的额外伤害比例增加10个百分点\n当前每层额外增加{0:F0}%伤害"
+  },
+  {
+    "index": 19441,
+    "chinese": "每格额外"
+  },
+  {
+    "index": 19450,
+    "chinese": "每次受到攻击时，消耗25阳光\n将该次攻击伤害降低至1"
+  },
+  {
+    "index": 19451,
+    "chinese": "每次受到攻击时，消耗50阳光\n将该次攻击伤害降低至1"
+  },
+  {
+    "index": 19454,
+    "chinese": "每次循环"
+  },
+  {
+    "index": 19466,
+    "chinese": "每次蒜瓜命中立即叠加3层蒜毒，并按叠加后的层数计算增伤"
+  },
+  {
+    "index": 19484,
+    "chinese": "每种植物只能出战一张卡，请拖到同种卡牌位置替换"
+  },
+  {
+    "index": 19490,
+    "chinese": "每级金瓜雨概率增加5%\n当前触发概率{0:F0}%"
+  },
+  {
+    "index": 19491,
+    "chinese": "每行只能存在一株"
+  },
+  {
+    "index": 19495,
+    "chinese": "每轮100波，共{0}波\n{1}\n轮回时保留全部西瓜词条，流程与诸神进化一致"
+  },
+  {
+    "index": 19497,
+    "chinese": "每轮额外发射{0}个西瓜\n当前每轮{1}个，其中{2}个为特种瓜固定加发"
+  },
+  {
+    "index": 19504,
+    "chinese": "比较道具类型"
+  },
+  {
+    "index": 19507,
+    "chinese": "水果忍者 · 词条控制台"
+  },
+  {
+    "index": 19510,
+    "chinese": "水果战术状态"
+  },
+  {
+    "index": 19522,
+    "chinese": "永久自动刀"
+  },
+  {
+    "index": 19523,
+    "chinese": "永动机：\n◆<nobr><color=red>究极魅惑菇</color></nobr>：可以手动消耗铁器解锁第3级充能，持续5分钟。充能不会低于2级\n◆<nobr><color=red>究极魅惑南瓜</color></nobr>：解锁第3级充能，充能不会低于2级"
+  },
+  {
+    "index": 19525,
+    "chinese": "汁液火星"
+  },
+  {
+    "index": 19529,
+    "chinese": "沉淀-全能：全体伤害增幅提高10%\n幸运提高25\n获得1次刷新机会\n复活时间降低10%"
+  },
+  {
+    "index": 19530,
+    "chinese": "沉淀-全能：全体伤害增幅提高20%\n幸运提高50\n获得2次刷新机会\n复活时间降低20%"
+  },
+  {
+    "index": 19531,
+    "chinese": "沉淀-全能：全体伤害增幅提高30%\n幸运提高75\n获得3次刷新机会\n复活时间降低30%"
+  },
+  {
+    "index": 19535,
+    "chinese": "沉默植物"
+  },
+  {
+    "index": 19536,
+    "chinese": "沉默秒数必须大于0且不超过100000"
+  },
+  {
+    "index": 19539,
+    "chinese": "没有{0}对应的音频资产文件"
+  },
+  {
+    "index": 19544,
+    "chinese": "没有卡牌 #{0}"
+  },
+  {
+    "index": 19547,
+    "chinese": "没有可转换的其他同等级装备"
+  },
+  {
+    "index": 19548,
+    "chinese": "没有可转换的其他装备"
+  },
+  {
+    "index": 19550,
+    "chinese": "没有可重做的记录"
+  },
+  {
+    "index": 19553,
+    "chinese": "没有找到{0}的剧情文件"
+  },
+  {
+    "index": 19555,
+    "chinese": "没有找到僵尸配置文件：{0}"
+  },
+  {
+    "index": 19556,
+    "chinese": "没有找到僵尸预制体：{0}"
+  },
+  {
+    "index": 19560,
+    "chinese": "没有找到植物配置文件：{0}"
+  },
+  {
+    "index": 19561,
+    "chinese": "没有找到植物预制体：{0}"
+  },
+  {
+    "index": 19569,
+    "chinese": "没有找到粒子预制体：{0}"
+  },
+  {
+    "index": 19570,
+    "chinese": "没有空位了"
+  },
+  {
+    "index": 19575,
+    "chinese": "没有输出口。"
+  },
+  {
+    "index": 19579,
+    "chinese": "治疗之花"
+  },
+  {
+    "index": 19582,
+    "chinese": "沼泽"
+  },
+  {
+    "index": 19585,
+    "chinese": "波数应为 1–{0}。"
+  },
+  {
+    "index": 19605,
+    "chinese": "测试礼包：99999阳光、100000积分、满血、100次刷新、六基础装备及全种类道具"
+  },
+  {
+    "index": 19614,
+    "chinese": "浴火再生"
+  },
+  {
+    "index": 19616,
+    "chinese": "海克斯"
+  },
+  {
+    "index": 19628,
+    "chinese": "消除 {0} 行"
+  },
+  {
+    "index": 19629,
+    "chinese": "涌潮之力：\n◆<nobr><color=red>究极大喷菇</color></nobr>：攻击时每秒获得20%速度加成，最高200%，停止攻击5秒后清除\n◆<nobr><color=red>究极仙人掌</color></nobr>：获得100%速度加成，且对空时魅惑概率至少为1%"
+  },
+  {
+    "index": 19640,
+    "chinese": "添加一项"
+  },
+  {
+    "index": 19641,
+    "chinese": "添加僵尸卡牌"
+  },
+  {
+    "index": 19644,
+    "chinese": "添加奖励选项"
+  },
+  {
+    "index": 19647,
+    "chinese": "添加规则模板"
+  },
+  {
+    "index": 19651,
+    "chinese": "清场上植物"
+  },
+  {
+    "index": 19652,
+    "chinese": "清场后三选一奖励"
+  },
+  {
+    "index": 19653,
+    "chinese": "清怪无掉落"
+  },
+  {
+    "index": 19654,
+    "chinese": "清理 NewPVZ 临时存档失败："
+  },
+  {
+    "index": 19657,
+    "chinese": "清空"
+  },
+  {
+    "index": 19658,
+    "chinese": "清空列表"
+  },
+  {
+    "index": 19660,
+    "chinese": "清空记录"
+  },
+  {
+    "index": 19661,
+    "chinese": "清除"
+  },
+  {
+    "index": 19662,
+    "chinese": "渊海"
+  },
+  {
+    "index": 19670,
+    "chinese": "源列表"
+  },
+  {
+    "index": 19671,
+    "chinese": "溢出卡牌待处理"
+  },
+  {
+    "index": 19672,
+    "chinese": "滑块"
+  },
+  {
+    "index": 19674,
+    "chinese": "滚动阅读区"
+  },
+  {
+    "index": 19675,
+    "chinese": "滚轮或拖动右侧滚动条阅读  ·  Esc关闭  ·  阅读指南不会修改关卡"
+  },
+  {
+    "index": 19676,
+    "chinese": "滚轮或拖动查看全部内容 · 点击外部关闭"
+  },
+  {
+    "index": 19680,
+    "chinese": "漂亮！一刀 {0} 瓜"
+  },
+  {
+    "index": 19681,
+    "chinese": "漏掉的大西瓜有{0:F0}%概率以相同瓜种重新发射，成功时不计Miss、不清空连击\n每次选择提高10%概率，最多5次；当前{1:F0}%，已选{2}/{3}次\n每颗大西瓜最多回弹1次，回弹后再次漏掉正常计Miss；重新随机方向、初速度和瞄准，小瓜不参与回弹"
+  },
+  {
+    "index": 19702,
+    "chinese": "火瓜专属"
+  },
+  {
+    "index": 19715,
+    "chinese": "点击僵尸时"
+  },
+  {
+    "index": 19724,
+    "chinese": "点击外部或右上角关闭"
+  },
+  {
+    "index": 19728,
+    "chinese": "点击显示全文"
+  },
+  {
+    "index": 19731,
+    "chinese": "点击画布上的节点，查看用途。\n\n上方“节点说明”提供端口解释和连接例子。\n\n第一次制作？打开右上角“制作指南”。"
+  },
+  {
+    "index": 19734,
+    "chinese": "点击空白关闭"
+  },
+  {
+    "index": 19736,
+    "chinese": "点击继续"
+  },
+  {
+    "index": 19740,
+    "chinese": "点击领取"
+  },
+  {
+    "index": 19766,
+    "chinese": "爆炸伤害"
+  },
+  {
+    "index": 19771,
+    "chinese": "爆炸掉阳光组件"
+  },
+  {
+    "index": 19773,
+    "chinese": "爆炸种植组件"
+  },
+  {
+    "index": 19774,
+    "chinese": "爆炸组件"
+  },
+  {
+    "index": 19783,
+    "chinese": "物品对象"
+  },
+  {
+    "index": 19784,
+    "chinese": "物换星移：每5波僵尸刷新时，使你的植物移动到随机位置"
+  },
+  {
+    "index": 19789,
+    "chinese": "特立独行：僵尸出现时，有概率立即消失，并使随机一个其他僵尸获得自身80%生命值（对领袖和Boos无效）概率随关卡波次提高"
+  },
+  {
+    "index": 19801,
+    "chinese": "独立伤害增幅：{0:F0}%"
+  },
+  {
+    "index": 19807,
+    "chinese": "猫瓜干预"
+  },
+  {
+    "index": 19817,
+    "chinese": "玩家状态尚未恢复，已跳过保存，请重新选择有效存档。"
+  },
+  {
+    "index": 19820,
+    "chinese": "玩法流程"
+  },
+  {
+    "index": 19836,
+    "chinese": "瓜壳"
+  },
+  {
+    "index": 19837,
+    "chinese": "瓜皮瓜肉碎块"
+  },
+  {
+    "index": 19838,
+    "chinese": "瓜肉切面"
+  },
+  {
+    "index": 19839,
+    "chinese": "瓜肉切面-"
+  },
+  {
+    "index": 19840,
+    "chinese": "生产组件"
+  },
+  {
+    "index": 19844,
+    "chinese": "生产间隔：{0}秒"
+  },
+  {
+    "index": 19848,
+    "chinese": "生命+{0:P0}"
+  },
+  {
+    "index": 19849,
+    "chinese": "生命之光"
+  },
+  {
+    "index": 19851,
+    "chinese": "生命之花Ⅱ"
+  },
+  {
+    "index": 19853,
+    "chinese": "生命值"
+  },
+  {
+    "index": 19856,
+    "chinese": "生命值增加{0:P0}"
+  },
+  {
+    "index": 19857,
+    "chinese": "生命值已耗尽"
+  },
+  {
+    "index": 19862,
+    "chinese": "生命组件"
+  },
+  {
+    "index": 19863,
+    "chinese": "生存存档保存失败，请检查存档目录后继续"
+  },
+  {
+    "index": 19864,
+    "chinese": "生存存档删除失败，请检查存档目录后继续"
+  },
+  {
+    "index": 19865,
+    "chinese": "生存模式存档数据无效。"
+  },
+  {
+    "index": 19866,
+    "chinese": "生存模式存档数据无效："
+  },
+  {
+    "index": 19887,
+    "chinese": "生成"
+  },
+  {
+    "index": 19888,
+    "chinese": "生成一把永久自动刀，带轻微偏角追踪僵尸附近的西瓜切割\n不受大刀、延迟刀加成，已选{0}/5次"
+  },
+  {
+    "index": 19889,
+    "chinese": "生成出怪名单需要普僵的数值和预制体。"
+  },
+  {
+    "index": 19891,
+    "chinese": "生成对象在当前运行图内唯一的引用文本。"
+  },
+  {
+    "index": 19893,
+    "chinese": "生成的魅惑僵尸变为魅惑黑橄榄副将，继承原本将生成的魅惑僵尸血量；对领袖和Boss无效"
+  },
+  {
+    "index": 19894,
+    "chinese": "生成的魅惑僵尸生命增加50%，攻击增加100%\n当前继承生命{0:F0}%，攻击倍率{1:F0}"
+  },
+  {
+    "index": 19895,
+    "chinese": "生成粒子时 Board 不能为空。"
+  },
+  {
+    "index": 19901,
+    "chinese": "用于本局金币玩法"
+  },
+  {
+    "index": 19902,
+    "chinese": "用名字保存对象，供后续事件读取。"
+  },
+  {
+    "index": 19904,
+    "chinese": "用户关卡上传失败:"
+  },
+  {
+    "index": 19905,
+    "chinese": "用户关卡上传成功:"
+  },
+  {
+    "index": 19906,
+    "chinese": "用源列表的内容替换目标列表，之后两份容器独立。"
+  },
+  {
+    "index": 19908,
+    "chinese": "电磁之刃"
+  },
+  {
+    "index": 19913,
+    "chinese": "痛快！一刀 {0} 瓜"
+  },
+  {
+    "index": 19930,
+    "chinese": "的子弹命中次数+5"
+  },
+  {
+    "index": 19935,
+    "chinese": "的独立伤害增幅提高1000%"
+  },
+  {
+    "index": 19939,
+    "chinese": "监听全场寒冰菇或单行火爆辣椒效果。"
+  },
+  {
+    "index": 19942,
+    "chinese": "目标不存在"
+  },
+  {
+    "index": 19944,
+    "chinese": "目标列表"
+  },
+  {
+    "index": 19945,
+    "chinese": "目标列（小数）"
+  },
+  {
+    "index": 19946,
+    "chinese": "目标地图地面数量与当前战场不兼容"
+  },
+  {
+    "index": 19947,
+    "chinese": "目标地图缺少屋顶地面"
+  },
+  {
+    "index": 19949,
+    "chinese": "目标等级"
+  },
+  {
+    "index": 19951,
+    "chinese": "目标阶段"
+  },
+  {
+    "index": 19953,
+    "chinese": "直接加载关卡时发生错误:"
+  },
+  {
+    "index": 19960,
+    "chinese": "相等"
+  },
+  {
+    "index": 19962,
+    "chinese": "真"
+  },
+  {
+    "index": 19963,
+    "chinese": "真假"
+  },
+  {
+    "index": 19964,
+    "chinese": "真假变量"
+  },
+  {
+    "index": 19965,
+    "chinese": "真假条件：true表示是，false表示否。可接比较结果或布尔值节点。"
+  },
+  {
+    "index": 19980,
+    "chinese": "硬化-坚不可摧：全体植物受到的伤害降低90%，生命值降低时在原地发射一枚等同于自身最大生命值的豌豆子弹\n若拥有僵尸词条正当防卫则改为受到的伤害降低99%"
+  },
+  {
+    "index": 19982,
+    "chinese": "确定要购买该词条吗？\n其他昂贵词条将会涨价"
+  },
+  {
+    "index": 19983,
+    "chinese": "确认 {0}/{1}"
+  },
+  {
+    "index": 19984,
+    "chinese": "确认删除"
+  },
+  {
+    "index": 19985,
+    "chinese": "确认后随机选择本轮的Boss"
+  },
+  {
+    "index": 19986,
+    "chinese": "确认后随机选择本轮的出怪路线"
+  },
+  {
+    "index": 19987,
+    "chinese": "碰撞伤害"
+  },
+  {
+    "index": 19993,
+    "chinese": "磁力护盾：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：出场时，使磁力系统中的植物获得磁力计数30倍的护盾\n◆<color=red>多功能杨桃</color>：出场时，使磁力系统中的植物拥有磁力计数0.5%的攻击力加成"
+  },
+  {
+    "index": 19994,
+    "chinese": "磁力数量：{0}"
+  },
+  {
+    "index": 19995,
+    "chinese": "磁能科技：\n◆<color=red>多功能南瓜<color=black>、</color>究极激光南瓜<color=black>、</color>究极磁爆南瓜</color>：被计入磁力植物数量时，额外计入一次\n◆<color=red>多功能杨桃</color>：共享以上效果"
+  },
+  {
+    "index": 19997,
+    "chinese": "礼盒品质 / 数量（按实际奖励表预生成内容）"
+  },
+  {
+    "index": 19999,
+    "chinese": "礼盒："
+  },
+  {
+    "index": 20000,
+    "chinese": "礼盒：已收集{0}个"
+  },
+  {
+    "index": 20001,
+    "chinese": "礼盒：暂无待开启礼盒"
+  },
+  {
+    "index": 20028,
+    "chinese": "种植卡牌"
+  },
+  {
+    "index": 20035,
+    "chinese": "种植边界红线"
+  },
+  {
+    "index": 20037,
+    "chinese": "种植：卡牌ID / 行 / 列"
+  },
+  {
+    "index": 20039,
+    "chinese": "秒数"
+  },
+  {
+    "index": 20048,
+    "chinese": "移动和缩放创建场景对象节点生成的标记。"
+  },
+  {
+    "index": 20051,
+    "chinese": "移动组件"
+  },
+  {
+    "index": 20053,
+    "chinese": "移除"
+  },
+  {
+    "index": 20054,
+    "chinese": "移除1件"
+  },
+  {
+    "index": 20055,
+    "chinese": "移除共享列表全部内容。"
+  },
+  {
+    "index": 20058,
+    "chinese": "秽土转生：僵尸死亡后有概率从本行最右侧复活为其他僵尸（对领袖和Boss无效）概率随波次增加"
+  },
+  {
+    "index": 20063,
+    "chinese": "究极·"
+  },
+  {
+    "index": 20065,
+    "chinese": "究极发放："
+  },
+  {
+    "index": 20081,
+    "chinese": "空格"
+  },
+  {
+    "index": 20105,
+    "chinese": "立即可用"
+  },
+  {
+    "index": 20127,
+    "chinese": "端口方向或类型不匹配"
+  },
+  {
+    "index": 20132,
+    "chinese": "第 {0} 波的僵尸数量超出范围。"
+  },
+  {
+    "index": 20133,
+    "chinese": "第 {0} 波的僵尸行号超出棋盘。"
+  },
+  {
+    "index": 20134,
+    "chinese": "第 {0} 行地形列数不正确。"
+  },
+  {
+    "index": 20135,
+    "chinese": "第 {0} 行有未知地形 {1}。"
+  },
+  {
+    "index": 20136,
+    "chinese": "第1至第10列线性插值：\n额外攻速100%→0%，额外减伤0%→100%"
+  },
+  {
+    "index": 20137,
+    "chinese": "第1至第10列线性插值：\n额外攻速50%→0%，额外减伤0%→50%"
+  },
+  {
+    "index": 20138,
+    "chinese": "第5波显示提示"
+  },
+  {
+    "index": 20139,
+    "chinese": "第5波来袭！"
+  },
+  {
+    "index": 20141,
+    "chinese": "第{0}/{1}轮  ·  第{2}波  ·  每次{3}瓜  ·  刷新{4}次  ·  轨道炮冷却{5:F1}秒  |  面板打开时游戏暂停"
+  },
+  {
+    "index": 20143,
+    "chinese": "第{0}/{1}页 · 共{2}项 · 类型：{3}"
+  },
+  {
+    "index": 20144,
+    "chinese": "第{0}个参数须为{1}～{2}的整数"
+  },
+  {
+    "index": 20154,
+    "chinese": "第{0}行 · 第{1}列"
+  },
+  {
+    "index": 20155,
+    "chinese": "第{0}行生成{1}×{2}，旅行生命倍率与事件照常生效"
+  },
+  {
+    "index": 20159,
+    "chinese": "第{0}轮 · {1}"
+  },
+  {
+    "index": 20163,
+    "chinese": "第{0}项已更新"
+  },
+  {
+    "index": 20164,
+    "chinese": "第{0}项格式无效，保留上一次有效值。"
+  },
+  {
+    "index": 20166,
+    "chinese": "第一轮回强化：第一轮回的僵尸血量增加20%，速度增加20%"
+  },
+  {
+    "index": 20168,
+    "chinese": "第一防具血量"
+  },
+  {
+    "index": 20169,
+    "chinese": "第三轮回强化：第三轮回的僵尸血量增加60%，速度增加30%"
+  },
+  {
+    "index": 20171,
+    "chinese": "第三轮进入诸神白天或沙漠，击败黄金僵王或白车后通关"
+  },
+  {
+    "index": 20173,
+    "chinese": "第二轮回强化：第二轮回的僵尸血量增加40%，速度增加25%"
+  },
+  {
+    "index": 20175,
+    "chinese": "第二轮进入夜晚或雪夜，击败僵王或雪皇后通关"
+  },
+  {
+    "index": 20176,
+    "chinese": "第二防具血量"
+  },
+  {
+    "index": 20180,
+    "chinese": "等待后的取值方式：已有旧关卡建议保持原设置"
+  },
+  {
+    "index": 20182,
+    "chinese": "等待时间必须是0到2000000秒之间的有限数值"
+  },
+  {
+    "index": 20183,
+    "chinese": "等待条件成立"
+  },
+  {
+    "index": 20186,
+    "chinese": "等级{0}植物分布:"
+  },
+  {
+    "index": 20188,
+    "chinese": "等级范围为0～1000"
+  },
+  {
+    "index": 20193,
+    "chinese": "管理已持有卡牌"
+  },
+  {
+    "index": 20194,
+    "chinese": "管理现有库存"
+  },
+  {
+    "index": 20196,
+    "chinese": "类型"
+  },
+  {
+    "index": 20198,
+    "chinese": "类型资源"
+  },
+  {
+    "index": 20200,
+    "chinese": "粒子对象池未创建，请检查同名预制体：{0}"
+  },
+  {
+    "index": 20205,
+    "chinese": "精准打击  ·"
+  },
+  {
+    "index": 20206,
+    "chinese": "精准打击投掷弹-"
+  },
+  {
+    "index": 20208,
+    "chinese": "精准打击：豌豆西瓜投手"
+  },
+  {
+    "index": 20218,
+    "chinese": "系统"
+  },
+  {
+    "index": 20219,
+    "chinese": "系统-我来当策划：检测到系统崩溃，是否重启系统？"
+  },
+  {
+    "index": 20220,
+    "chinese": "系统会记录你这一局选择的初始植物、进化路线、初始植物的词条选择和移动数据\n\n你可以将这些数据带到未来"
+  },
+  {
+    "index": 20221,
+    "chinese": "素材 {0:00}"
+  },
+  {
+    "index": 20222,
+    "chinese": "素材 {0} · 已种品质：{1}\n已种装备：{2}\n\n{3}"
+  },
+  {
+    "index": 20223,
+    "chinese": "素材对照"
+  },
+  {
+    "index": 20224,
+    "chinese": "素材对照  {0}"
+  },
+  {
+    "index": 20226,
+    "chinese": "索引从0开始；数字或枚举名均可输入。对象初值填写本局的对象绑定名。"
+  },
+  {
+    "index": 20227,
+    "chinese": "索敌组件"
+  },
+  {
+    "index": 20229,
+    "chinese": "红温伤害增幅提高60%\n当前额外增幅{0:F0}%"
+  },
+  {
+    "index": 20230,
+    "chinese": "红温伤害增幅提高{0:F0}%"
+  },
+  {
+    "index": 20233,
+    "chinese": "组合三维坐标"
+  },
+  {
+    "index": 20235,
+    "chinese": "终焉连爆"
+  },
+  {
+    "index": 20247,
+    "chinese": "经典的诸神进化\n通关获得25诸神币"
+  },
+  {
+    "index": 20251,
+    "chinese": "绑定名称（本关卡共享）"
+  },
+  {
+    "index": 20252,
+    "chinese": "绑定场景对象"
+  },
+  {
+    "index": 20257,
+    "chinese": "给予指定植物升级或星辉效果。"
+  },
+  {
+    "index": 20260,
+    "chinese": "给植物施加指定固定数值的诅咒，数值0解除。"
+  },
+  {
+    "index": 20268,
+    "chinese": "绝对热量"
+  },
+  {
+    "index": 20270,
+    "chinese": "绝对零度"
+  },
+  {
+    "index": 20272,
+    "chinese": "继续使用"
+  },
+  {
+    "index": 20274,
+    "chinese": "编辑{0}列表 · {1}项"
+  },
+  {
+    "index": 20275,
+    "chinese": "编辑列表初值"
+  },
+  {
+    "index": 20278,
+    "chinese": "编辑选项"
+  },
+  {
+    "index": 20279,
+    "chinese": "缺少shadow图层"
+  },
+  {
+    "index": 20280,
+    "chinese": "缺少僵尸类型配置 {0}，请检查 Resources/Data/Zombies"
+  },
+  {
+    "index": 20281,
+    "chinese": "缺少植物类型配置 {0}，请检查 Resources/Data/Plants"
+  },
+  {
+    "index": 20283,
+    "chinese": "缺少配对 ("
+  },
+  {
+    "index": 20300,
+    "chinese": "群攻-木桩：在场上生成一个木桩僵尸，其会把受到伤害的60%均摊给全场僵尸，可以使用僵尸手套移动其位置\n木桩僵尸会秒杀接触到的魅惑僵尸"
+  },
+  {
+    "index": 20303,
+    "chinese": "群攻-烈焰：在场上生成一个阳光反应器，周期性对全场僵尸造成伤害"
+  },
+  {
+    "index": 20304,
+    "chinese": "群攻-烈焰：阳光反应器的伤害提高100%"
+  },
+  {
+    "index": 20305,
+    "chinese": "群攻-烈焰：阳光反应器的攻击间隔降低50%"
+  },
+  {
+    "index": 20324,
+    "chinese": "胜利结算"
+  },
+  {
+    "index": 20325,
+    "chinese": "胜利，还是胜利"
+  },
+  {
+    "index": 20329,
+    "chinese": "能量护盾"
+  },
+  {
+    "index": 20343,
+    "chinese": "自动刀"
+  },
+  {
+    "index": 20348,
+    "chinese": "自动存档:"
+  },
+  {
+    "index": 20351,
+    "chinese": "自动存档只在关卡结算时更新，手动保存会复制最近自动档"
+  },
+  {
+    "index": 20352,
+    "chinese": "自动存档损坏:"
+  },
+  {
+    "index": 20353,
+    "chinese": "自动存档间隔: {0}秒"
+  },
+  {
+    "index": 20368,
+    "chinese": "自爆兵工厂：\n◆<color=red>幻灭菇</color>：召唤的巨人锤击时，会流失血量以召唤能产生毁灭自爆的小鬼僵尸\n◆<color=red>贪欲菇</color>：击杀被诅咒的领袖获得的总积分增加1000\n◆进阶形态共享以上效果，黑曜石小鬼的自爆可以无视减伤"
+  },
+  {
+    "index": 20369,
+    "chinese": "自生成的铁器数量+1"
+  },
+  {
+    "index": 20371,
+    "chinese": "自身每5秒直接获得100阳光\n并回复10%最大生命值，单次不超过4000"
+  },
+  {
+    "index": 20372,
+    "chinese": "自身每5秒直接获得50阳光\n并回复5%最大生命值，单次不超过2000"
+  },
+  {
+    "index": 20378,
+    "chinese": "至尊红卡"
+  },
+  {
+    "index": 20385,
+    "chinese": "舞台车"
+  },
+  {
+    "index": 20391,
+    "chinese": "节点ID为空或重复"
+  },
+  {
+    "index": 20394,
+    "chinese": "节点不存在"
+  },
+  {
+    "index": 20395,
+    "chinese": "节点不属于当前运行图"
+  },
+  {
+    "index": 20397,
+    "chinese": "节点怎么连接"
+  },
+  {
+    "index": 20398,
+    "chinese": "节点草稿已保存。保存整关请点击底部“保存并生成关卡”"
+  },
+  {
+    "index": 20416,
+    "chinese": "花费和冷却格式无效，未修改原数值"
+  },
+  {
+    "index": 20424,
+    "chinese": "英雄退场：每一波僵尸刷新时，词条数拿的最多的植物降低1%的独立伤害增幅，最低为0"
+  },
+  {
+    "index": 20434,
+    "chinese": "草坪网格平面（临时）"
+  },
+  {
+    "index": 20435,
+    "chinese": "草坪网格材质（临时）"
+  },
+  {
+    "index": 20436,
+    "chinese": "草坪网格（自动生成）"
+  },
+  {
+    "index": 20440,
+    "chinese": "获取全场僵尸"
+  },
+  {
+    "index": 20441,
+    "chinese": "获取关卡列表失败:"
+  },
+  {
+    "index": 20442,
+    "chinese": "获取关卡列表时发生错误:"
+  },
+  {
+    "index": 20444,
+    "chinese": "获取命名僵尸"
+  },
+  {
+    "index": 20445,
+    "chinese": "获取命名植物"
+  },
+  {
+    "index": 20447,
+    "chinese": "获取字符串"
+  },
+  {
+    "index": 20450,
+    "chinese": "获取当前棋盘仍存活的僵尸快照。"
+  },
+  {
+    "index": 20451,
+    "chinese": "获取当前金币"
+  },
+  {
+    "index": 20453,
+    "chinese": "获取当前阶段"
+  },
+  {
+    "index": 20458,
+    "chinese": "获取本次事件位置"
+  },
+  {
+    "index": 20460,
+    "chinese": "获取植物基础组成"
+  },
+  {
+    "index": 20465,
+    "chinese": "获取鼠标世界位置"
+  },
+  {
+    "index": 20466,
+    "chinese": "获取鼠标当前持有的物品对象及种类。"
+  },
+  {
+    "index": 20467,
+    "chinese": "获取鼠标道具"
+  },
+  {
+    "index": 20468,
+    "chinese": "获得"
+  },
+  {
+    "index": 20472,
+    "chinese": "获得10经验值。"
+  },
+  {
+    "index": 20497,
+    "chinese": "获得1件战术小刀。全体植物获得30%攻击力和5%独立伤害增幅。"
+  },
+  {
+    "index": 20498,
+    "chinese": "获得1件战术手炮。全体植物获得30%攻击力，卡牌冷却缩短15%。"
+  },
+  {
+    "index": 20499,
+    "chinese": "获得1件战术护盾。全体植物受到伤害降低15%，获得护盾量提高5%。"
+  },
+  {
+    "index": 20500,
+    "chinese": "获得1件生命之花。全体植物生命提高15%，治疗量提高5%。"
+  },
+  {
+    "index": 20511,
+    "chinese": "获得2个5费聘用书，获得12金币。"
+  },
+  {
+    "index": 20512,
+    "chinese": "获得2个5费聘用书，获得4金币。"
+  },
+  {
+    "index": 20521,
+    "chinese": "获得2张3费聘用书，获得4金币。"
+  },
+  {
+    "index": 20522,
+    "chinese": "获得2张4费聘用书，获得5金币。"
+  },
+  {
+    "index": 20537,
+    "chinese": "获得5件战术手炮；佩戴者每把战术手炮额外增加5%伤害"
+  },
+  {
+    "index": 20539,
+    "chinese": "获得{0}次词条刷新机会\n当前剩余{1}次"
+  },
+  {
+    "index": 20541,
+    "chinese": "获得{0}：{1}\n强度 = {2:F2}\n相似度 = {3}"
+  },
+  {
+    "index": 20550,
+    "chinese": "获得冰瓜"
+  },
+  {
+    "index": 20551,
+    "chinese": "获得力量宝石的力量，"
+  },
+  {
+    "index": 20552,
+    "chinese": "获得心灵宝石的力量，定期魅惑3x3范围内的至多10个僵尸"
+  },
+  {
+    "index": 20553,
+    "chinese": "获得持续攻击的豌豆西瓜投手\n瞄准鼠标位置，以鼠标所在行确定落点；每发投掷弹飞行0.5秒\n随机发射已解锁瓜种，落地触发该瓜效果"
+  },
+  {
+    "index": 20561,
+    "chinese": "获得旅行词条：{0}"
+  },
+  {
+    "index": 20563,
+    "chinese": "获得时间宝石的力量，定期使3x3范围内的僵尸进入传送状态"
+  },
+  {
+    "index": 20564,
+    "chinese": "获得毁灭瓜"
+  },
+  {
+    "index": 20565,
+    "chinese": "获得火瓜"
+  },
+  {
+    "index": 20566,
+    "chinese": "获得灵魂宝石的力量，每只僵尸死亡都会永久增加0.01%点全体伤害增幅，最多叠加10000次"
+  },
+  {
+    "index": 20567,
+    "chinese": "获得现实宝石的力量，获得已有幸运值30%的幸运值及上限"
+  },
+  {
+    "index": 20569,
+    "chinese": "获得空间宝石的力量，定期将最左侧僵尸击退至底线"
+  },
+  {
+    "index": 20570,
+    "chinese": "获得蒜瓜"
+  },
+  {
+    "index": 20582,
+    "chinese": "获得金瓜"
+  },
+  {
+    "index": 20583,
+    "chinese": "获得铁瓜"
+  },
+  {
+    "index": 20586,
+    "chinese": "获得魅惑瓜"
+  },
+  {
+    "index": 20587,
+    "chinese": "菌脉相生：大喷菇或曾哥类植物攻击时，使全场同种植物获得持续10秒的3%伤害加成，可叠加"
+  },
+  {
+    "index": 20597,
+    "chinese": "蒜瓜专属"
+  },
+  {
+    "index": 20598,
+    "chinese": "蒜瓜白色破碎"
+  },
+  {
+    "index": 20609,
+    "chinese": "融合召唤：获得究极·"
+  },
+  {
+    "index": 20610,
+    "chinese": "融合树已导出到:"
+  },
+  {
+    "index": 20611,
+    "chinese": "融合树统计:"
+  },
+  {
+    "index": 20620,
+    "chinese": "血量比例"
+  },
+  {
+    "index": 20624,
+    "chinese": "补充豌豆射手"
+  },
+  {
+    "index": 20627,
+    "chinese": "补给：{0}选一"
+  },
+  {
+    "index": 20628,
+    "chinese": "补给：领取全部三项"
+  },
+  {
+    "index": 20632,
+    "chinese": "被动技能"
+  },
+  {
+    "index": 20633,
+    "chinese": "被动技能：使卡牌前三次使用不消耗阳光，全体卡牌阳光消耗降低10%"
+  },
+  {
+    "index": 20634,
+    "chinese": "被动技能：使卡牌前六次使用不消耗阳光，全体卡牌阳光消耗降低20%"
+  },
+  {
+    "index": 20635,
+    "chinese": "被动技能：使我方全体植物获得25%幸运一击率"
+  },
+  {
+    "index": 20636,
+    "chinese": "被动技能：使我方全体植物获得50%幸运一击率"
+  },
+  {
+    "index": 20637,
+    "chinese": "被动技能：使植物前三次使用不消耗冷却，全体卡牌冷却降低10%"
+  },
+  {
+    "index": 20638,
+    "chinese": "被动技能：使植物前六次使用不消耗冷却，全体卡牌冷却降低20%"
+  },
+  {
+    "index": 20639,
+    "chinese": "被动技能：我方全体植物获得30%生命增幅"
+  },
+  {
+    "index": 20640,
+    "chinese": "被动技能：我方全体植物获得60%生命增幅"
+  },
+  {
+    "index": 20641,
+    "chinese": "被动技能：每3秒为全场植物回复100+1%最大生命值\n每株单次不超过2000"
+  },
+  {
+    "index": 20642,
+    "chinese": "被动技能：每3秒为全场植物回复200+2%最大生命值\n每株单次不超过4000"
+  },
+  {
+    "index": 20649,
+    "chinese": "裁剪区"
+  },
+  {
+    "index": 20651,
+    "chinese": "裂空-苍穹之跃：迷你鱼型裂空机甲齐射时的子弹可在空中持续分裂"
+  },
+  {
+    "index": 20653,
+    "chinese": "装到目标卡牌"
+  },
+  {
+    "index": 20654,
+    "chinese": "装备 / 道具"
+  },
+  {
+    "index": 20659,
+    "chinese": "装备已通过真实装配/合成入口装上"
+  },
+  {
+    "index": 20668,
+    "chinese": "西瓜发射速度增加{0}%\n当前每{1:F2}秒发射一轮，最快每{2:F2}秒一轮"
+  },
+  {
+    "index": 20669,
+    "chinese": "西瓜攻击力增加{0}%"
+  },
+  {
+    "index": 20670,
+    "chinese": "西瓜破碎"
+  },
+  {
+    "index": 20674,
+    "chinese": "覆盖该植物的总攻击速度加成，倍率1为基础攻速。"
+  },
+  {
+    "index": 20677,
+    "chinese": "规则模板：插入副本，各次插入的变量相互独立"
+  },
+  {
+    "index": 20678,
+    "chinese": "规格"
+  },
+  {
+    "index": 20679,
+    "chinese": "规矩-慎行：每一波僵尸刷新时，不会刷新在1路"
+  },
+  {
+    "index": 20680,
+    "chinese": "规矩-慎行：每一波僵尸刷新时，不会刷新在3路"
+  },
+  {
+    "index": 20681,
+    "chinese": "规矩-慎行：每一波僵尸刷新时，不会刷新在5路"
+  },
+  {
+    "index": 20682,
+    "chinese": "规矩-慎行：每一波僵尸刷新时，不会刷新在第1路"
+  },
+  {
+    "index": 20683,
+    "chinese": "规矩-慎行：每一波僵尸刷新时，不会刷新在第2路"
+  },
+  {
+    "index": 20684,
+    "chinese": "规矩-慎行：每一波僵尸刷新时，不会刷新在第5路"
+  },
+  {
+    "index": 20685,
+    "chinese": "角度"
+  },
+  {
+    "index": 20687,
+    "chinese": "解析数字、枚举名称或枚举编号，并输出是否成功。"
+  },
+  {
+    "index": 20688,
+    "chinese": "解锁{0}项你喜欢的植物"
+  },
+  {
+    "index": 20689,
+    "chinese": "解锁从"
+  },
+  {
+    "index": 20697,
+    "chinese": "解锁条件："
+  },
+  {
+    "index": 20701,
+    "chinese": "解锁瓜种后才能添加其专属词条；移除瓜种会同时移除其专属强化和质变。"
+  },
+  {
+    "index": 20702,
+    "chinese": "解除锁定"
+  },
+  {
+    "index": 20704,
+    "chinese": "触发后修改共享字符串变量。"
+  },
+  {
+    "index": 20723,
+    "chinese": "记录 {0}"
+  },
+  {
+    "index": 20724,
+    "chinese": "记录伙伴会按记录移动"
+  },
+  {
+    "index": 20725,
+    "chinese": "记录未删除，已刷新仓库"
+  },
+  {
+    "index": 20729,
+    "chinese": "设为五件商品"
+  },
+  {
+    "index": 20731,
+    "chinese": "设置为目标值；发放物品、领取海克斯及商店操作会自动保存。测试开关随本次关卡结束释放。"
+  },
+  {
+    "index": 20732,
+    "chinese": "设置僵尸卡冷却"
+  },
+  {
+    "index": 20733,
+    "chinese": "设置僵尸战斗数值"
+  },
+  {
+    "index": 20734,
+    "chinese": "设置僵尸状态"
+  },
+  {
+    "index": 20735,
+    "chinese": "设置僵尸进家规则"
+  },
+  {
+    "index": 20737,
+    "chinese": "设置场景对象位置和大小"
+  },
+  {
+    "index": 20738,
+    "chinese": "设置字符串"
+  },
+  {
+    "index": 20740,
+    "chinese": "设置指定僵尸的状态、持续秒数或层数。"
+  },
+  {
+    "index": 20741,
+    "chinese": "设置指定植物自身的基础攻击间隔。"
+  },
+  {
+    "index": 20742,
+    "chinese": "设置攻击力、防具血量、基础移速或体型。"
+  },
+  {
+    "index": 20744,
+    "chinese": "设置植物属性倒计时"
+  },
+  {
+    "index": 20745,
+    "chinese": "设置植物技能、成长或吞咽等使用的属性倒计时。"
+  },
+  {
+    "index": 20746,
+    "chinese": "设置植物攻速"
+  },
+  {
+    "index": 20748,
+    "chinese": "设置等级"
+  },
+  {
+    "index": 20749,
+    "chinese": "设置道具冷却"
+  },
+  {
+    "index": 20751,
+    "chinese": "诅咒任务：{0}"
+  },
+  {
+    "index": 20752,
+    "chinese": "诅咒值"
+  },
+  {
+    "index": 20760,
+    "chinese": "识图接口不存在，请检查服务地址。"
+  },
+  {
+    "index": 20761,
+    "chinese": "识图服务 Token 不能包含换行。"
+  },
+  {
+    "index": 20763,
+    "chinese": "识图服务地址必须是有效的 HTTP 或 HTTPS 地址。"
+  },
+  {
+    "index": 20764,
+    "chinese": "识图服务拒绝访问，请检查服务权限。"
+  },
+  {
+    "index": 20765,
+    "chinese": "识图服务暂时异常，请稍后重试。"
+  },
+  {
+    "index": 20767,
+    "chinese": "识图服务未返回指定僵尸的评分，请更新识图服务。"
+  },
+  {
+    "index": 20768,
+    "chinese": "识图服务未返回指定植物的评分，请更新识图服务。"
+  },
+  {
+    "index": 20769,
+    "chinese": "识图服务繁忙，请稍后重试。"
+  },
+  {
+    "index": 20770,
+    "chinese": "识图服务认证失败，请检查 Token 配置。"
+  },
+  {
+    "index": 20771,
+    "chinese": "识图服务返回的数据无法解析。"
+  },
+  {
+    "index": 20772,
+    "chinese": "识图服务返回空结果。"
+  },
+  {
+    "index": 20773,
+    "chinese": "识图结果无效，请更新图库后重试。"
+  },
+  {
+    "index": 20774,
+    "chinese": "词条-"
+  },
+  {
+    "index": 20779,
+    "chinese": "词条列表"
+  },
+  {
+    "index": 20780,
+    "chinese": "词条名称 / 英文枚举"
+  },
+  {
+    "index": 20781,
+    "chinese": "词条大爆发！"
+  },
+  {
+    "index": 20789,
+    "chinese": "该位置无法放置此植物，请检查地形及原种融合条件"
+  },
+  {
+    "index": 20794,
+    "chinese": "该存档已失效，请重新选择"
+  },
+  {
+    "index": 20799,
+    "chinese": "该植物仅有6个质变词条以及1个超质变词条，质变可多选"
+  },
+  {
+    "index": 20805,
+    "chinese": "该模式下，"
+  },
+  {
+    "index": 20808,
+    "chinese": "该模式使用独立进度，不保存通关标记。"
+  },
+  {
+    "index": 20813,
+    "chinese": "该连线会产生同步循环"
+  },
+  {
+    "index": 20818,
+    "chinese": "说明"
+  },
+  {
+    "index": 20819,
+    "chinese": "说明内容"
+  },
+  {
+    "index": 20820,
+    "chinese": "请先关闭控制台并完成当前四选一或海克斯附加选择"
+  },
+  {
+    "index": 20822,
+    "chinese": "请先完成当前选择"
+  },
+  {
+    "index": 20826,
+    "chinese": "请先放下手持物品"
+  },
+  {
+    "index": 20827,
+    "chinese": "请先断开该输入的连线"
+  },
+  {
+    "index": 20829,
+    "chinese": "请先确保场上有植物"
+  },
+  {
+    "index": 20833,
+    "chinese": "请先进入正式战斗"
+  },
+  {
+    "index": 20834,
+    "chinese": "请先选中要复用的节点；仅保存内部连线"
+  },
+  {
+    "index": 20836,
+    "chinese": "请先选择一条记录"
+  },
+  {
+    "index": 20839,
+    "chinese": "请在卡牌页选中一张卡，或填写卡牌ID"
+  },
+  {
+    "index": 20843,
+    "chinese": "请按左中右的顺序放置以下植物"
+  },
+  {
+    "index": 20848,
+    "chinese": "请输入命令，help 可查看格式"
+  },
+  {
+    "index": 20849,
+    "chinese": "请输入整数等级"
+  },
+  {
+    "index": 20854,
+    "chinese": "请选择尚未获得特权的普通进阶装备"
+  },
+  {
+    "index": 20856,
+    "chinese": "请选择挑战进程：1轮、2轮或3轮"
+  },
+  {
+    "index": 20858,
+    "chinese": "请选择旅行进化难度"
+  },
+  {
+    "index": 20860,
+    "chinese": "请选择第{0}轮回的Boss"
+  },
+  {
+    "index": 20861,
+    "chinese": "请选择第{0}轮回的出怪路线"
+  },
+  {
+    "index": 20869,
+    "chinese": "诸神图鉴索引尚未覆盖所有植物配置，缺少："
+  },
+  {
+    "index": 20873,
+    "chinese": "诸神图鉴缺少布局引用，请通过 PVZ/诸神图鉴/生成当前主场景布局 生成界面。"
+  },
+  {
+    "index": 20882,
+    "chinese": "诸神战斗记录仓库读取失败："
+  },
+  {
+    "index": 20883,
+    "chinese": "诸神战斗记录保存失败："
+  },
+  {
+    "index": 20884,
+    "chinese": "诸神战斗记录删除失败："
+  },
+  {
+    "index": 20885,
+    "chinese": "诸神战斗记录格式错误："
+  },
+  {
+    "index": 20886,
+    "chinese": "诸神水果-"
+  },
+  {
+    "index": 20887,
+    "chinese": "诸神水果忍者状态"
+  },
+  {
+    "index": 20893,
+    "chinese": "诸神进化：双人成行"
+  },
+  {
+    "index": 20895,
+    "chinese": "诸神进化：水果忍者"
+  },
+  {
+    "index": 20896,
+    "chinese": "诸神进化：水果忍者，第{0}/{1}轮"
+  },
+  {
+    "index": 20913,
+    "chinese": "读取 NewPVZ 存档失败："
+  },
+  {
+    "index": 20914,
+    "chinese": "读取僵尸战斗数值"
+  },
+  {
+    "index": 20915,
+    "chinese": "读取僵尸状态"
+  },
+  {
+    "index": 20916,
+    "chinese": "读取共享列表当前元素个数。"
+  },
+  {
+    "index": 20917,
+    "chinese": "读取共享列表指定位置的值。"
+  },
+  {
+    "index": 20918,
+    "chinese": "读取共享字符串变量当前保存的文字。"
+  },
+  {
+    "index": 20919,
+    "chinese": "读取关卡存档失败："
+  },
+  {
+    "index": 20920,
+    "chinese": "读取失败，原存档已保留"
+  },
+  {
+    "index": 20921,
+    "chinese": "读取字符串指定位置的ASCII码，索引从0开始。"
+  },
+  {
+    "index": 20922,
+    "chinese": "读取对象上的僵尸组件。"
+  },
+  {
+    "index": 20923,
+    "chinese": "读取对象上的植物组件。"
+  },
+  {
+    "index": 20924,
+    "chinese": "读取对象世界位置、缩放以及存在状态。"
+  },
+  {
+    "index": 20925,
+    "chinese": "读取对象位置和大小"
+  },
+  {
+    "index": 20926,
+    "chinese": "读取对象引用文本或对象绑定名称对应的对象。"
+  },
+  {
+    "index": 20927,
+    "chinese": "读取属性倒计时和当前进度条最大值。"
+  },
+  {
+    "index": 20928,
+    "chinese": "读取当前攻击速度倍率和基础攻击间隔。"
+  },
+  {
+    "index": 20929,
+    "chinese": "读取指定状态剩余秒数、开启标记或层数。"
+  },
+  {
+    "index": 20930,
+    "chinese": "读取指定道具的总冷却、剩余时间与是否存在。"
+  },
+  {
+    "index": 20931,
+    "chinese": "读取攻击力、防具血量、基础移速或体型。"
+  },
+  {
+    "index": 20933,
+    "chinese": "读取本局当前阶段名称"
+  },
+  {
+    "index": 20934,
+    "chinese": "读取本局棋盘当前金币。"
+  },
+  {
+    "index": 20935,
+    "chinese": "读取植物属性倒计时"
+  },
+  {
+    "index": 20936,
+    "chinese": "读取植物攻速"
+  },
+  {
+    "index": 20937,
+    "chinese": "读取生存模式存档失败："
+  },
+  {
+    "index": 20938,
+    "chinese": "读取绑定名称"
+  },
+  {
+    "index": 20939,
+    "chinese": "读取轮起点失败："
+  },
+  {
+    "index": 20940,
+    "chinese": "读取道具冷却"
+  },
+  {
+    "index": 20941,
+    "chinese": "读取鼠标在战场的世界坐标及所在格子。"
+  },
+  {
+    "index": 20942,
+    "chinese": "读报僵尸激怒组件"
+  },
+  {
+    "index": 20943,
+    "chinese": "读档失败:"
+  },
+  {
+    "index": 20950,
+    "chinese": "豌豆大嘴花组件"
+  },
+  {
+    "index": 20962,
+    "chinese": "质变-万磁王：无论僵尸是否带有铁器，每次吸引都能从僵尸处获取铁器"
+  },
+  {
+    "index": 20966,
+    "chinese": "质变-光盾：流光仙萤伞会消耗能量击退3x3范围内的僵尸，普攻目标数x3"
+  },
+  {
+    "index": 20970,
+    "chinese": "质变-吞噬：究极灯笼巨嘴花吞咽后的吸引范围大幅增加"
+  },
+  {
+    "index": 20974,
+    "chinese": "质变-定点轰炸：太阳神的陨星始终砸向鼠标指向的僵尸所在地，陨星的对单伤害x2，对群伤害x6"
+  },
+  {
+    "index": 20977,
+    "chinese": "质变-微型核弹：无畏级导弹获得大幅强化，命中后额外释放1次超级爆炸"
+  },
+  {
+    "index": 20980,
+    "chinese": "质变-毁灭：毁灭大嘴花攻击时，不论是否吞噬僵尸，额外释放一次毁灭菇效果"
+  },
+  {
+    "index": 20985,
+    "chinese": "质变-火海：究极火神弹弹菇的子弹命中地面时也会生成火海，命中僵尸最多额外分裂2次"
+  },
+  {
+    "index": 20989,
+    "chinese": "质变-神枪手：死神猎手的射击必定命中弱点"
+  },
+  {
+    "index": 20992,
+    "chinese": "质变-致密：究极黑橄榄机枪射手的大招会发射巨型子弹，可穿透9个目标并在消失时裂解出大量小型子弹"
+  },
+  {
+    "index": 20995,
+    "chinese": "质变-连环爆炸：大型超级机械坚果爆炸后会分裂成多个小爆炸子弹"
+  },
+  {
+    "index": 20996,
+    "chinese": "质变-迸发：究极机枪炮台的大招每次迸发炮口焰时，随机对敌方造成50段单体伤害，每段伤害等同于炮台攻击力的100倍"
+  },
+  {
+    "index": 20997,
+    "chinese": "质变-饱和弹射：究极爆破加农炮索敌范围上下额外拓展1行，子弹飞行时间减半。至少向每个目标发射1发子弹，若索敌目标数小于最大散射数，将剩余弹药平均分配给其他目标"
+  },
+  {
+    "index": 20999,
+    "chinese": "质变：万磁王"
+  },
+  {
+    "index": 21000,
+    "chinese": "质变：三重蒜毒"
+  },
+  {
+    "index": 21017,
+    "chinese": "质变：定点轰炸"
+  },
+  {
+    "index": 21022,
+    "chinese": "质变：微型核弹"
+  },
+  {
+    "index": 21023,
+    "chinese": "质变：心灵"
+  },
+  {
+    "index": 21025,
+    "chinese": "质变：摧甲重击"
+  },
+  {
+    "index": 21026,
+    "chinese": "质变：时间"
+  },
+  {
+    "index": 21031,
+    "chinese": "质变：浴火再生"
+  },
+  {
+    "index": 21036,
+    "chinese": "质变：灵魂"
+  },
+  {
+    "index": 21040,
+    "chinese": "质变：现实"
+  },
+  {
+    "index": 21044,
+    "chinese": "质变：空间"
+  },
+  {
+    "index": 21046,
+    "chinese": "质变：终焉连爆"
+  },
+  {
+    "index": 21047,
+    "chinese": "质变：绝对零度"
+  },
+  {
+    "index": 21053,
+    "chinese": "质变：连环爆炸"
+  },
+  {
+    "index": 21055,
+    "chinese": "质变：金雨追猎"
+  },
+  {
+    "index": 21058,
+    "chinese": "质变：黑橄榄援军"
+  },
+  {
+    "index": 21062,
+    "chinese": "购买 · {0}阳光"
+  },
+  {
+    "index": 21073,
+    "chinese": "购买胜利"
+  },
+  {
+    "index": 21076,
+    "chinese": "贴图"
+  },
+  {
+    "index": 21081,
+    "chinese": "赌神-银"
+  },
+  {
+    "index": 21084,
+    "chinese": "起手：{0}\n最终：{1}\n战斗时长：{2}:{3:00}\n词条：{4}次"
+  },
+  {
+    "index": 21101,
+    "chinese": "超级叠叠乐 ·"
+  },
+  {
+    "index": 21108,
+    "chinese": "超级大嘴花组件"
+  },
+  {
+    "index": 21110,
+    "chinese": "超级射击组件"
+  },
+  {
+    "index": 21140,
+    "chinese": "超质变：无限"
+  },
+  {
+    "index": 21144,
+    "chinese": "超质量体：\n◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半\n◆<color=red>泰坦毁灭地刺</color>：共享以上效果"
+  },
+  {
+    "index": 21149,
+    "chinese": "距离射速组件"
+  },
+  {
+    "index": 21155,
+    "chinese": "路线"
+  },
+  {
+    "index": 21160,
+    "chinese": "跳转"
+  },
+  {
+    "index": 21161,
+    "chinese": "跳转会清理当前敌人并进入该轮的真实阶段，保留卡牌、装备和资源，不发放被跳过战斗的结算收入。"
+  },
+  {
+    "index": 21162,
+    "chinese": "跳转轮次（从1开始）"
+  },
+  {
+    "index": 21166,
+    "chinese": "轨道炮冷却已重置"
+  },
+  {
+    "index": 21167,
+    "chinese": "轨道炮尾焰"
+  },
+  {
+    "index": 21168,
+    "chinese": "轨道炮落点"
+  },
+  {
+    "index": 21169,
+    "chinese": "轨道炮：核弹西瓜"
+  },
+  {
+    "index": 21170,
+    "chinese": "转为究极"
+  },
+  {
+    "index": 21180,
+    "chinese": "输入区域"
+  },
+  {
+    "index": 21192,
+    "chinese": "迅射叠伤"
+  },
+  {
+    "index": 21203,
+    "chinese": "返回制作指南"
+  },
+  {
+    "index": 21206,
+    "chinese": "返回记录列表"
+  },
+  {
+    "index": 21212,
+    "chinese": "这一个独立的版本，融合原版的特性在这里不一定生效"
+  },
+  {
+    "index": 21217,
+    "chinese": "这个局面有两个0，理论上会让周围12个格子都安全"
+  },
+  {
+    "index": 21227,
+    "chinese": "这条记录已不可用，请重新选择"
+  },
+  {
+    "index": 21229,
+    "chinese": "这株植物已离场"
+  },
+  {
+    "index": 21230,
+    "chinese": "这次增加了什么"
+  },
+  {
+    "index": 21239,
+    "chinese": "进入boss节点时，获得7枚金币。"
+  },
+  {
+    "index": 21249,
+    "chinese": "进入此轮"
+  },
+  {
+    "index": 21255,
+    "chinese": "进入首领节点时，获得11枚金币。"
+  },
+  {
+    "index": 21258,
+    "chinese": "进家失败"
+  },
+  {
+    "index": 21263,
+    "chinese": "远程豌豆"
+  },
+  {
+    "index": 21265,
+    "chinese": "连击 {0}  ·  伤害 ×{1:1}  ·  Miss：{2}"
+  },
+  {
+    "index": 21266,
+    "chinese": "连击剩余时间"
+  },
+  {
+    "index": 21267,
+    "chinese": "连击剩余时间条"
+  },
+  {
+    "index": 21270,
+    "chinese": "连击时间底条"
+  },
+  {
+    "index": 21286,
+    "chinese": "连胜奖励变为3倍，敌人难度+N，N为你的当前连胜数。获得12经验。"
+  },
+  {
+    "index": 21287,
+    "chinese": "连胜已设为{0}"
+  },
+  {
+    "index": 21303,
+    "chinese": "选中"
+  },
+  {
+    "index": 21315,
+    "chinese": "选择这条路线"
+  },
+  {
+    "index": 21327,
+    "chinese": "通关后初始阳光永久+25"
+  },
+  {
+    "index": 21328,
+    "chinese": "通关后解锁手套"
+  },
+  {
+    "index": 21329,
+    "chinese": "通关后解锁肥料"
+  },
+  {
+    "index": 21330,
+    "chinese": "通关后解锁超级大嘴花合成"
+  },
+  {
+    "index": 21331,
+    "chinese": "通关后解锁超级机枪射手：一轮发射6发豌豆"
+  },
+  {
+    "index": 21332,
+    "chinese": "通关后超级机枪射手射击时有概率释放大招"
+  },
+  {
+    "index": 21333,
+    "chinese": "通关后随机刷新本关场景和僵尸"
+  },
+  {
+    "index": 21338,
+    "chinese": "通过MultipleChoiceMenu显示专用选项列表；旧多选节点仍保留"
+  },
+  {
+    "index": 21342,
+    "chinese": "速度转伤害的比例提高75%"
+  },
+  {
+    "index": 21361,
+    "chinese": "遮罩"
+  },
+  {
+    "index": 21364,
+    "chinese": "配对 ("
+  },
+  {
+    "index": 21382,
+    "chinese": "重置"
+  },
+  {
+    "index": 21393,
+    "chinese": "金币1:100积分；经验为100积分/点的升级抵扣，费用对应品质，2星为品质+1；专属系统资源按本作对应道具适配。保留明确位面限制。"
+  },
+  {
+    "index": 21394,
+    "chinese": "金币1:100积分；经验为100积分/点的升级抵扣，费用对应品质，2星为品质+1；专属系统资源按本作对应道具适配。原始位面列表为空且语义未知，本作明确适配为大关1至3。"
+  },
+  {
+    "index": 21395,
+    "chinese": "金币1:100积分；经验每点抵扣100积分升级费用，抵至0自动升级且溢出继续抵扣后续等级，费用对应品质，2星为品质+1；专属系统资源按本作对应道具适配。保留明确位面限制。"
+  },
+  {
+    "index": 21398,
+    "chinese": "金瓜专属"
+  },
+  {
+    "index": 21400,
+    "chinese": "金瓜雨"
+  },
+  {
+    "index": 21401,
+    "chinese": "金瓜雨锁定全场当前总血量最高的僵尸，落点仅有小幅分散；目标死亡后重新索敌"
+  },
+  {
+    "index": 21405,
+    "chinese": "金雨追猎"
+  },
+  {
+    "index": 21424,
+    "chinese": "铁瓜专属"
+  },
+  {
+    "index": 21425,
+    "chinese": "铁瓜伤害范围和体积增加30%\n当前额外增幅{0:F0}%"
+  },
+  {
+    "index": 21427,
+    "chinese": "铁瓜额外造成相当于目标一类防具当前生命值的伤害"
+  },
+  {
+    "index": 21431,
+    "chinese": "铭记此刻"
+  },
+  {
+    "index": 21432,
+    "chinese": "铲除 · 返还{0}阳光"
+  },
+  {
+    "index": 21440,
+    "chinese": "锁定商品"
+  },
+  {
+    "index": 21443,
+    "chinese": "错误"
+  },
+  {
+    "index": 21456,
+    "chinese": "镭射激光：\n◆<nobr><color=red>究极激光南瓜</color></nobr>：僚机和激光无人机攻击力×3，曾被僚机命中的敌人，护甲值减少200\n◆<nobr><color=red>究极磁爆南瓜</color></nobr>：僚机自爆时，为范围内1名未被挂载的僵尸挂载半熟樱桃"
+  },
+  {
+    "index": 21457,
+    "chinese": "长度"
+  },
+  {
+    "index": 21463,
+    "chinese": "间隔秒数"
+  },
+  {
+    "index": 21464,
+    "chinese": "阅读滚动条"
+  },
+  {
+    "index": 21465,
+    "chinese": "防具耐久"
+  },
+  {
+    "index": 21475,
+    "chinese": "阳光不少于10000时，每秒消耗100阳光\n获得100%速度加成，持续1秒"
+  },
+  {
+    "index": 21476,
+    "chinese": "阳光不少于10000时，每秒消耗100阳光\n获得200%速度加成，持续1秒"
+  },
+  {
+    "index": 21478,
+    "chinese": "阳光产量"
+  },
+  {
+    "index": 21481,
+    "chinese": "阳光和出怪时间应为非负有限数值。"
+  },
+  {
+    "index": 21484,
+    "chinese": "阳光已设为{0}"
+  },
+  {
+    "index": 21485,
+    "chinese": "阳光护盾"
+  },
+  {
+    "index": 21487,
+    "chinese": "阳光消耗-{0:P0}"
+  },
+  {
+    "index": 21488,
+    "chinese": "阳光消耗额外提高30%\n冷却时间额外降低30%，均与面板乘算"
+  },
+  {
+    "index": 21489,
+    "chinese": "阳光消耗额外提高30%\n冷却时间额外降低60%，均与面板乘算"
+  },
+  {
+    "index": 21491,
+    "chinese": "阳光爆炸组件"
+  },
+  {
+    "index": 21498,
+    "chinese": "阶段"
+  },
+  {
+    "index": 21499,
+    "chinese": "阶段名称"
+  },
+  {
+    "index": 21503,
+    "chinese": "除数不能为0"
+  },
+  {
+    "index": 21510,
+    "chinese": "随机到的僵尸词条："
+  },
+  {
+    "index": 21533,
+    "chinese": "难度{0}："
+  },
+  {
+    "index": 21539,
+    "chinese": "集齐了他的全部力量，在场时每过3秒，令全场非boss类僵尸有50%概率立即死亡"
+  },
+  {
+    "index": 21546,
+    "chinese": "雪夜开场提示遮罩"
+  },
+  {
+    "index": 21564,
+    "chinese": "需要一个矩形 Grid。"
+  },
+  {
+    "index": 21567,
+    "chinese": "需要一次提交5个究极投手"
+  },
+  {
+    "index": 21576,
+    "chinese": "需要存活僵尸，数值范围为0到1000000"
+  },
+  {
+    "index": 21578,
+    "chinese": "需要运行中的事件图；间隔0.1到3600秒，检查次数1到360000"
+  },
+  {
+    "index": 21584,
+    "chinese": "面板"
+  },
+  {
+    "index": 21591,
+    "chinese": "音频文件加载错误，请检查文件是否在正确的位置"
+  },
+  {
+    "index": 21596,
+    "chinese": "领取"
+  },
+  {
+    "index": 21597,
+    "chinese": "领取执行真实选择效果，允许跨大关获取；同一海克斯只能领取一次。部分海克斯会追加选择，请关闭面板完成。"
+  },
+  {
+    "index": 21600,
+    "chinese": "领袖危机：从第50波开始，每个旗帜波会出现一个随机领袖"
+  },
+  {
+    "index": 21602,
+    "chinese": "额外2次刷新机会，僵尸血量x4"
+  },
+  {
+    "index": 21614,
+    "chinese": "飞来横祸：关卡波次增加时，有概率出现一些蹦极僵尸随机向场上空投僵尸，概率随波次提高"
+  },
+  {
+    "index": 21615,
+    "chinese": "飞行"
+  },
+  {
+    "index": 21636,
+    "chinese": "高贵审美：木头，白银词条加成变为原来的70%，黄金，钻石词条加成变为原来的110%"
+  },
+  {
+    "index": 21638,
+    "chinese": "高阶僵尸有更高的基础属性加成\n每提升一阶（从2阶起），血量与攻击力均增加<color=red>100%</color>\n各难度下不同阶数僵尸的出现概率如下"
+  },
+  {
+    "index": 21648,
+    "chinese": "魅惑瓜专属"
+  },
+  {
+    "index": 21683,
+    "chinese": "黑橄榄援军"
+  },
+  {
+    "index": 21688,
+    "chinese": "默认"
+  },
+  {
+    "index": 21689,
+    "chinese": "默认存档无法读取，已取消删除"
+  },
+  {
+    "index": 21691,
+    "chinese": "默认玩家切换失败。"
+  },
+  {
+    "index": 21692,
+    "chinese": "默认玩家存档为空。"
+  },
+  {
+    "index": 21693,
+    "chinese": "默认玩家存档无法读取，已取消删除：{0}\n{1}"
+  },
+  {
+    "index": 21696,
+    "chinese": "鼠标刀"
+  },
+  {
+    "index": 21697,
+    "chinese": "鼠标刀准星"
+  },
+  {
+    "index": 21698,
+    "chinese": "鼠标刀准星层"
+  },
+  {
+    "index": 21701,
+    "chinese": "鼠标手套"
+  },
+  {
+    "index": 21704,
+    "chinese": "鼠标肥料"
+  },
+  {
+    "index": 21705,
+    "chinese": "鼠标铲子"
+  },
+  {
+    "index": 21706,
+    "chinese": "鼠标预览"
+  },
+  {
+    "index": 21730,
+    "chinese": "🔍 尝试自动检测音频格式:"
+  },
+  {
+    "index": 21783,
+    "chinese": "（已选）</color>"
+  },
+  {
+    "index": 21785,
+    "chinese": "（无激活羁绊）"
+  },
+  {
+    "index": 21787,
+    "chinese": "（本场）"
+  },
+  {
+    "index": 21788,
+    "chinese": "（永久）"
+  },
+  {
+    "index": 21794,
+    "chinese": "，使用卡牌真实品质与装备快照"
+  },
+  {
+    "index": 21797,
+    "chinese": "，无法设置值，节点ID:"
+  },
+  {
+    "index": 21799,
+    "chinese": "，触发真实选择效果（测试允许跨大关获取）"
+  },
+  {
+    "index": 21800,
+    "chinese": "，返回0，节点ID:"
+  },
+  {
+    "index": 21801,
+    "chinese": "，返回false，节点ID:"
+  }
+]

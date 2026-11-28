@@ -1,48 +1,45 @@
 APK realizado por Unbane gracias a la traducción de Blooms, disponible en PVZ Fusion Fans Discord
 
-【Notas de Actualización - Fusión v4.1】
+【Notas de Actualización - Fusión v4.2】
 
 Contenido de la Actualización:
 
-1. Odisea: Rediseño del Modo Evolución
-- Obtén puntos en cada ronda para comprar plantas, subir de nivel y refrescar la tienda.
-- Consigue cartas de mayor calidad fusionando plantas o mejorando la tienda.
-- Equipa diversos accesorios a tus cartas de plantas para otorgarles bonificaciones adicionales.
-- Al fusionar plantas en el jardín, heredarán la calidad y equipamientos de ambos materiales.
-- Si los zombis entran a la casa no perderás la partida de inmediato; en su lugar, se restará una cantidad de vida.
+1. Nueva Aventura: Universo Paralelo
+- Entra desde la esquina inferior derecha del menú principal; por ahora está disponible el capítulo de Día. Desbloquea fórmulas, objetos y habilidades al avanzar por los niveles. Este modo es totalmente independiente del original y las habilidades de plantas y zombis son distintas.
 
 2. Nuevas Plantas
-- Serie Común: Girasol Artista, Lanzacol Magnética, Lanzacol de Hierro, Lanzacol Hiperespacial, Humoseta Flotante, Humoceta, Apisonaflor Magnética, Apisonaflor Paraplanta, Lanzamelones Disparador, Tripitidora Miedica, Humoseta Apisonadora, Lanzacol Disparadora, Melonseta Miedica, Apisonaflor Agrío, Apisonaflor Plateada, Apisonaflor Dorada.
-- Serie Definitiva: Emperatriz Setabisal, Emperatriz Setavaricia, Nuez Apisomagnética, Dracofénix, Plantorcha Antiespiral.
+- Serie Común: Hipnopinchohierba, Maceta Apisonadora, Petapinchohierba, Parapinchohierba, Pinchohierba Plateada, Pinchohierba Dorada, Tripitidora Solar, Magnetoseta Trifásica, Seta Triplidesesporada, Tripitidora Plateada, Tripitidora Dorada, Tripipnoseta, Tripifrustrella, Tripitidora Flotante, Tripicarnívora, Trimarseta, Luminipisonadora.
+- Serie Definitiva: Petanuez Titán, Petapinchohierba Titán.
 
 3. Nuevos Zombis
-- Zombi Derivado: Veyezombi Belisario Cereza.
-- Zombi Definitivo: Veyezombi Jinete Nuez de Delfín de Rugby.
-- BOSS: Pozeidon Abisal.
+- Zombis Comunes: Zombistein Delfín, Zombi Atleta Caracubo.
+- Zombis Derivados: Delfín Zombi, Carroza Escénica.
 
 4. Actualización de Niveles
-- Súper Aleatorio - Batalla de Signos de Interrogación: Dibuja retratos de las plantas aleatorias que atraiga Girasol Pintora y úsalas para repeler a las hordas de zombis.
+- Evolución de Dioses: Nuevas transmutaciones para Dios Solar, y nuevas rutas de evolución para Rey Magnetoseta, Súper Mecanonuez y Totora Intrépida.
+- Evolución de Dioses: Fruta Ninja: Corta melones para dañar zombis y elige mejoras.
+- Evolución de Dioses: Cooperativo de dos: Registra tus acciones de partida para combatir en equipo en partidas posteriores.
+- Nuez Tetris: Elimina nueces rápidamente para alcanzar la puntuación objetivo y superar el nivel.
 
-5. Nuevo Modificador (Efecto)
-- Rayo Reductor: ¡Mini Profesor Z!
+5. Ajustes de Equilibrio
+- Calabaza Apisonadora: Se añadieron 3 nuevas miniapisonafloras.
+- Serie Seta Desesporada (Patata, Hielo y Guisante): Intervalo de ataque ajustado a 1,5 s.
+- Maceta Ígnea: El bono de velocidad de ataque pasa a ser bono de ataque.
+- Maceta Plateada/Dorada y Lanzamaíz Plateado/Dorado: Ahora generan monedas más acordes.
+- Cerezantralladora Explosiva y variantes: La mejora [Fuerza Bruta] pasa a las mejoras generales; nueva mejora [Cerezas al Cielo] que aumenta el ataque.
+- Cactus Emperador: Nuevo daño ×4 contra objetivos aéreos y probabilidad de reactivar su grito de guerra en ataques básicos. [Frío Cortante] pasa a mejoras generales y se rediseña. Nueva mejora [Fuerza de Marea] con bono de velocidad y probabilidad de hipnosis aérea.
+- Gasoseta Definitiva: [Ojo por Ojo] rediseñada; ahora otorga bono de velocidad al recibir explosiones de Petaseta.
+- Calatrón: La reducción de armadura de sus drones pasa a la Mejora 2 [Drones de Combate] y duplica el ataque. Mejora 1 [Trinidad] reduce a la mitad el intervalo de producción de drones. Comparte mejoras con Calabaza Mecánica.
+- Hokaitrón: [Drones de Combate] ahora hace que los drones coloquen cerezas a medio cocer.
+- Calabaza Hipnótica Definitiva: [Móvil Perpetuo] garantiza carga mínima de nivel 2.
+- <BOSS> Carroza Escénica Suprema: Se añadieron varias habilidades nuevas.
 
-6. Ajustes de Equilibrio
-- Maceta Trébol, Trébol Patata y Calabaza Solar: Mejoras en sus valores y estadísticas.
-- Serie Tripitidoras Cañón: Se redujo su velocidad de ataque.
-- Nuez con Cubo, Calabaza con Cubo y Nuez Cascarrabias de Rugby: Aumento masivo de curación al usar sus respectivos objetos de hierro.
-- Trébol Magnético: Tras digerir objetos de hierro, ahora los convierte en recompensas que caen al suelo.
-- Seta Abisal y Seta de la Avaricia: Efectos rediseñados. Se eliminó la restricción de uso de Seta de la Avaricia en la dificultad Maldición de Odisea.
-- Tridente: Ahora aplica el efecto de ralentización por estado Húmedo.
-- Tridente Abisal Definitivo: Ahora puede morder como un tridente y potencia el debuff húmedo; el tridente gigante genera vórtices que atraen proyectiles.
-- Zombistein Tridente de Fortaleza: Ya no requiere tener menos de la mitad de vida para arrojar su tridente.
+6. Otras Optimizaciones
+- En [Evolución de Dioses] ahora puedes elegir ruta de enemigos y jefe, y las plantas tienen breve invencibilidad al revivir.
+- Tripitidora Pinchohierba recibe compensación de ataque en carriles de tierra.
+- En [Defensa Clásica: Evolución] ahora se pueden plantar nueces, calabazas y pinchohierbas en los caminos.
 
-7. Otras Optimizaciones
-- En el modo aleatorio, las oleadas ya no se activarán inmediatamente cuando la vida total de los zombis sea baja.
-- Se mejoraron las animaciones de expresiones faciales de varias plantas.
-- El plugin de reconocimiento del Pincel Mágico (MaLiang) ahora está alojado en el servidor, funcionando de manera independiente del dispositivo.
-- Se optimizó el ritmo de obtención de puntos y modificadores en el Modo Odisea Clásico.
-
-8. Corrección de Errores
-- Se corrigió un error donde el Sargento Aéreo (Supermetralladora Flotante) desaparecía al cambiar de escena.
-- Se corrigió un error donde la bonificación de puntos se aplicaba indebidamente en dificultad Maldición.
-- Se corrigieron errores conocidos adicionales y se optimizó la estabilidad general.
+7. Corrección de Errores
+- Se corrigió un error por el que el efecto póstumo de Patatapum de Racimo y Patatapum Picante no se activaba correctamente.
+- Se corrigió un error visual de los zombis vehículo al haber lag.
+- Se corrigió un error donde las cerezas explosivas enemigas golpeaban objetivos a través de obstáculos.
