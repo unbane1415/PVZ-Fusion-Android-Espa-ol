@@ -2720,7 +2720,7 @@
             "seedType": 1168,
             "name": "Sargento Guisante",
             "introduce": "<color=#3D1400>Frente a los zombis más locos y los compañeros más poderosos, el Sargento Guisante siente la presión de los desafíos constantes, y su temperamento se vuelve más explosivo. Sin embargo, cuando las plantas miran a la máquina disparando guisantes a gran velocidad, siempre se impresionan por su estética de violencia pura. Incluso la Guisantralladora ha decidido pedir su número de hoja.</color>",
-            "info": "Dispara ráfagas de guisantes.\n\n<color=#3D1400>Daño:</color> <color=red>20*6 cada 1,5s</color>\n<color=#3D1400>Especial:</color> <color=red>Tiene un 2% de probabilidad de disparar una ráfaga de guisantes cada disparo durante 5 segundos. Esta ráfaga de guisantes pueden variar entre: guisantes normales, guisantes congelados, guisantes hipnóticos y guisantes calientes.</color>",
+            "info": "Dispara ráfagas de guisantes.\n\n<color=#3D1400>Daño:</color> <color=red>20*6 cada 1,5s</color>\n<color=#3D1400>Especial:</color> <color=red>Tiene un 2% de probabilidad de disparar una ráfaga de guisantes cada disparo durante 5 segundos. Esta ráfaga de guisantes pueden variar entre: guisantes normales, guisantes congelados, guisantes hipnóticos y guisantes calientes.</color>\n<color=#3D1400>Fórmula de Fusión:</color> <color=red>Francoguisantes + lanzaguisantes</color>",
             "cost": "Costo: <color=red>600</color>   Recarga: <color=red>7,5 Segundos</color>\n<color=purple>Condición de Uso: Modo Odisea</color>"
         },
         {

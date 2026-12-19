@@ -6839,7 +6839,7 @@
   "诸神进化\n全新升级": "Los dioses: evolucionados\nRevolucionado",
   "你真的要重新开始吗\n在生存模式中或许可以先保存一下关卡": "¿Estás seguro de que quieres reiniciar?\nConsidera guardar primero si juegas en el modo Supervivencia.",
   "你真的要重新开始吗": "¿Estás seguro de que quieres reiniciar?",
-  "你真的要退出吗\n在生存模式中或许可以先保存一下关卡": "¿Estás seguro de que quieres dejar de fumar?\nConsidera guardar primero si juegas en el modo Supervivencia.",
+  "你真的要退出吗\n在生存模式中或许可以先保存一下关卡": "¿Estás seguro de que quieres dejar de jugar?\nConsidera guardar primero si juegas en el modo Supervivencia.",
   "普通植物": "Plantas Básicas",
   "简单旅行：在旅行模式中可直接选择究极植物，但通关后不会获得奖杯": "Habilite el modo Easy Odyssey (selecciona semillas de Odyssey,\n¡pero no obtendrás trofeos!)",
   "诸神点击移动模式": "Utilice el control de un solo clic\nEsquema para los dioses",
@@ -11936,5 +11936,13 @@
   "是否合成?": "¿Fusionar?",
   "是否合成？": "¿Fusionar?",
   "合成": "Fusionar",
-  "能量护盾": "Escudo de Energía"
+  "能量护盾": "Escudo de Energía",
+  "质变-定点轰炸": "Transmutación - Bombardeo Dirigido",
+  "菌脉相生": "Micelio Unido",
+  "质变-万磁王": "Transmutación - Magneto",
+  "质变-连环爆炸": "Transmutación - Explosión en Cadena",
+  "物换星移": "Desplazamiento Estelar",
+  "质变-微型核弹": "Transmutación - Micronuclear",
+  "以暴制暴": "Ojo por Ojo",
+  "涌潮之力": "Fuerza de Marea"
 }
