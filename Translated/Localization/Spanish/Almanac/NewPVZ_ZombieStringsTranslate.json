@@ -1,77 +1,196 @@
 {
   "zombies": [
     {
-      "path_id": 211252,
+      "path_id": 229235,
+      "orig_name": "伴舞僵尸",
+      "name": "Zombi de Coro",
+      "orig_desc": "跟随舞王同步舞步。舞王和伴舞都有机会戴上路障、铁桶或橄榄帽。",
+      "description": "Sigue los pasos del Zombi Bailón. Ambos pueden aparecer con cono, cubo o casco."
+    },
+    {
+      "path_id": 229236,
       "orig_name": "铁桶僵尸",
       "name": "Zombi Caracubo",
       "orig_desc": "铁桶可以承受大量伤害。",
       "description": "Su cubo de hierro resiste gran cantidad de daño."
     },
     {
-      "path_id": 211253,
+      "path_id": 229237,
+      "orig_name": "手持铁桶僵尸",
+      "name": "Zombi Portacubo",
+      "orig_desc": "被打掉手持的第一个铁桶后，会给3x3范围内的僵尸戴上铁桶",
+      "description": "Al perder el cubo que lleva en la mano, equipa cubos a los zombis en un área de 3×3."
+    },
+    {
+      "path_id": 229238,
+      "orig_name": "铁桶读报僵尸",
+      "name": "Caracubo Lector",
+      "orig_desc": "报纸和头上的铁桶各能承受1100点伤害。失去报纸后，他会停顿片刻，随后愤怒地加速前进。",
+      "description": "Su periódico y su cubo resisten 1100 de daño cada uno. Al perder el periódico se enfurece y acelera."
+    },
+    {
+      "path_id": 229239,
       "orig_name": "铁桶门僵尸",
       "name": "Zombi Portero Caracubo",
       "orig_desc": "铁门和铁桶可以承受大量伤害。",
       "description": "Su puerta metálica y su cubo resisten gran cantidad de daño."
     },
     {
-      "path_id": 211254,
+      "path_id": 229240,
+      "orig_name": "撑杆教练僵尸",
+      "name": "Zombi Entrenador",
+      "orig_desc": "出场时召唤一个撑杆僵尸，丢失报纸时召唤冠军撑杆僵尸\n本行的撑杆僵尸可以多跳一格，该效果不可叠加",
+      "description": "Al aparecer invoca un Zombi Atleta, y al perder el periódico invoca un Campeón. Los Atletas de su fila saltan 1 casilla más."
+    },
+    {
+      "path_id": 229241,
       "orig_name": "路障僵尸",
       "name": "Zombi Caracono",
       "orig_desc": "路障可以承受少量伤害。",
       "description": "Su cono resiste algo de daño adicional."
     },
     {
-      "path_id": 211255,
+      "path_id": 229242,
+      "orig_name": "手持路障僵尸",
+      "name": "Zombi Portacono",
+      "orig_desc": "被打掉手持的第一个路障后，会给3x3范围内的僵尸戴上路障",
+      "description": "Al perder el cono que lleva en la mano, equipa conos a los zombis en un área de 3×3."
+    },
+    {
+      "path_id": 229243,
+      "orig_name": "红衣舞王",
+      "name": "Zombi Bailón Rojo",
+      "orig_desc": "月步登场，召唤伴舞组成舞群，缺员后会再次召唤。",
+      "description": "Entra haciendo el moonwalk e invoca bailarines de coro; los repone cuando caen."
+    },
+    {
+      "path_id": 229244,
+      "orig_name": "黑衣舞王僵尸",
+      "name": "Zombi Jackson",
+      "orig_desc": "月步后召唤四只舞王撑杆僵尸，缺员时补召。它们各自行动。",
+      "description": "Tras el moonwalk invoca 4 Zombis Atletas Bailones independientes y los repone si caen."
+    },
+    {
+      "path_id": 229245,
       "orig_name": "旗帜僵尸",
       "name": "Zombi Abanderado",
       "orig_desc": "只在旗帜波登场，移速比普通僵尸快。",
       "description": "Solo aparece en oleadas con bandera y camina más rápido que un zombi normal."
     },
     {
-      "path_id": 211256,
+      "path_id": 229246,
+      "orig_name": "橄榄球僵尸",
+      "name": "Zombi Deportista",
+      "orig_desc": "橄榄帽可以承受大量伤害。",
+      "description": "Su casco absorbe gran cantidad de daño."
+    },
+    {
+      "path_id": 229247,
+      "orig_name": "黑色橄榄球僵尸",
+      "name": "Zombi Deportista Negro",
+      "orig_desc": "第一次死亡时会以半血复活",
+      "description": "La primera vez que muere revive con la mitad de su vida."
+    },
+    {
+      "path_id": 229248,
+      "orig_name": "黑旗帜橄榄球僵尸",
+      "name": "Abanderado Deportista Negro",
+      "orig_desc": "遇到前方第一株植物时翻滚一次，第一次死亡时会以半血复活。",
+      "description": "Rueda sobre la primera planta que encuentra y la primera vez que muere revive con media vida."
+    },
+    {
+      "path_id": 229249,
+      "orig_name": "旗帜橄榄球僵尸",
+      "name": "Abanderado Deportista",
+      "orig_desc": "遇到前方第一株植物时翻滚一次。",
+      "description": "Rueda sobre la primera planta que encuentra."
+    },
+    {
+      "path_id": 229250,
       "orig_name": "铁路障僵尸",
       "name": "Zombi Caracono de Hierro",
       "orig_desc": "铁路障可以承受大量伤害。",
       "description": "Su cono de hierro resiste gran cantidad de daño."
     },
     {
-      "path_id": 211257,
+      "path_id": 229251,
+      "orig_name": "手持铁路障僵尸",
+      "name": "Zombi Portacono de Hierro",
+      "orig_desc": "被打掉手持的第一个铁路障后，会给3x3范围内的僵尸戴上铁路障",
+      "description": "Al perder el cono de hierro que lleva en la mano, equipa conos de hierro en un área de 3×3."
+    },
+    {
+      "path_id": 229252,
       "orig_name": "读报僵尸",
       "name": "Zombi Lector",
       "orig_desc": "报纸可以承受少量伤害，报纸被打掉后，移动速度大幅增加。",
       "description": "Su periódico absorbe algo de daño; al perderlo, su velocidad aumenta drásticamente."
     },
     {
-      "path_id": 211258,
+      "path_id": 229253,
       "orig_name": "普通僵尸",
       "name": "Zombi",
       "orig_desc": "最普通的僵尸。",
       "description": "El zombi más común de todos."
     },
     {
-      "path_id": 211259,
+      "path_id": 229254,
       "orig_name": "撑杆跳僵尸",
       "name": "Zombi Atleta",
       "orig_desc": "可以跳过遇到的第一株植物，随后缓慢前行。",
       "description": "Salta la primera planta que encuentra y luego avanza lentamente."
     },
     {
-      "path_id": 211260,
+      "path_id": 229255,
+      "orig_name": "伴舞撑杆僵尸",
+      "name": "Bailarín de Respaldo",
+      "orig_desc": "能撑杆跳过遇到的第一株植物，落地后缓慢前进。",
+      "description": "Salta la primera planta que encuentra y luego avanza lentamente."
+    },
+    {
+      "path_id": 229256,
       "orig_name": "铁桶撑杆僵尸",
       "name": "Zombi Atleta Caracubo",
       "orig_desc": "可以跳过遇到的第一株植物，随后缓慢前行。",
       "description": "Salta la primera planta que encuentra y luego avanza lentamente."
     },
     {
-      "path_id": 211261,
+      "path_id": 229257,
+      "orig_name": "舞王撑杆僵尸",
+      "name": "Zombi Bailarín",
+      "orig_desc": "成功跳过植物后，在落点四周召唤四只伴舞撑杆僵尸。",
+      "description": "Tras saltar una planta, invoca 4 Zombis Atletas de Coro a su alrededor."
+    },
+    {
+      "path_id": 229258,
       "orig_name": "冠军撑杆僵尸",
       "name": "Zombi Atleta Olímpico",
       "orig_desc": "比普通撑杆跳得更远。",
       "description": "Salta mucho más lejos que un Zombi Atleta normal."
     },
     {
-      "path_id": 211262,
+      "path_id": 229259,
+      "orig_name": "盲盒僵尸",
+      "name": "Zombi Caracaja",
+      "orig_desc": "纸袋被击破时，原地变成本关的一种随机僵尸。变身后保留阵营，生命与防具为原来的20%至120%。",
+      "description": "Al romperse su bolsa se transforma en un zombi aleatorio del nivel con 20%–120% de vida y armadura."
+    },
+    {
+      "path_id": 229260,
+      "orig_name": "学者僵尸",
+      "name": "Zombi Becario",
+      "orig_desc": "丢失报纸后减伤50%一段时间，并回满血量",
+      "description": "Al perder el periódico obtiene 50% de reducción de daño temporal y recupera toda su vida."
+    },
+    {
+      "path_id": 229261,
+      "orig_name": "读报学者僵尸",
+      "name": "Zombi Becario Lector",
+      "orig_desc": "报纸耐久更低，更容易狂暴",
+      "description": "Su periódico es más frágil, por lo que entra en furia más rápido."
+    },
+    {
+      "path_id": 229262,
       "orig_name": "铁门僵尸",
       "name": "Zombi Portero",
       "orig_desc": "铁门可以承受大量伤害，但害怕溅射、穿透等伤害。",

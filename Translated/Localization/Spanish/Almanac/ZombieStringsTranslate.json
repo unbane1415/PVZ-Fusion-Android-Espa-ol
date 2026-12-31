@@ -805,6 +805,84 @@
       "info": "Invoca zombis apisonadores según la cantidad de plantas aplastadas.\n\n<color=#3D1400>Dureza: </color><color=red>1500</color>\n<color=#3D1400>Velocidad: </color><color=red>Rápida</color>\n<color=#3D1400>Especial: </color><color=red>Al tocar una planta, su cabeza se separa del cuerpo y aplasta a las plantas no voladoras en su casilla. Luego, según el número de plantas en esa casilla, genera esa misma cantidad de Zombis Apisonaflor (máx. 3); si hay 3 o más plantas, genera adicionalmente 1 Zombi Apisonaflor Picante; si hay 0 plantas, revive con salud completa</color>"
     },
     {
+      "theZombieType": 134,
+      "name": "Veyezombi Jinete Nuez de Delfín de Rugby",
+      "introduce": "<color=#3D1400>Un riguroso entrenamiento le otorgó un físico colosal, pero también una coronilla notablemente puntiaguda. Aunque él insiste en que reduce la resistencia al viento, los demás zombis concuerdan en que sencillamente no terminó de evolucionar al salir del mar.</color>",
+      "info": "Cruza el jardín de un lado a otro sembrando el caos y embistiendo las defensas; su juego de pies se vuelve aún más rápido cuando está en óptima condición física.\n\n<color=#3D1400>Daño de mordisco: </color><color=red>100</color>\n<color=#3D1400>Dureza: </color><color=red>3000 + 12000 (Blindaje Clase 1)</color>"
+    },
+    {
+      "theZombieType": 135,
+      "name": "Veyezombi Belisario Cereza",
+      "introduce": "<color=#3D1400>Cansados de ser pulverizados una y otra vez por el Belisario Cereza aliado, los zombis decidieron criar a su propio dios de la guerra. Aunque el resultado del laboratorio resultó algo inestable, fue un éxito rotundo: ¡se come literalmente todo lo que encuentra a su paso! Espera... ¿quién dejó abierta su jaula?!</color>",
+      "info": "Se fortalece y gana robustez continuamente conforme desgarra a las plantas en el frente.\n\n<color=#3D1400>Daño de mordisco: </color><color=red>50</color>\n<color=#3D1400>Daño de desgarro: </color><color=red>1000</color>\n<color=#3D1400>Dureza: </color><color=red>2200</color>"
+    },
+    {
+      "theZombieType": 136,
+      "name": "Zombi Atleta Caracubo",
+      "introduce": "<color=#3D1400>El Zombi Atleta Caracubo batió el récord mundial en los Juegos Zombis gracias a una pértiga más larga y resistente y un casco más profesional, logrando saltar incluso las Nueces Cáscara-rabias. Quizá en el futuro las nueces crezcan aún más alto, pero él seguirá buscando superar cada límite.</color>",
+      "info": "La pértiga larga de sus manos le permite saltar incluso muros altos.\n\n<color=#3D1400>Dureza: </color><color=red>720+1100<sup>[Tipo 1]</sup></color>\n<color=#3D1400>Velocidad: </color><color=red>Media; pasa a muy lenta tras saltar</color>\n<color=#3D1400>Características: </color><color=red>Salta la primera planta que encuentra (no es bloqueado por plantas altas) y luego pierde la pértiga</color>"
+    },
+    {
+      "theZombieType": 137,
+      "name": "Zombi Ala Delta",
+      "introduce": "<color=#3D1400>Le encanta su nuevo traje de vuelo: «Antes solo podía caminar, ¡ahora puedo volar libremente!». Aunque ya no lo detienen las plantas, sigue temiendo inexplicablemente a las plantas altas, sobre todo a los árboles.\n</color>",
+      "info": "Se ata alas rosas de tela para sobrevolar las plantas y ganar impulso hacia la casa.\n\n<color=#3D1400>Dureza:</color><color=red>200</color>\n<color=#3D1400>Velocidad:</color><color=red>Rápida (muy rápida en la 3.ª pasada)</color>\n<color=#3D1400>Rasgos:</color><color=red>Volador</color>\n<color=#3D1400>Especial:</color><color=red>En la 1.ª pasada llega hasta la columna 6 y en la 2.ª hasta la 5, luego se eleva y vuelve a picar desde la última columna. En la 3.ª pasada va directo a la casa mucho más rápido. El efecto de Trébolador lo hace remontar vuelo y repetir la pasada.</color>"
+    },
+    {
+      "theZombieType": 138,
+      "name": "Zombi Ala Delta Caracono",
+      "introduce": "<color=#3D1400>Cree que al volar importa más la seguridad que la velocidad, así que se puso un cono aerodinámico. Todavía no sabe si sirve para volar ni qué significa «aerodinámico».\n</color>",
+      "info": "Un Zombi Ala Delta con un cono en la cabeza.\n\n<color=#3D1400>Dureza:</color><color=red>200 + 370<sup>[Nivel 1]</sup></color>\n<color=#3D1400>Velocidad:</color><color=red>Rápida (muy rápida en la 3.ª pasada)</color>\n<color=#3D1400>Rasgos:</color><color=red>Volador</color>\n<color=#3D1400>Especial:</color><color=red>Posee las habilidades del Zombi Ala Delta.</color>"
+    },
+    {
+      "theZombieType": 139,
+      "name": "Zombi Ala Delta Caracubo",
+      "introduce": "<color=#3D1400>A diferencia de los demás, no tiene ni idea de cómo usar el ala delta: solo fue un zombi con mala suerte robando sábanas en un día de viento que tropezó con un cubo.\n</color>",
+      "info": "Un Zombi Ala Delta con un cubo metálico en la cabeza.\n\n<color=#3D1400>Dureza:</color><color=red>200 + 1100<sup>[Nivel 1]</sup></color>\n<color=#3D1400>Velocidad:</color><color=red>Rápida (muy rápida en la 3.ª pasada)</color>\n<color=#3D1400>Rasgos:</color><color=red>Volador</color>\n<color=#3D1400>Especial:</color><color=red>Posee las habilidades del Zombi Ala Delta.</color>"
+    },
+    {
+      "theZombieType": 140,
+      "name": "Zombi Avión de Transporte",
+      "introduce": "<color=#3D1400>Antes era un Zombi con Globo, pero se cansó de flotar atado a un hilo. Sacó su licencia de transporte aéreo y abrió su aerolínea. Aún no aprende a aterrizar, pero al menos trae paracaídas para sus pasajeros.\n</color>",
+      "info": "Transporta cuatro Zombis Paracaidistas hasta el centro del campo.\n\n<color=#3D1400>Dureza:</color><color=red>1350</color>\n<color=#3D1400>Velocidad:</color><color=red>Rápida</color>\n<color=#3D1400>Rasgos:</color><color=red>Volador</color>\n<color=#3D1400>Especial:</color><color=red>Solo aparece en tierra. Al cruzar el centro del mapa por primera vez lanza 4 Zombis Paracaidistas hacia atrás y luego regresa para marcharse.</color>"
+    },
+    {
+      "theZombieType": 141,
+      "name": "Zombi Paracaidista",
+      "introduce": "<color=#3D1400>Al igual que el puenting, el paracaidismo es un deporte lleno de valor y romance, sobre todo sin entrenamiento previo. Cuando se abre la compuerta saltan sin dudar; si el aterrizaje es seguro se verá después.\n</color>",
+      "info": "Zombi común lanzado en paracaídas desde el avión de transporte.\n\n<color=#3D1400>Dureza: <u>270</u> + ?<sup>[Nivel 1]</sup></color>\n<color=#3D1400>Velocidad:</color><color=red>Lenta</color>\n<color=#3D1400>Rasgos:</color><color=red>Volador (solo al descender)</color>\n<color=#3D1400>Especial:</color><color=red>Mientras cae, Trébolador puede volarlo al instante. Puede equipar:\n50% sin protección\n25% cono de 270\n15% cubo de 1100\n10% cono reforzado de 1470</color>"
+    },
+    {
+      "theZombieType": 142,
+      "name": "Zombi Dirigible Minero",
+      "introduce": "<color=#3D1400>Como es cada vez más difícil hallar minerales bajo tierra, los zombis buscan islas flotantes en el cielo. Aún no encuentran ninguna, pero sí un mineral muy flexible que grita como una planta al picarlo.\n</color>",
+      "info": "Vuela rápido sobre las defensas para golpear plantas con su pico.\n\n<color=#3D1400>Dureza:</color><color=red>1350</color>\n<color=#3D1400>Daño:</color><color=red>50 (no mordida)</color>\n<color=#3D1400>Velocidad:</color><color=red>Media-rápida (lenta al regresar)</color>\n<color=#3D1400>Rasgos:</color><color=red>Volador</color>\n<color=#3D1400>Especial:</color><color=red>Al toparse con una planta no baja, la golpea continuamente con su pico. Al llegar al extremo izquierdo da la vuelta a mitad de velocidad. Se estrella tras recibir 10 impactos de <color=#6E5500>Magnetocactus</color> o <color=#6E5500>Emperador Estelar</color>.</color>"
+    },
+    {
+      "theZombieType": 143,
+      "name": "Zombi All-Star Escalador",
+      "introduce": "<color=#3D1400>Fue el zombi que más rápido aprendió a usar la máquina de escaleras del gimnasio. Además, siempre recuerda llevarse su escalera portátil para no malgastar el equipo público.\n</color>",
+      "info": "Reutiliza su escalera portátil para abrir camino y avanzar junto a otros zombis.\n\n<color=#3D1400>Dureza:</color>\n<color=red><u>270</u> + 1400<sup>[Nivel 1]</sup> + 1100<sub>[Nivel 2]</sub></color>\n<color=#3D1400>Velocidad:</color><color=red>Media-rápida</color>\n<color=#3D1400>Especial:</color><color=red>Mientras lleva la escalera (protección nivel 2) puede trepar sobre plantas sólidas y recogerla después, arrastrando consigo a los zombis cercanos.</color>"
+    },
+    {
+      "theZombieType": 144,
+      "name": "Zombi All-Star Erudito",
+      "introduce": "<color=#3D1400>Parece haber aprendido muchísimo sobre deporte en ese libro, pero nadie se atreve a decirle que trata sobre aceitunas y no sobre fútbol americano.\n</color>",
+      "info": "Jugador de fútbol americano con un libro; al enfurecerse se vuelve salvaje.\n\n<color=#3D1400>Dureza:</color>\n<color=red><u>270</u> + 1400<sup>[Nivel 1]</sup> + 1100<sub>[Nivel 2]</sub></color>\n<color=#3D1400>Daño de mordida:</color><color=red>400</color>\n<color=#3D1400>Velocidad:</color><color=red>Media-rápida (muy rápida al perder el libro)</color>\n<color=#3D1400>Especial:</color><color=red>Mientras sostiene el libro, su cuerpo y casco son invencibles e inmunes al frío. Al perderlo se vuelve brevemente invencible y luego entra en furia: velocidad y ataque ×4.</color>\n<color=#3D1400>Debilidad:</color><color=red>Plantas Magnetoseta (roban su casco).</color>"
+    },
+    {
+      "theZombieType": 145,
+      "name": "Zombi Bólido Saltador",
+      "introduce": "<color=#3D1400>Fanático de las carreras, su máxima ambición es la adrenalina pura de la velocidad, sin importar dinero, vida o acabar vetado de por vida por la aseguradora.\n</color>",
+      "info": "Construye una rampa para lanzar su vehículo por encima de las plantas.\n\n<color=#3D1400>Dureza:</color><color=red>1350</color>\n<color=#3D1400>Velocidad:</color><color=red>Media (tras saltar)</color>\n<color=#3D1400>Rasgos:</color><color=red>Aplastamiento</color>\n<color=#3D1400>Especial:</color><color=red>Se detiene al entrar; dos mecánicos bajan y construyen una rampa delante. Tras ~7 s salta rápidamente 5,5 casillas ignorando plantas.</color>"
+    },
+    {
+      "theZombieType": 146,
+      "name": "Zombi Autobús Tridente",
+      "introduce": "<color=#3D1400>Nueva compañía de transporte dedicada a llevar zombis al frente de forma rápida y segura. No te fijes en las letras pintadas: debería decir «Zombie Bus», pero el pintor no distingue bien el alfabeto.\n</color>",
+      "info": "Avanza despacio aplastando plantas mientras el pasajero trasero lanza tridentes.\n\n<color=#3D1400>Dureza:</color><color=red>1350</color>\n<color=#3D1400>Velocidad:</color><color=red>Media</color>\n<color=#3D1400>Rasgos:</color><color=red>Aplastamiento</color>\n<color=#3D1400>Especial:</color><color=red>Cada 2 s lanza un <color=#800080>tridente</color> a la planta más cercana de su fila, priorizando <color=#6E5500>Súper Paraplanta</color> y <color=#6E5500>Paraplanta Esmeralda</color>, sin límite de alcance.</color>"
+    },
+    {
       "theZombieType": 200,
       "name": "Submarinón",
       "introduce": "<color=#3D1400>\"¡Un excelente buceador no solo debe saber bucear, sino también conducir un super submarino!\" declaró el Zombi Submarinón mientras aumentaba la potencia del submarino en una marcha.</color>",
@@ -1417,16 +1495,10 @@
       "info": "Desciende entre tormentas y relámpagos; la marea implacable de su tridente sumerge a cualquiera bajo las aguas.\n\n<color=#3D1400>Dureza: </color><color=red>90000</color>\n<color=#3D1400>Características: </color><color=red>Inmune a congelación, inmovilización y retroceso. Alterna entre invocar rayos celestes y descargar tempestades eléctricas</color>"
     },
     {
-      "theZombieType": 134,
-      "name": "Veyezombi Jinete Nuez de Delfín de Rugby",
-      "introduce": "<color=#3D1400>Un riguroso entrenamiento le otorgó un físico colosal, pero también una coronilla notablemente puntiaguda. Aunque él insiste en que reduce la resistencia al viento, los demás zombis concuerdan en que sencillamente no terminó de evolucionar al salir del mar.</color>",
-      "info": "Cruza el jardín de un lado a otro sembrando el caos y embistiendo las defensas; su juego de pies se vuelve aún más rápido cuando está en óptima condición física.\n\n<color=#3D1400>Daño de mordisco: </color><color=red>100</color>\n<color=#3D1400>Dureza: </color><color=red>3000 + 12000 (Blindaje Clase 1)</color>"
-    },
-    {
-      "theZombieType": 135,
-      "name": "Veyezombi Belisario Cereza",
-      "introduce": "<color=#3D1400>Cansados de ser pulverizados una y otra vez por el Belisario Cereza aliado, los zombis decidieron criar a su propio dios de la guerra. Aunque el resultado del laboratorio resultó algo inestable, fue un éxito rotundo: ¡se come literalmente todo lo que encuentra a su paso! Espera... ¿quién dejó abierta su jaula?!</color>",
-      "info": "Se fortalece y gana robustez continuamente conforme desgarra a las plantas en el frente.\n\n<color=#3D1400>Daño de mordisco: </color><color=red>50</color>\n<color=#3D1400>Daño de desgarro: </color><color=red>1000</color>\n<color=#3D1400>Dureza: </color><color=red>2200</color>"
+      "theZombieType": 340,
+      "name": "Carroza Escénica",
+      "introduce": "<color=#3D1400>El Zombi Bailón invirtió las regalías de su mercancía en desarrollar vehículos autónomos de alta tecnología para su gira. Aunque sus fans dudan de un coche que ni come cerebros ni lleva conductor, al menos funciona de maravilla como altavoz portátil.</color>",
+      "info": "Carroza de espectáculo autónoma sin conductor.\n\n<color=#3D1400>Dureza: </color><color=red>300000</color>\n<color=#3D1400>Velocidad: </color><color=red>Media-alta</color>\n<color=#3D1400>Rasgo: </color><color=red>Aplastamiento</color>\n<color=#3D1400>Características: </color><color=red>Inmune al retroceso, frío, congelación, inmovilización y cambio de fila. No activa podadoras ni provoca derrota. Con más de 1/3 de vida, al recibir un pinchazo recibe daño equivalente a 1/3 de su dureza</color>"
     },
     {
       "theZombieType": 400,
@@ -1441,16 +1513,16 @@
       "info": "Queda varado en tierra sin poder moverse, pero su humedad demuestra que sigue vivo.\n\n<color=#3D1400>Dureza: </color><color=red>600</color>\n<color=#3D1400>Velocidad: </color><color=red>Inmóvil</color>\n<color=#3D1400>Características: </color><color=red>Inmune al retroceso. Aplica estado Húmedo a las plantas en un radio de 1 casilla</color>"
     },
     {
-      "theZombieType": 136,
-      "name": "Zombi Atleta Caracubo",
-      "introduce": "<color=#3D1400>El Zombi Atleta Caracubo batió el récord mundial en los Juegos Zombis gracias a una pértiga más larga y resistente y un casco más profesional, logrando saltar incluso las Nueces Cáscara-rabias. Quizá en el futuro las nueces crezcan aún más alto, pero él seguirá buscando superar cada límite.</color>",
-      "info": "La pértiga larga de sus manos le permite saltar incluso muros altos.\n\n<color=#3D1400>Dureza: </color><color=red>720+1100<sup>[Tipo 1]</sup></color>\n<color=#3D1400>Velocidad: </color><color=red>Media; pasa a muy lenta tras saltar</color>\n<color=#3D1400>Características: </color><color=red>Salta la primera planta que encuentra (no es bloqueado por plantas altas) y luego pierde la pértiga</color>"
+      "theZombieType": 402,
+      "name": "Zombi Bailón",
+      "introduce": "<color=#3D1400>Su último disco «¡Wa-cerebro-ab-ab!» está arrasando en las listas del mundo zombi.\n</color>",
+      "info": "Cualquier parecido con humanos vivos o muertos es pura coincidencia.\n\n<color=#3D1400>Dureza:</color><color=red><u>720</u> + ?<sup>[Nivel 1]</sup></color>\n<color=#3D1400>Velocidad:</color><color=red>Rápida (lenta tras invocar)</color>\n<color=#3D1400>Especial:</color><color=red>Entra haciendo el moonwalk e invoca 4 Zombis de Coro a su alrededor. Repone los caídos tras 4 pasos de baile (no invoca mientras muerde). Puede aparecer con cono (370), cubo (1100) o casco (1400) según el avance del nivel.</color>\n<color=#3D1400>Puedes desactivar el foco de luz en Ajustes.</color>"
     },
     {
-      "theZombieType": 340,
-      "name": "Carroza Escénica",
-      "introduce": "<color=#3D1400>El Zombi Bailón invirtió las regalías de su mercancía en desarrollar vehículos autónomos de alta tecnología para su gira. Aunque sus fans dudan de un coche que ni come cerebros ni lleva conductor, al menos funciona de maravilla como altavoz portátil.</color>",
-      "info": "Carroza de espectáculo autónoma sin conductor.\n\n<color=#3D1400>Dureza: </color><color=red>300000</color>\n<color=#3D1400>Velocidad: </color><color=red>Media-alta</color>\n<color=#3D1400>Rasgo: </color><color=red>Aplastamiento</color>\n<color=#3D1400>Características: </color><color=red>Inmune al retroceso, frío, congelación, inmovilización y cambio de fila. No activa podadoras ni provoca derrota. Con más de 1/3 de vida, al recibir un pinchazo recibe daño equivalente a 1/3 de su dureza</color>"
+      "theZombieType": 403,
+      "name": "Zombi de Coro",
+      "introduce": "<color=#3D1400>Estudió danza seis años en la Academia de Artes «Muerd-lliard» de Nueva York Zombi y fue invitado al gran concurso de baile.\n</color>",
+      "info": "Cuando el Zombi Bailón marca el ritmo, cuatro de estos saltan a escena.\n\n<color=#3D1400>Dureza:</color><color=red><u>270</u> + ?<sup>[Nivel 1]</sup></color>\n<color=#3D1400>Velocidad:</color><color=red>Sincronizada con el Zombi Bailón</color>\n<color=#3D1400>Especial:</color><color=red>Puede aparecer con cono (370), cubo (1100) o casco (1400); la probabilidad aumenta cuanto más avanzado esté el nivel.</color>"
     }
   ]
 }

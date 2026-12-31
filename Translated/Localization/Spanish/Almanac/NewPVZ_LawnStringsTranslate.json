@@ -1,203 +1,616 @@
 {
   "plants": [
     {
-      "path_id": 211223,
+      "path_id": 229147,
+      "orig_name": "阳光大喷菇",
+      "name": "Humoseta Solar",
+      "orig_desc": "使附近的阳光价值提高30%，不过需要等一会才生效",
+      "description": "Aumenta un 30% el valor de los soles cercanos, aunque tarda un poco en activarse."
+    },
+    {
+      "path_id": 229148,
       "orig_name": "樱桃炸弹",
       "name": "Petacereza",
       "orig_desc": "种植后立即生效，对3x3范围内僵尸造成灰烬伤害",
       "description": "Se activa al instante tras plantarse e inflige daño de ceniza a los zombis en un área de 3×3."
     },
     {
-      "path_id": 211224,
+      "path_id": 229149,
       "orig_name": "樱桃大嘴花",
       "name": "Carnívora Carmesí",
       "orig_desc": "吃掉僵尸后，在前方一格释放樱桃爆炸效果",
       "description": "Tras devorar a un zombi, libera una explosión de cereza en la casilla frontal."
     },
     {
-      "path_id": 211225,
+      "path_id": 229150,
+      "orig_name": "樱桃大喷菇",
+      "name": "Seta Catalizadora",
+      "orig_desc": "攻击时立即摧毁僵尸手持的防具，并额外造成60点伤害\n登场时立即释放超级大喷对前方全体僵尸造成约1800伤害",
+      "description": "Al atacar destruye al instante escudos de mano e inflige +60 de daño.\nAl aparecer lanza un súper chorro que causa ~1800 de daño al frente."
+    },
+    {
+      "path_id": 229151,
+      "orig_name": "樱桃魅惑菇",
+      "name": "Hipnocereza",
+      "orig_desc": "被魅惑的僵尸每3秒在自身位置释放一次小樱桃爆炸\n该僵尸死亡时释放樱桃炸弹",
+      "description": "El zombi hipnotizado provoca una pequeña explosión de cereza cada 3 s.\nAl morir libera una explosión de Petacereza."
+    },
+    {
+      "path_id": 229152,
       "orig_name": "樱桃土豆雷",
       "name": "Patatapum de Racimo",
       "orig_desc": "种植后释放樱桃爆炸效果，随后在3x3范围内生成9个土豆雷",
       "description": "Al plantarse provoca una explosión de cereza y luego genera 9 Patatapums en un área de 3×3."
     },
     {
-      "path_id": 211226,
+      "path_id": 229153,
       "orig_name": "樱桃坚果",
       "name": "Explotonuez",
-      "orig_desc": "每损失1000点生命值，释放樱桃爆炸效果",
+      "orig_desc": "每损失1000点生命值，释放威力略低的樱桃爆炸效果",
       "description": "Cada vez que pierde 1000 de vida, libera una explosión de cereza."
     },
     {
-      "path_id": 211227,
+      "path_id": 229154,
+      "orig_name": "小樱桃",
+      "name": "Mini Cereza",
+      "orig_desc": "接触僵尸后释放范围较小的樱桃爆炸",
+      "description": "Al tocar a un zombi libera una pequeña explosión de cereza."
+    },
+    {
+      "path_id": 229155,
+      "orig_name": "樱桃胆小菇",
+      "name": "Miédica Explosiva",
+      "orig_desc": "每次攻击子弹伤害增加2，害怕时释放小樱桃爆炸，并重置子弹伤害",
+      "description": "Cada disparo aumenta su daño en +2. Al asustarse provoca una pequeña explosión de cereza y reinicia el daño."
+    },
+    {
+      "path_id": 229156,
       "orig_name": "樱桃射手",
       "name": "Lanzacerezas",
-      "orig_desc": "子弹击中僵尸后会爆炸，伤害由范围内僵尸均摊\n登场后立即发射3发威力600的爆炸樱桃子弹",
+      "orig_desc": "子弹击中僵尸后会爆炸，伤害由范围内僵尸均摊，最伤害低为20点\n登场后立即发射3发威力600的爆炸樱桃子弹",
       "description": "Sus proyectiles explotan al impactar y reparten el daño en área.\nAl aparecer, dispara al instante 3 proyectiles explosivos de cereza de 600 de daño."
     },
     {
-      "path_id": 211228,
+      "path_id": 229157,
       "orig_name": "大嘴花",
       "name": "Planta Carnívora",
       "orig_desc": "大嘴花可以吞下前方的僵尸",
       "description": "Puede tragar enteros a los zombis que tiene delante."
     },
     {
-      "path_id": 211229,
+      "path_id": 229158,
+      "orig_name": "大嘴胆小菇",
+      "name": "Carnívora Miédica",
+      "orig_desc": "害怕时吞噬范围内最多2只可吞僵尸，消化期间射击伤害x2。",
+      "description": "Al asustarse devora hasta 2 zombis cercanos. Mientras digiere, sus disparos infligen ×2 de daño."
+    },
+    {
+      "path_id": 229159,
+      "orig_name": "毁灭樱桃",
+      "name": "Cereza Negra",
+      "orig_desc": "爆炸会留下辐射区域，持续5秒\n辐射每秒造成300x剩余秒数的伤害",
+      "description": "Su explosión deja una zona de radiación durante 5 s.\nLa radiación inflige 300 × segundos restantes de daño por segundo."
+    },
+    {
+      "path_id": 229160,
+      "orig_name": "毁灭大嘴花",
+      "name": "Planta Maldívora",
+      "orig_desc": "成功吞咬后在前方一格释放威力略小的毁灭爆炸。",
+      "description": "Tras devorar a un zombi, libera una explosión atómica ligeramente más débil en la casilla frontal."
+    },
+    {
+      "path_id": 229161,
+      "orig_name": "毁灭大喷菇",
+      "name": "Humoseta Atómica",
+      "orig_desc": "蓄力达到1.5秒后可用鼠标点击喷射前方全部僵尸，对每个命中目标造成40至1800伤害。伤害随蓄力时间增加，最大蓄力30秒",
+      "description": "Tras cargar 1,5 s puedes pulsarla para atacar a todos los zombis delante (40 a 1800 de daño; carga máxima 30 s)."
+    },
+    {
+      "path_id": 229162,
+      "orig_name": "毁灭魅惑菇",
+      "name": "Hipnorruina",
+      "orig_desc": "魅惑的僵尸各项数值变为原来的3倍，死亡时释放毁灭爆炸",
+      "description": "Triplica (×3) las estadísticas del zombi hipnotizado; al morir libera una explosión atómica."
+    },
+    {
+      "path_id": 229163,
+      "orig_name": "毁灭土豆雷",
+      "name": "Petapapum",
+      "orig_desc": "接触到僵尸后释放毁灭爆炸，并分裂出两个需要等待出土的毁灭土豆雷",
+      "description": "Al tocar a un zombi libera una explosión atómica y se divide en dos Petapapums que deben armarse."
+    },
+    {
+      "path_id": 229164,
+      "orig_name": "毁灭坚果",
+      "name": "Petanuez",
+      "orig_desc": "每损失1000点生命值，释放威力略低的毁灭爆炸",
+      "description": "Cada vez que pierde 1000 de vida libera una explosión atómica ligeramente más débil."
+    },
+    {
+      "path_id": 229165,
+      "orig_name": "毁灭豌豆射手",
+      "name": "Petaguisantes",
+      "orig_desc": "子弹击中僵尸后会爆炸，伤害由范围内僵尸均摊，最伤害低为20点\n登场后立即发射1发威力1800的爆炸毁灭子弹",
+      "description": "Sus proyectiles explotan repartiendo el daño (mín. 20).\nAl aparecer dispara al instante 1 proyectil explosivo de 1800 de daño."
+    },
+    {
+      "path_id": 229166,
+      "orig_name": "毁灭小喷菇",
+      "name": "Petasetita",
+      "orig_desc": "接触僵尸后释放范围较小的毁灭爆炸",
+      "description": "Al tocar a un zombi libera una pequeña explosión atómica."
+    },
+    {
+      "path_id": 229167,
+      "orig_name": "毁灭胆小菇",
+      "name": "Miédica Atómica",
+      "orig_desc": "害怕时释放毁灭爆炸，并重置攻速",
+      "description": "Al asustarse libera una explosión atómica y reinicia su velocidad de ataque."
+    },
+    {
+      "path_id": 229168,
+      "orig_name": "毁灭菇",
+      "name": "Petaseta",
+      "orig_desc": "种植后立即生效，对5x5范围内僵尸造成灰烬伤害",
+      "description": "Se activa al instante tras plantarse e inflige daño de ceniza en un área de 5×5."
+    },
+    {
+      "path_id": 229169,
+      "orig_name": "毁灭向日葵",
+      "name": "Ruinasol",
+      "orig_desc": "每25秒从天空投下一枚毁灭阳光，落地后对半径1.5格内僵尸造成300伤害，并掉落25阳光",
+      "description": "Cada 25 s deja caer un sol atómico que inflige 300 de daño en radio 1,5 y suelta 25 soles."
+    },
+    {
+      "path_id": 229170,
+      "orig_name": "大嘴大喷菇",
+      "name": "Humoseta Carnívora",
+      "orig_desc": "穿透的同时不会伤害僵尸手持的防具，是读报学者的克星，还能像大嘴花一样吞噬靠近的僵尸",
+      "description": "Atraviesa sin dañar escudos de mano (ideal contra Zombis Becarios Lectores) y devora zombis cercanos."
+    },
+    {
+      "path_id": 229171,
+      "orig_name": "大喷菇",
+      "name": "Humoseta",
+      "orig_desc": "攻击前方4格内的所有僵尸，可以穿透手持的防具",
+      "description": "Ataca a todos los zombis en las 4 casillas frontales atravesando escudos de mano."
+    },
+    {
+      "path_id": 229172,
       "orig_name": "机枪射手",
       "name": "Guisantralladora",
       "orig_desc": "一轮射击可以发射4发豌豆",
       "description": "Dispara 4 guisantes en cada ráfaga."
     },
     {
-      "path_id": 211230,
+      "path_id": 229173,
+      "orig_name": "随机礼盒",
+      "name": "Caja Regalo",
+      "orig_desc": "打开后随机获得一株已解锁的基础植物。放在植物上时，随机抽取可以融合的材料。",
+      "description": "Al abrirse otorga una planta base desbloqueada al azar. Sobre una planta, extrae un material de fusión aleatorio."
+    },
+    {
+      "path_id": 229174,
+      "orig_name": "魅惑大嘴花",
+      "name": "Carnívora Hipnótica",
+      "orig_desc": "啃咬僵尸时可将其魅惑",
+      "description": "Al morder a un zombi puede hipnotizarlo."
+    },
+    {
+      "path_id": 229175,
+      "orig_name": "魅惑大喷菇",
+      "name": "Hipnobruma",
+      "orig_desc": "攻击可以魅惑生命值低于（本体血量45%+头戴式防具25%）的僵尸",
+      "description": "Sus ataques hipnotizan a zombis con vida inferior al (45% del cuerpo + 25% del casco)."
+    },
+    {
+      "path_id": 229176,
+      "orig_name": "魅惑土豆雷",
+      "name": "Patatapum Hipnótica",
+      "orig_desc": "爆炸时若僵尸血量低于1800则立即魅惑，否则造1800伤害。",
+      "description": "Al explotar hipnotiza al instante si el zombi tiene menos de 1800 de vida; si no, inflige 1800 de daño."
+    },
+    {
+      "path_id": 229177,
+      "orig_name": "魅惑坚果",
+      "name": "Hipnonuez",
+      "orig_desc": "被僵尸啃咬时，有概率魅惑该僵尸",
+      "description": "Al ser mordida por un zombi, tiene probabilidad de hipnotizarlo."
+    },
+    {
+      "path_id": 229178,
+      "orig_name": "魅惑豌豆射手",
+      "name": "Hipnoguisantes",
+      "orig_desc": "魅惑豌豆无视头戴式防具，可以直接魅惑生命值低于45%的小体型僵尸",
+      "description": "Los guisantes hipnóticos ignoran cascos e hipnotizan zombis pequeños con menos del 45% de vida."
+    },
+    {
+      "path_id": 229179,
+      "orig_name": "魅惑小蘑菇",
+      "name": "Hipnosetita",
+      "orig_desc": "魅惑僵尸后，将僵尸各项属性变为原来的1/3",
+      "description": "Tras hipnotizar a un zombi, reduce sus estadísticas a 1/3."
+    },
+    {
+      "path_id": 229180,
+      "orig_name": "魅惑菇",
+      "name": "Hipnoseta",
+      "orig_desc": "使一只僵尸为你而战",
+      "description": "Hace que un zombi luche a tu favor."
+    },
+    {
+      "path_id": 229181,
+      "orig_name": "寒冰樱桃",
+      "name": "Cereza Gélida",
+      "orig_desc": "将爆炸范围内血量低于1800的僵尸转化为300生命的樱桃冰雕。其余目标受到1800伤害并冻结4秒\n冰雕可阻挡敌方僵尸，破碎时冻结并伤害小范围内僵尸",
+      "description": "Convierte zombis con menos de 1800 de vida en estatuas de cereza helada (300 PV); el resto recibe 1800 y se congela 4 s."
+    },
+    {
+      "path_id": 229182,
+      "orig_name": "寒冰大嘴花",
+      "name": "Carnívora Gélida",
+      "orig_desc": "吃掉僵尸时冻结前方的僵尸",
+      "description": "Al devorar a un zombi congela a los zombis que tiene delante."
+    },
+    {
+      "path_id": 229183,
+      "orig_name": "寒冰毁灭菇",
+      "name": "Criogeniseta",
+      "orig_desc": "对全屏僵尸造成冰冻和大量伤害\n并暂缓波次倒计时15秒，每场战斗只能使用3次",
+      "description": "Congela e inflige gran daño a toda la pantalla.\nRetrasa la oleada 15 s (máx. 3 usos por combate)."
+    },
+    {
+      "path_id": 229184,
+      "orig_name": "寒冰大喷菇",
+      "name": "Humoseta Escarchada",
+      "orig_desc": "前方4格内有僵尸时持续喷射，每0.3秒对范围内所有僵尸造成4点伤害、减速并累加10点寒意\n寒意初始上限100，达到上限后冻结4秒并清空寒意，并提高150上限，最高可达2000",
+      "description": "Lanza un chorro continuo en 4 casillas: 4 de daño, ralentización y +10 de Frío cada 0,3 s.\nAl llenar el Frío congela 4 s y sube el límite (+150, máx. 2000)."
+    },
+    {
+      "path_id": 229185,
+      "orig_name": "寒冰魅惑菇",
+      "name": "Hipnopolar",
+      "orig_desc": "魅惑僵尸时释放寒冰菇效果，该魅惑僵尸啃食时附带减速效果，死亡时冻结小范围内的僵尸",
+      "description": "Al hipnotizar activa efecto de congelación; el zombi ralentiza al morder y congela cerca al morir."
+    },
+    {
+      "path_id": 229186,
+      "orig_name": "寒冰土豆雷",
+      "name": "Enfriapum",
+      "orig_desc": "爆炸时释放加强版寒冰菇效果：冻结时间延长至10秒",
+      "description": "Al explotar libera una congelación mejorada de 10 s."
+    },
+    {
+      "path_id": 229187,
+      "orig_name": "寒冰坚果",
+      "name": "Nuez Helada",
+      "orig_desc": "每损失1000点生命值，冻结小范围内的僵尸",
+      "description": "Cada vez que pierde 1000 de vida congela a los zombis cercanos."
+    },
+    {
+      "path_id": 229188,
+      "orig_name": "寒冰胆小菇",
+      "name": "Miédica Gélida",
+      "orig_desc": "害怕时冻结范围内的僵尸并重置攻速，首次害怕时改为冻结全屏",
+      "description": "Al asustarse congela a los zombis cercanos y reinicia su velocidad (la primera vez congela toda la pantalla)."
+    },
+    {
+      "path_id": 229189,
+      "orig_name": "寒冰菇",
+      "name": "Seta Congelada",
+      "orig_desc": "冻结并减速全屏的僵尸",
+      "description": "Congela y ralentiza a los zombis en toda la pantalla."
+    },
+    {
+      "path_id": 229190,
       "orig_name": "坚果保龄球",
       "name": "Nuez de Bolos",
       "orig_desc": "经典的保龄球，命中僵尸后会换行。",
       "description": "La clásica nuez de bolos; cambia de fila al golpear a un zombi."
     },
     {
-      "path_id": 211231,
+      "path_id": 229191,
       "orig_name": "爆炸坚果",
       "name": "Nuez Explosiva",
       "orig_desc": "命中僵尸后释放樱桃爆炸。",
       "description": "Libera una explosión de cereza al chocar contra un zombi."
     },
     {
-      "path_id": 211232,
+      "path_id": 229192,
       "orig_name": "坚果大嘴",
       "name": "Nuez Carnívora",
       "orig_desc": "咀嚼期间每秒恢复50生命值",
       "description": "Recupera 50 de vida por segundo mientras mastica."
     },
     {
-      "path_id": 211233,
+      "path_id": 229193,
+      "orig_name": "坚果大蘑菇",
+      "name": "Frutoseta",
+      "orig_desc": "被更多僵尸同时啃咬时，每个僵尸造成更低的伤害。",
+      "description": "Cuantos más zombis la muerden a la vez, menos daño inflige cada uno."
+    },
+    {
+      "path_id": 229194,
+      "orig_name": "胆小坚果",
+      "name": "Miédica Encascarada",
+      "orig_desc": "每秒回复1生命值，每回复一次，下一次回复量+1，最高80，害怕时重置回复量至1",
+      "description": "Recupera 1 PV/s y aumenta +1 por segundo (máx. 80); se reinicia a 1 al asustarse."
+    },
+    {
+      "path_id": 229195,
       "orig_name": "豌豆大嘴花",
       "name": "Lanzacabezas",
       "orig_desc": "可以远程啃咬僵尸，咀嚼期间会持续射击",
       "description": "Muerde zombis a distancia y dispara guisantes continuamente mientras mastica."
     },
     {
-      "path_id": 211234,
+      "path_id": 229196,
+      "orig_name": "豌豆大喷菇",
+      "name": "Aceleraseta",
+      "orig_desc": "攻击范围为一整行。命中僵尸不足4时，每少1只，每只僵尸多受5点伤害点",
+      "description": "Ataca toda la fila. Si golpea menos de 4 zombis, cada zombi faltante suma +5 de daño."
+    },
+    {
+      "path_id": 229197,
       "orig_name": "豌豆土豆雷",
       "name": "Lanzapatatas",
       "orig_desc": "僵尸距离越近射速越快",
       "description": "Cuanto más cerca está el zombi, mayor es su velocidad de disparo."
     },
     {
-      "path_id": 211235,
+      "path_id": 229198,
       "orig_name": "豌豆坚果",
       "name": "Guisantenuez",
       "orig_desc": "子弹击中僵尸后可停留在原地阻挡僵尸，子弹生命值300",
       "description": "Al impactar, sus proyectiles permanecen en el lugar bloqueando zombis (300 de vida)."
     },
     {
-      "path_id": 211236,
+      "path_id": 229199,
+      "orig_name": "豌豆小喷菇",
+      "name": "Guisantiseta",
+      "orig_desc": "向前发射豌豆，攻击同一行的僵尸。",
+      "description": "Dispara guisantes hacia delante en su misma fila."
+    },
+    {
+      "path_id": 229200,
+      "orig_name": "豌豆胆小菇",
+      "name": "Seta disparadora",
+      "orig_desc": "攻速比胆小菇更快",
+      "description": "Ataca más rápido que Seta Miédica."
+    },
+    {
+      "path_id": 229201,
       "orig_name": "豌豆向日葵",
       "name": "Lanzasoles",
       "orig_desc": "发射的子弹命中僵尸后掉落1点阳光",
       "description": "Cada proyectil que impacta a un zombi genera 1 de sol."
     },
     {
-      "path_id": 211237,
+      "path_id": 229202,
       "orig_name": "豌豆射手",
       "name": "Lanzaguisantes",
       "orig_desc": "向前发射豌豆，攻击同一行的僵尸。",
       "description": "Dispara guisantes hacia delante para atacar a los zombis de su fila."
     },
     {
-      "path_id": 211238,
+      "path_id": 229203,
       "orig_name": "土豆大嘴花",
       "name": "Tragarraíz",
       "orig_desc": "种植时返还50阳光，吞咽后在前方1格处生成土豆雷",
       "description": "Devuelve 50 de sol al plantarse y genera un Patatapum 1 casilla delante tras tragar."
     },
     {
-      "path_id": 211239,
+      "path_id": 229204,
+      "orig_name": "土豆雷大喷菇",
+      "name": "Humoseta Patatapum",
+      "orig_desc": "攻击会在最左命中目标处额外引爆1倍攻击力的土豆爆炸\n死亡时在原地释放土豆爆炸",
+      "description": "Provoca una explosión de patata (1× ataque) sobre el objetivo más cercano.\nAl morir explota en el sitio."
+    },
+    {
+      "path_id": 229205,
       "orig_name": "土豆地雷",
       "name": "Patatapum",
       "orig_desc": "种植后等待15秒后工作，可以炸死靠近的僵尸",
       "description": "Tarda 15 s en armarse tras plantarse y explota al contacto con zombis cercanos."
     },
     {
-      "path_id": 211240,
+      "path_id": 229206,
       "orig_name": "土豆坚果",
       "name": "Patatanuez",
       "orig_desc": "每损失1000生命值，在本格释放土豆爆炸",
       "description": "Cada vez que pierde 1000 de vida, libera una explosión de Patatapum en su casilla."
     },
     {
-      "path_id": 211241,
+      "path_id": 229207,
+      "orig_name": "土豆小喷菇",
+      "name": "Papitaseta",
+      "orig_desc": "每20秒在前后共3格内繁殖一次，最多繁殖2次，死亡后自爆，释放土豆雷爆炸",
+      "description": "Cada 20 s se reproduce en un rango de 3 casillas (máx. 2 veces). Al morir detona como Patatapum."
+    },
+    {
+      "path_id": 229208,
+      "orig_name": "土豆胆小菇",
+      "name": "Miédicapum",
+      "orig_desc": "距离越近攻速越快，与胆小菇自己的攻速乘算，死亡时释放土豆爆炸",
+      "description": "Cuanto más cerca está el zombi, más rápido ataca (se multiplica con su bono). Al morir explota como Patatapum."
+    },
+    {
+      "path_id": 229209,
+      "orig_name": "小喷大嘴花",
+      "name": "Carnívora Desesporada",
+      "orig_desc": "检测到前方僵尸时往前跳跃并啃咬僵尸",
+      "description": "Al detectar zombis delante salta hacia ellos para morderlos."
+    },
+    {
+      "path_id": 229210,
+      "orig_name": "坚果小蘑菇",
+      "name": "Nuecita",
+      "orig_desc": "血量略低的坚果墙",
+      "description": "Una Nuez con algo menos de vida."
+    },
+    {
+      "path_id": 229211,
+      "orig_name": "小喷菇",
+      "name": "Seta Desesporada",
+      "orig_desc": "免费的，不要钱",
+      "description": "Es gratis, no cuesta nada."
+    },
+    {
+      "path_id": 229212,
       "orig_name": "双发射手",
       "name": "Repetidora",
       "orig_desc": "一轮射击可以发射2发豌豆",
       "description": "Dispara 2 guisantes en cada ráfaga."
     },
     {
-      "path_id": 211242,
+      "path_id": 229213,
+      "orig_name": "胆大菇",
+      "name": "Seta Valiente",
+      "orig_desc": "攻击范围为一整行。命中僵尸不足4时，每少1只，每只僵尸多受5点伤害\n4格内有僵尸时改为快速发射对单孢子",
+      "description": "Ataca toda la fila (+5 daño por cada zombi menos de 4).\nSi hay zombis a 4 casillas, dispara esporas rápidas a un objetivo."
+    },
+    {
+      "path_id": 229214,
+      "orig_name": "魅惑胆小菇",
+      "name": "Miédica Onírica",
+      "orig_desc": "魅惑胆小无视头戴式防具，可以直接魅惑生命值低于45%的小体型僵尸",
+      "description": "Ignora cascos e hipnotiza directamente zombis pequeños con menos del 45% de vida."
+    },
+    {
+      "path_id": 229215,
+      "orig_name": "胆小菇",
+      "name": "Seta Miédica",
+      "orig_desc": "每次攻击获得一定的攻速加成，附近有僵尸时会害怕，并重置攻速",
+      "description": "Cada disparo aumenta su velocidad de ataque; al asustarse se esconde y la reinicia."
+    },
+    {
+      "path_id": 229216,
+      "orig_name": "寒冰小蘑菇",
+      "name": "Seta Congeladita",
+      "orig_desc": "接触后冻结僵尸",
+      "description": "Congela al zombi al entrar en contacto."
+    },
+    {
+      "path_id": 229217,
+      "orig_name": "寒冰射手",
+      "name": "Hielaguisantes",
+      "orig_desc": "登场发射大冰锥，冻结范围内敌人\n随后每10发子弹，发射1次冰锥，冻结目标",
+      "description": "Al aparecer lanza un gran carámbano que congela en área.\nCada 10 disparos vuelve a lanzar un carámbano congelante."
+    },
+    {
+      "path_id": 229218,
+      "orig_name": "扩散大喷菇",
+      "name": "Humoseta Expansiva",
+      "orig_desc": "将大喷菇种在普通小喷菇上，根据小喷菇数量，往前额外生成小喷菇",
+      "description": "Plántala sobre Setas Desesporadas para generar copias adicionales hacia delante según la cantidad."
+    },
+    {
+      "path_id": 229219,
+      "orig_name": "扩散胆小菇",
+      "name": "Miédica Expansiva",
+      "orig_desc": "将胆小菇种在普通小喷菇上，根据小喷菇数量，往周围额外生成小喷菇",
+      "description": "Plántala sobre Setas Desesporadas para generar copias adicionales alrededor según la cantidad."
+    },
+    {
+      "path_id": 229220,
       "orig_name": "阳光炸弹",
       "name": "Bomba Solar",
       "orig_desc": "爆炸每伤到一只僵尸掉落25阳光，炸死则50阳光。单次最多掉落 600 阳光。",
       "description": "Suelta 25 de sol por cada zombi dañado en la explosión, o 50 si muere (máx. 600 de sol)."
     },
     {
-      "path_id": 211243,
+      "path_id": 229221,
       "orig_name": "阳光大嘴花",
       "name": "Carnívora Solar",
       "orig_desc": "咀嚼期间获得2倍阳光产量",
       "description": "Duplica su producción de sol mientras mastica."
     },
     {
-      "path_id": 211244,
+      "path_id": 229222,
+      "orig_name": "阳光魅惑菇",
+      "name": "Refractaseta",
+      "orig_desc": "魅惑僵尸后立即掉落50阳光，随后该僵尸每5秒掉落10点阳光",
+      "description": "Al hipnotizar suelta 50 soles al instante; luego el zombi suelta 10 soles cada 5 s."
+    },
+    {
+      "path_id": 229223,
+      "orig_name": "阳光寒冰菇",
+      "name": "Seta Aurora",
+      "orig_desc": "每冻结1只僵尸掉落15点阳光，若目标已寒冷改为25点，已冻结优先改为50点，单次掉落总值最多600。",
+      "description": "Suelta 15 soles por zombi congelado (25 si estaba en Frío, 50 si ya estaba congelado; máx. 600)."
+    },
+    {
+      "path_id": 229224,
       "orig_name": "阳光土豆雷",
       "name": "Mina Solar",
       "orig_desc": "爆炸后掉落100阳光",
       "description": "Suelta 100 de sol tras explotar."
     },
     {
-      "path_id": 211245,
+      "path_id": 229225,
       "orig_name": "阳光坚果",
       "name": "Nuez Solar",
       "orig_desc": "每损失500生命值，掉落25阳光",
       "description": "Suelta 25 de sol cada vez que pierde 500 de vida."
     },
     {
-      "path_id": 211246,
+      "path_id": 229226,
+      "orig_name": "阳光胆小菇",
+      "name": "Miédica Solar",
+      "orig_desc": "产阳光的速度会越来越快，但害怕时会重置速度",
+      "description": "Produce soles cada vez más rápido, pero reinicia la velocidad al asustarse."
+    },
+    {
+      "path_id": 229227,
+      "orig_name": "阳光菇",
+      "name": "Seta Solar",
+      "orig_desc": "种植120秒后可以长大并获得更多产量",
+      "description": "Tras 120 s plantada crece y produce más soles."
+    },
+    {
+      "path_id": 229228,
       "orig_name": "向日葵",
       "name": "Girasol",
       "orig_desc": "定期生产阳光，为种植和融合提供资源。",
       "description": "Produce soles periódicamente para plantar y fusionar."
     },
     {
-      "path_id": 211247,
+      "path_id": 229229,
       "orig_name": "超级大嘴花",
       "name": "Cephazilla",
       "orig_desc": "啃咬前方僵尸造成100伤害并回复100生命，随后吐出一枚造成40伤害的子弹。每40秒获得一次吞噬次数",
       "description": "Muerde al zombi frontal infligiendo 100 de daño, recupera 100 de vida y escupe un proyectil de 40 de daño. Gana 1 carga de devoración cada 40 s."
     },
     {
-      "path_id": 211248,
+      "path_id": 229230,
+      "orig_name": "超级大喷菇",
+      "name": "Criordyseta",
+      "orig_desc": "有目标时持续向前喷出冰蓝孢子，穿透前方整行。每 0.3 秒对同行每只命中的僵尸造成 8 点伤害并累积 10 点寒意",
+      "description": "Lanza esporas heladas continuas por toda la fila: 8 de daño y +10 de Frío cada 0,3 s."
+    },
+    {
+      "path_id": 229231,
       "orig_name": "超级机枪射手",
       "name": "Sargento Guisante",
       "orig_desc": "一轮射击可以发射6发豌豆\n通关支线-机枪超进化后，每次射击有1%概率触发大招，立即发射大量豌豆",
       "description": "Dispara 6 guisantes por ráfaga.\nTras completar Secundaria: Súper Evolución de Ametralladora, cada disparo tiene un 1% de probabilidad de activar su definitiva."
     },
     {
-      "path_id": 211249,
+      "path_id": 229232,
       "orig_name": "高坚果",
       "name": "Nuez Alta",
       "orig_desc": "拥有更高的生命值，能够阻挡撑杆僵尸的跳跃。",
       "description": "Posee mucha más vida y bloquea el salto de los Zombis Atleta."
     },
     {
-      "path_id": 211250,
+      "path_id": 229233,
       "orig_name": "双子向日葵",
       "name": "Birasol",
       "orig_desc": "产量是普通向日葵的两倍",
       "description": "Produce el doble de sol que un Girasol normal."
     },
     {
-      "path_id": 211251,
+      "path_id": 229234,
       "orig_name": "坚果墙",
       "name": "Nuez",
       "orig_desc": "用较高的生命值拖住僵尸",

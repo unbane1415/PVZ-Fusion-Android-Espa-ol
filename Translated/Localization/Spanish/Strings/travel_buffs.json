@@ -38,7 +38,7 @@
     },
     "9": {
       "name": "Combustión Total",
-      "desc": "Los guisantes de fuego infligen estado pirogénico. La bonificación de daño pirogénico +100%"
+      "desc": "La bonificación de daño del estado de Sobrecalentamiento aumenta +100% y puede ser aplicado por proyectiles de guisantes de fuego"
     },
     "10": {
       "name": "Esquirlas de Hielo",
@@ -106,11 +106,11 @@
     },
     "26": {
       "name": "Campo Magnético",
-      "desc": "<nobr>• Desbloquea <color=red>Reina Magnetoseta</color></nobr>\n◆<color=red>Rey Magnetoseta</color>：El radio de atracción de objetos metálicos se duplica\n◆<color=red>Reina Magnetoseta</color>：El tiempo de producción de objetos metálicos se reduce a la mitad"
+      "desc": "<nobr>• Desbloquea <color=red>Magnetoseta Dyson</color></nobr>\n◆<color=red>Magnetoseta Tesla</color>：El radio de atracción de objetos metálicos se duplica\n◆<color=red>Magnetoseta Dyson</color>：El tiempo de producción de objetos metálicos se reduce a la mitad"
     },
     "27": {
       "name": "Frenesí Magnético",
-      "desc": "◆<color=red>Rey Magnetoseta</color>：Puede atraer 3 objetos metálicos a la vez, el daño por radiación a All-Star Negro y All-Star Tridente ×3\n◆<color=red>Reina Magnetoseta</color>：La curación a plantas magnéticas ×3, y aumenta el límite de producción de objetos metálicos"
+      "desc": "◆<color=red>Magnetoseta Tesla</color>：Puede atraer 3 objetos metálicos a la vez, el daño por radiación a All-Star Negro y All-Star Tridente ×3\n◆<color=red>Magnetoseta Dyson</color>：La curación a plantas magnéticas ×3, y aumenta el límite de producción de objetos metálicos"
     },
     "28": {
       "name": "Reciclaje Garantizado",
@@ -266,7 +266,7 @@
     },
     "1016": {
       "name": "Títeres de Guerra",
-      "desc": "Los zombis hipnotizados obtienen un aumento de ataque del 500% y una reducción de daño del 80%"
+      "desc": "Los zombis hipnotizados obtienen un +400% de daño de mordisco y un 80% de reducción de daño"
     },
     "1017": {
       "name": "Lluvia de Meteoros",
@@ -342,23 +342,23 @@
     },
     "3000": {
       "name": "Pacto de Piedra y Fuego",
-      "desc": "<color=#800080>【Explosión Pirogénica】</color>：\nCuando <color=red>Patatapum Obsidiana</color> pisa fuego obsidiana genera una erupción que inflige daño devastador en área; aumenta el daño de plantas de fuego y daño pirogénico"
+      "desc": "<color=#800080>【Soy Leyenda】</color>：\nCuando <color=red>Cerezilla</color> y <color=red>Nuez Obsidiana</color> están en el campo a la vez: la primera no tiene límite de vida y la segunda obtiene +90% de reducción de daño adicional\n<color=red>Bodriozilla y Patatapum Obsidiana</color> comparten estos efectos"
     },
     "3001": {
       "name": "Convergencia Estelar",
-      "desc": "<color=#800080>【Convergencia Estelar】</color>：\nCuando <color=red>Emperador Estelar</color> y <color=red>Mecaniseta</color> están en el campo, los proyectiles de estrella atraen minimisiles formando un enjambre giratorio que ataca a los zombis cercanos"
+      "desc": "<color=#800080>【Estrella y Dios Unidos】</color>：\nCuando hay al menos 6 <color=red>Emperador Estelar</color> y 6 <color=red>Heliocultor</color> en el campo: los proyectiles del primero brillan dorados como los del segundo; los soles invocados por el segundo permanecen para siempre; y ambos invocan juntos meteoros solares"
     },
     "3002": {
       "name": "Fuego Total",
-      "desc": "<color=#800080>【Fuego Unificado】</color>：\n<color=red>Apisonantorcha Infernal</color> y <color=red>Melón Ígneo</color> coordinan sus ataques; los melones absorben fuego aumentando su daño y área, prendiendo fuego a todos los zombis en pantalla"
+      "desc": "<color=#800080>【Fuego a Discreción】</color>：\nAl atacar <color=red>Cerezantralladora Explosiva</color>, las filas superior e inferior disparan proyectiles de cereza explosiva en coordinación; las llamas de chile de <color=red>Apisonantorcha Infernal</color> adquieren explosión de cereza; y estos proyectiles potencian las llamas según su cantidad"
     },
     "3003": {
       "name": "Rayo Fusionado",
-      "desc": "<color=#800080>【Pulso Magnético】</color>：\n<color=red>Magnetonuez Suprema</color> y <color=red>Nova Noble</color> generan resonancia electromagnética, liberando pulsos periódicos que paralizan maquinaria zombi e infligen daño eléctrico"
+      "desc": "<color=#800080>【Amuleto Astral】</color>：\nCuando hay al menos 6 <color=red>Emperador Estelar</color> y 6 <color=red>Lunacultor</color> en el campo: los proyectiles del primero dañan adicionalmente al zombi con mayor dureza; cada Lunacultor otorga nivel 5 de iluminación global y sus lunas invocadas permanecen para siempre"
     },
     "3004": {
       "name": "Colapso Cósmico",
-      "desc": "<color=#800080>【Colapso Cósmico】</color>：\nLos proyectiles de nebulosa de <color=red>Melonpulta Subzero</color> infligen daño x6 y crean distorsiones de agujero negro; <color=red>Astromaíz II</color> siempre lanza agujeros negros supremos; al colapsar detonan las distorsiones para aumentar su daño"
+      "desc": "<color=#800080>【Nova Silenciosa】</color>：\nEl daño de los melones nebulosa de <color=red>Melonpulta Subzero</color> se multiplica ×6 y genera distorsiones de agujero negro de igual daño. <color=red>Astromaíz II</color> siempre lanza agujeros negros supremos que al colapsar detonan todas las distorsiones sumando sus daños"
     },
     "3005": {
       "name": "Sinfonía de Fuego",
@@ -386,39 +386,39 @@
     },
     "4000": {
       "name": "Guardián Abismal",
-      "desc": "Invoca un Ministein Abismal para luchar por ti (reemplaza a tu mascota actual). Su martillo daña tanto a las plantas como a los zombis cercanos, otorgando reducción de daño a las plantas afectadas e inflige mayor daño a los zombis según el PS de las plantas cercanas. Los efectos del martillo se mejoran con el nivel."
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4001": {
       "name": "Carga Letal",
-      "desc": "Invoca un Lethal-Star Junior para luchar por ti (reemplaza a tu mascota actual). Cada 3 segundos, se mueve hacia la planta con el porcentaje de PS más bajo y carga hacia adelante, curando las plantas cercanas y aumentando el daño recibido a los zombies. Los efectos de la carga se mejoran con el nivel."
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4002": {
       "name": "Princesa del Hielo",
-      "desc": "Invoca una Princesa Permafrost para que luche por ti (reemplaza a tu mascota actual). Ella apunta al carril con mayor PS y dispara proyectiles de hielo; el daño aumenta según la cantidad de zombis helados/congelados. Si la minijefe Reina Permafrost está presente, obtiene perforación infinita y experiencia extra. El daño de los proyectiles se mejora con el nivel"
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4003": {
       "name": "Caos de Circo",
-      "desc": "Invoca una Payasita Zorpresa para que luche por ti (reemplaza a tu mascota actual). Cada 15 segundos, ella realiza un ataque aleatorio: invoca Payazombis hipnotizados de alto nivel en cada carril o arroja explosivos (en toda su fila o global). El daño de las explosiónes mejora con el nivel"
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4004": {
       "name": "Furia de Poseidón",
-      "desc": "Invoca un Mini Pozeidón para que luche por ti (reemplaza a tu mascota actual). Cada 5 segundos, lanza su tridente, que perfora y daña zombis con explosiones. Si el minijefe Pozeidón está presente, lanza 4 tridentes cada 10 segundos en su lugar"
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4005": {
       "name": "Jinete en Ciernes",
-      "desc": "Invoca un Discípulo del Apocalipsis para que luche por ti (reemplaza a tu mascota actual). Dispara rápidamente pequeños guisantes ferreos. Cada 20 segundos, invoca una fila de mini-caballos para embestir a los zombis. Si el minijefe Jinete del Apocalipsis está presente, el tiempo necesario para invocar a los caballos se reduce a la mitad."
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4006": {
       "name": "Arca Aviar",
-      "desc": "Invoca un Bote del Huevito (y Zombidito) para que luche por ti (reemplaza a tu mascota actual). Cada 10 segundos, convertirá a un número determinado de zombis en Jinetes Avícolas o Avícolas Marinos. Si el minijefe Arca del Patito (y Zombidito) están presentes, el límite máximo de conversiones se duplica."
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4007": {
       "name": "Escuadrón Beta",
-      "desc": "Invoca un Aereobot Beta para que luche por ti (reemplaza a tu mascota actual). Aumenta el daño de bombas de las plantas. Dispara proyectiles cada 1,5 segundos, lanzando 3 por fila. Si el minijefe Aereobot Kírov está presente, su velocidad de ataque se duplica."
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "4008": {
       "name": "Mini Profesor Z",
-      "desc": "Invoca un Mini Profesor Z para luchar por ti (reemplaza a tu mascota actual). Aumenta el daño de explosión de cereza de las plantas. Al recibir una explosión de cereza, se enfurece durante 6 s: hipnotiza inmediatamente a 10 zombis y hace que Cerezantralladora Explosiva dispare ráfagas masivas, hipnotizando a 10 zombis que salgan del campo. Solo se puede activar un modificador de esta serie."
+      "desc": "En la interfaz [Despliegue de Líderes] a la derecha del menú de pausa, puedes usar puntos para contratar un Mini Líder que luche contigo; el primero tiene un descuento de 5000 puntos.\n※ El nivel de cada Mini Líder es independiente y solo puede desplegarse uno a la vez; para cambiarlo, guarda y vuelve a entrar al nivel."
     },
     "5000": {
       "name": "Cazador de Jefes",
@@ -494,7 +494,7 @@
     },
     "7002": {
       "name": "Evolución SP: Fénix Ígneo",
-      "desc": "<color=red>【Evolución SP】</color>:\nDesbloquea <color=red>Tripitidora Fénix Definitiva</color>: Tripitidora Fénix + Jalapeño\nDesbloquea <color=red>Tripitidora Fénix definitiva</color>\nHereda la fórmula de conversión original"
+      "desc": "<color=#800080>【Evolución SP】</color>：\n<nobr>Desbloquea <color=red>Tripitidora Fénix Definitiva</color>\nTripitidora Fénix + Jalapeño</nobr>\n<nobr>Desbloquea <color=red>Dron Fénix Definitiva</color></nobr>\nHereda la fórmula de conversión original"
     },
     "7003": {
       "name": "Evolución SP: Desesporadas de Élite",
@@ -1052,7 +1052,7 @@
     },
     "14": {
       "name": "Cristal Cuádruple",
-      "desc": "◆<nobr><color=red>Mazorcañón Cristalino</color></nobr>：El daño de explosión del punto central del cañón principal x4\n◆<nobr><color=red>Melortero Cristalino</color></nobr>：Comparte el efecto anterior"
+      "desc": "◆<nobr><color=red>Mazorcañón Cristalino</color></nobr>：El daño del cañón principal y su daño adicional sin objetivo de fusión ×4\n◆<nobr><color=red>Melortero Cristalino</color></nobr>：Daño de proyectiles ×4 y la ralentización de subproyectiles se duplica"
     },
     "15": {
       "name": "Carga Rápida",
@@ -1084,7 +1084,7 @@
     },
     "22": {
       "name": "Excedente Solar",
-      "desc": "◆<nobr><color=red>Heliocultor</color></nobr>：Al disparar proyectiles, consume 1/200 del sol excedente sobre 15000, aumentando el daño 20 veces la cantidad de sol consumido\n◆<nobr><color=red>Lunacultor</color></nobr>：La bonificación de daño por nivel de iluminación recibida por proyectiles ×3"
+      "desc": "◆<nobr><color=red>Heliocultor</color></nobr>：Al disparar, consume 1/200 del sol excedente sobre 15000 y aumenta el daño en 20 veces el sol consumido\n◆<nobr><color=red>Lunacultor</color></nobr>：La bonificación de daño por nivel de iluminación ya no se limita a los primeros 5 niveles"
     },
     "23": {
       "name": "Sol Ardiente",
@@ -1108,11 +1108,11 @@
     },
     "28": {
       "name": "Codicia Dorada",
-      "desc": "◆<nobr><color=red>Alga Midas</color></nobr>：Por cada 1000 puntos poseídos, la velocidad aumenta un 1%\n◆<nobr><color=red>Alga Glotona de Caja Definitiva</color></nobr>：Comparte el efecto anterior"
+      "desc": "◆<nobr><color=red>Alga Midas</color></nobr>：Por cada 1000 puntos poseídos, la velocidad aumenta un 1%\n◆<nobr><color=red>Alga Midas en Caja Definitiva</color></nobr>：Comparte el efecto anterior"
     },
     "29": {
       "name": "Sorpresa en la Caja",
-      "desc": "◆<nobr><color=red>Alga Glotona Definitiva</color></nobr>：Su carta tiene probabilidad de aparecer al plantar Caja Sorpresa o Imitadora\n◆<nobr><color=red>Alga Glotona de Caja Definitiva</color></nobr>：Su carta tiene probabilidad de aparecer al plantar Caja Misteriosa de Zombis\n◆Los puntos obtenidos al derrotar zombis en estado de recompensa se duplican"
+      "desc": "◆<nobr><color=red>Alga Midas</color></nobr>：Su carta tiene probabilidad de aparecer al plantar Regalo Planta o Imitadora\n◆<nobr><color=red>Alga Midas en Caja Definitiva</color></nobr>：Su carta tiene probabilidad de aparecer al plantar Caja Misteriosa de Zombis\n◆Los puntos obtenidos al derrotar zombis en Estado de Recompensa se duplican"
     },
     "30": {
       "name": "Vórtice Absoluto",
@@ -1180,7 +1180,7 @@
     },
     "46": {
       "name": "Alma Acumulada",
-      "desc": "◆<nobr><color=red>Obsidiana Hiperestable</color></nobr>：Cada vez que elimina 1 zombi líder recupera 1 acumulación de carga; límite de carga aumentado a 10 acumulaciones\n◆<nobr><color=red>Fragmento Obsidiana</color></nobr>：Comparte el efecto anterior"
+      "desc": "◆<nobr><color=red>Obsidiana Hiperestable</color></nobr>：Límite de carga aumentado a 6 acumulaciones. Al morir un líder enemigo, recarga 1 acumulación a la planta con menos carga en el campo\n◆<nobr><color=red>Fragmento Obsidiana</color></nobr>：Comparte el efecto anterior"
     },
     "47": {
       "name": "Bendición del Alma",
@@ -1200,11 +1200,11 @@
     },
     "51": {
       "name": "Precisión de Élite",
-      "desc": "◆<nobr><color=red>Sargento Férreo</color></nobr>：Daño de proyectiles de habilidad definitiva ×2, ángulo de dispersión reducido. La mayoría de las superametralladoras comparten este efecto; los proyectiles de Superametralladora Humoseta pueden teledirigirse\n◆<nobr><color=red>Francoguisantes Sincronizador</color></nobr>：Tiros necesarios para tiro a la cabeza reducidos a la mitad. Los francotiradores fijadores comparten este efecto"
+      "desc": "◆<nobr><color=red>Sargento Ferreo</color></nobr>：Daño de proyectiles de habilidad definitiva ×2, ángulo de dispersión y velocidad de disparo optimizados"
     },
     "52": {
       "name": "Templado de Hielo y Fuego",
-      "desc": "<nobr><color=red>Nuez Fortaleza Definitiva</color></nobr>：El daño de templado se duplica"
+      "desc": "<nobr><color=red>Nuez Colosal de Obsidiana</color></nobr>：El daño de templado se duplica"
     },
     "53": {
       "name": "Templado de Fuego Glacial",
@@ -1848,11 +1848,11 @@
     },
     "13": {
       "name": "Génesis: Mecaniseta",
-      "desc": "Desbloquear Mecaniseta: Humoseta All-Star + Melonpulta Ígnea"
+      "desc": "<nobr>Desbloquea <color=red>Mecaniseta</color>\nMelón Ígneo + Humoseta All-Star</nobr>\n<nobr>Desbloquea <color=red>Magmaseta</color></nobr>\n<nobr>Melonpulta ←→ Lanzamaíz</nobr>"
     },
     "14": {
       "name": "Génesis: Alga Midas",
-      "desc": "Desbloquear Alga Midas: Alga Hidra + Duorgarita\ny su subespecies Maceta Áurea"
+      "desc": "<nobr>Desbloquea <color=red>Alga Midas</color>\nAlga Hidra + Duorgarita</nobr>\n<nobr>Desbloquea <color=red>Alga Midas en Caja Definitiva</color></nobr>\nRegalo Planta ←→ Caja Misteriosa"
     },
     "15": {
       "name": "Génesis: Astromaíz II",
@@ -1880,7 +1880,7 @@
     },
     "21": {
       "name": "Génesis: Rabo de León",
-      "desc": "Desbloquear Rabo de León: Ramo de Cerezas + Rabo de Tigre"
+      "desc": "<nobr>Desbloquea <color=red>Rabo de Tigre Definitivo</color>\nRabo de Tigre Ígneo + Ramo de Cerezas</nobr>\n<nobr>Desbloquea <color=red>Seta Deucalión</color></nobr>\nRabo de Gato ←→ Marseta"
     },
     "22": {
       "name": "Génesis: Escilaseta",
@@ -2100,7 +2100,7 @@
     },
     "5": {
       "name": "Amuleto Solilunar",
-      "desc": "Cuando hay al menos 6 <color=red>Emperatriz Estelar</color> y 6 <color=red>Lunacultor</color> en el campo: los proyectiles de la primera dañan adicionalmente al zombi con mayor dureza; y la segunda aumenta enormemente la iluminación global y sus lunas invocadas permanecen permanentemente."
+      "desc": "Cuando hay al menos 6 <color=red>Emperador Estelar</color> y 6 <color=red>Lunacultor</color> en el campo: los proyectiles del primero dañan adicionalmente al zombi con mayor dureza; cada Lunacultor otorga nivel 5 de iluminación global y sus lunas invocadas permanecen para siempre."
     },
     "6": {
       "name": "Evolución SP: Seta Desesporada",
@@ -2112,7 +2112,7 @@
     },
     "8": {
       "name": "Evolución SP: Lanzaguisantes Fénix",
-      "desc": "<nobr>Desbloquea <color=red>Tripitidora Fénix Definitiva</color>\nTripitidora Fénix + Jalapeño</nobr>\n<nobr>Desbloquea <color=red>Tripitidora de Plasma Suprema</color></nobr>\nHereda la fórmula de conversión original."
+      "desc": "<nobr>Desbloquea <color=red>Tripitidora Fénix Definitiva</color>\nTripitidora Fénix + Jalapeño</nobr>\n<nobr>Desbloquea <color=red>Dron Fénix Definitiva</color></nobr>\nHereda la fórmula de conversión original."
     },
     "9": {
       "name": "Evolución SP: Nuez Emperador",
@@ -2120,19 +2120,19 @@
     },
     "10": {
       "name": "Unificación Cósmica",
-      "desc": "Cuando hay al menos 6 <color=red>Emperatriz Estelar</color> y 6 <color=red>Heliocultor</color> en el campo: los proyectiles de la primera brillan dorados como los de la segunda; los soles invocados por esta última permanecen permanentemente; y ambas se unen para invocar meteoritos solares."
+      "desc": "Cuando hay al menos 6 <color=red>Emperador Estelar</color> y 6 <color=red>Heliocultor</color> en el campo: los proyectiles del primero brillan dorados como los del segundo; los soles invocados por este último permanecen permanentemente; y ambos se unen para invocar meteoritos solares."
     },
     "11": {
       "name": "Nova del Silencio Eterno",
-      "desc": "El daño de las balas de nebulosa de <color=red>Melón Criogénico</color> se multiplica x6 y genera distorsiones de agujero negro; <color=red>Mazorcañón Espaciotemporal</color> siempre lanza un agujero negro supremo; al colapsar, el agujero negro supremo detona todas las distorsiones para aumentar su daño de colapso."
+      "desc": "El daño de los melones nebulosa de <color=red>Melonpulta Subzero</color> se multiplica ×6 y genera distorsiones de agujero negro de igual daño; <color=red>Astromaíz II</color> siempre lanza agujeros negros supremos que al colapsar detonan todas las distorsiones sumando sus daños."
     },
     "12": {
       "name": "Fuego Total",
-      "desc": "Cuando <color=red>Cerezaguisantes</color> ataca, las líneas superior e inferior disparan proyectiles de cereza explosivos en coordinación; las llamas de chile de una sola fila de <color=red>Antorcha Furiosa</color> y sus subespecies se mejoran a pantalla completa."
+      "desc": "Al atacar <color=red>Cerezantralladora Explosiva</color>, las filas superior e inferior disparan proyectiles de cereza explosiva en coordinación; las llamas de chile de <color=red>Apisonantorcha Infernal</color> adquieren propiedades de explosión de cereza y reciben bonificación según la cantidad de explosiones."
     },
     "13": {
       "name": "Explosión de Supernova",
-      "desc": "<color=red>Lanzadestellos</color> puede transferir energía luminosa a <color=red>Planterna Suprema</color> en cualquier fila. Cuando esta última acumula suficiente energía, entra en estado de ataque sobreacelerado y finalmente estalla en un resplandor cegador que causa daño devastador a todos los zombis."
+      "desc": "<color=red>Bipetiprisma</color> puede transferir energía luminosa a <color=red>Gammafarol</color> en cualquier fila. Cuando este último acumula suficiente energía, entra en estado de ataque sobreacelerado y finalmente estalla en un resplandor cegador que causa daño devastador a todos los zombis."
     },
     "14": {
       "name": "Evolución SP: Setabismal",
